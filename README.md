@@ -9,16 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 18:21 UTC
+## Latest list — 2026-11-28 20:20 UTC
 
-New CVEs published between 2026-11-28 17:20 UTC and 2026-11-28 18:21 UTC.
+New CVEs published between 2026-11-28 19:18 UTC and 2026-11-28 20:20 UTC.
 
-[Full CSV](data/new-cves-2026-11-28T18-21-26-178502Z.csv)
+[Full CSV](data/new-cves-2026-11-28T20-20-54-423896Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-28 18:17:26 | [CVE-2026-138076](https://nvd.nist.gov/vuln/detail/CVE-2026-138076) | Medium | 6.3 | A vulnerability was identified in Gimanh taskview-community up to 1.56.0. This affects the function loginByCode of the… |
-| 2026-11-28 18:17:27 | [CVE-2026-138077](https://nvd.nist.gov/vuln/detail/CVE-2026-138077) | Medium | 6.9 | A security flaw has been discovered in uvwt agentdock up to 1.1.1. This impacts the function runtimeAPIHandler of the f… |
+| 2026-11-28 20:17:49 | [CVE-2026-126988](https://nvd.nist.gov/vuln/detail/CVE-2026-126988) | Medium | 6.1 | The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Stored Cross-Site Scrip… |
+| 2026-11-28 20:17:50 | [CVE-2026-138078](https://nvd.nist.gov/vuln/detail/CVE-2026-138078) | Medium | 6.9 | A weakness has been identified in 0x2E fusion up to 1.3.0. Affected is an unknown function of the file backend/internal… |
+| 2026-11-28 20:17:50 | [CVE-2026-138079](https://nvd.nist.gov/vuln/detail/CVE-2026-138079) | Medium | 5.3 | A security vulnerability has been detected in TencentCloud Octop up to 1.0.3b7. Affected by this vulnerability is the f… |
+| 2026-11-28 20:17:50 | [CVE-2026-138080](https://nvd.nist.gov/vuln/detail/CVE-2026-138080) | Medium | 5.5 | A vulnerability was detected in TencentCloud Octop up to 1.0.3b7. Affected by this issue is the function _enforce_wizar… |
+| 2026-11-28 20:17:50 | [CVE-2026-138081](https://nvd.nist.gov/vuln/detail/CVE-2026-138081) | Low | 2.1 | A flaw has been found in alexta69 MeTube up to 2026.09.23. This affects the function _read_json_request of the file /ad… |
 
 ## Data source
 
