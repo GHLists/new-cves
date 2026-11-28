@@ -9,19 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 16:21 UTC
+## Latest list — 2026-11-28 17:20 UTC
 
-New CVEs published between 2026-11-28 15:19 UTC and 2026-11-28 16:21 UTC.
+New CVEs published between 2026-11-28 16:21 UTC and 2026-11-28 17:20 UTC.
 
-[Full CSV](data/new-cves-2026-11-28T16-21-54-833458Z.csv)
+[Full CSV](data/new-cves-2026-11-28T17-20-53-497378Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-28 16:16:47 | [CVE-2026-138054](https://nvd.nist.gov/vuln/detail/CVE-2026-138054) | Low | 2.1 | A vulnerability has been found in itsourcecode Insurance Management System 1.0. The impacted element is an unknown func… |
-| 2026-11-28 16:16:47 | [CVE-2026-138055](https://nvd.nist.gov/vuln/detail/CVE-2026-138055) | Medium | 5.5 | A vulnerability was found in Cloud-CV EvalAI up to 30128ca50ab24a0c65e556d78199309e8ecc3eae. This affects an unknown fu… |
-| 2026-11-28 16:16:47 | [CVE-2026-138056](https://nvd.nist.gov/vuln/detail/CVE-2026-138056) | Medium | 5.5 | A vulnerability was determined in SonicJs-Org SonicJS up to 3.0.1. This impacts the function AuthManager.verifyToken of… |
-| 2026-11-28 16:16:48 | [CVE-2026-138261](https://nvd.nist.gov/vuln/detail/CVE-2026-138261) | Medium | 6.3 | Listmonk 2.3.0 through 7.0.0-beta.2 contains an information disclosure vulnerability that allows unauthenticated visito… |
-| 2026-11-28 16:16:48 | [CVE-2026-138262](https://nvd.nist.gov/vuln/detail/CVE-2026-138262) | Medium | 6.9 | WinFsp before 2.2.26323 contains a kernel pool out-of-bounds write vulnerability in FspEaBufferFromFileSystemValidate t… |
+| 2026-11-28 17:16:43 | [CVE-2026-138074](https://nvd.nist.gov/vuln/detail/CVE-2026-138074) | Medium | 5.5 | A vulnerability was found in go-dev-frame sponge up to 1.16.1. The affected element is an unknown function of the file… |
+| 2026-11-28 17:16:43 | [CVE-2026-138075](https://nvd.nist.gov/vuln/detail/CVE-2026-138075) | Medium | 5.5 | A vulnerability was determined in shopizer-ecommerce shopizer up to 3.2.5. The impacted element is an unknown function… |
+| 2026-11-28 17:16:44 | [CVE-2026-138293](https://nvd.nist.gov/vuln/detail/CVE-2026-138293) | High | 8.3 | emailjs 3.2.0 before 5.0.4 contains an address parsing vulnerability in addressparser that allows attackers to inject h… |
+| 2026-11-28 17:16:44 | [CVE-2026-138294](https://nvd.nist.gov/vuln/detail/CVE-2026-138294) | High | 8.7 | GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote at… |
+| 2026-11-28 17:16:44 | [CVE-2026-138295](https://nvd.nist.gov/vuln/detail/CVE-2026-138295) | Medium | 6.9 | Net-SNMP snmpd through 5.9.5.2 and 5.10.pre1 before 5.10.pre3 contains a heap out-of-bounds write vulnerability in view… |
+| 2026-11-28 17:16:44 | [CVE-2026-138299](https://nvd.nist.gov/vuln/detail/CVE-2026-138299) | Medium | 5.7 | CherryTree through 1.7.3 contains a LaTeX rendering filter bypass vulnerability in _is_latex_text_safe() that allows at… |
+| 2026-11-28 17:16:44 | [CVE-2026-138300](https://nvd.nist.gov/vuln/detail/CVE-2026-138300) | Medium | 4.8 | CherryTree through 1.7.3 contains a denial of service vulnerability that allows attackers to crash the application thro… |
+| 2026-11-28 17:16:44 | [CVE-2026-138301](https://nvd.nist.gov/vuln/detail/CVE-2026-138301) | Medium | 6.8 | Assimp through 6.0.6 contains an integer overflow vulnerability in OgreBinarySerializer::ReadGeometryVertexBuffer that… |
 
 ## Data source
 
