@@ -9,15 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 15:19 UTC
+## Latest list — 2026-11-28 16:21 UTC
 
-New CVEs published between 2026-11-28 14:18 UTC and 2026-11-28 15:19 UTC.
+New CVEs published between 2026-11-28 15:19 UTC and 2026-11-28 16:21 UTC.
 
-[Full CSV](data/new-cves-2026-11-28T15-19-02-557072Z.csv)
+[Full CSV](data/new-cves-2026-11-28T16-21-54-833458Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-28 15:16:32 | [CVE-2026-138053](https://nvd.nist.gov/vuln/detail/CVE-2026-138053) | Low | 2.1 | A flaw has been found in itsourcecode Event Management System 1.0. The affected element is an unknown function of the f… |
+| 2026-11-28 16:16:47 | [CVE-2026-138054](https://nvd.nist.gov/vuln/detail/CVE-2026-138054) | Low | 2.1 | A vulnerability has been found in itsourcecode Insurance Management System 1.0. The impacted element is an unknown func… |
+| 2026-11-28 16:16:47 | [CVE-2026-138055](https://nvd.nist.gov/vuln/detail/CVE-2026-138055) | Medium | 5.5 | A vulnerability was found in Cloud-CV EvalAI up to 30128ca50ab24a0c65e556d78199309e8ecc3eae. This affects an unknown fu… |
+| 2026-11-28 16:16:47 | [CVE-2026-138056](https://nvd.nist.gov/vuln/detail/CVE-2026-138056) | Medium | 5.5 | A vulnerability was determined in SonicJs-Org SonicJS up to 3.0.1. This impacts the function AuthManager.verifyToken of… |
+| 2026-11-28 16:16:48 | [CVE-2026-138261](https://nvd.nist.gov/vuln/detail/CVE-2026-138261) | Medium | 6.3 | Listmonk 2.3.0 through 7.0.0-beta.2 contains an information disclosure vulnerability that allows unauthenticated visito… |
+| 2026-11-28 16:16:48 | [CVE-2026-138262](https://nvd.nist.gov/vuln/detail/CVE-2026-138262) | Medium | 6.9 | WinFsp before 2.2.26323 contains a kernel pool out-of-bounds write vulnerability in FspEaBufferFromFileSystemValidate t… |
 
 ## Data source
 
