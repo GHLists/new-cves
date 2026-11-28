@@ -9,18 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 21:19 UTC
+## Latest list — 2026-11-28 22:18 UTC
 
-New CVEs published between 2026-11-28 20:20 UTC and 2026-11-28 21:19 UTC.
+New CVEs published between 2026-11-28 21:19 UTC and 2026-11-28 22:18 UTC.
 
-[Full CSV](data/new-cves-2026-11-28T21-19-32-317773Z.csv)
+[Full CSV](data/new-cves-2026-11-28T22-18-58-328943Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-28 21:17:06 | [CVE-2026-138082](https://nvd.nist.gov/vuln/detail/CVE-2026-138082) | Critical | 9.3 | A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifco… |
-| 2026-11-28 21:17:06 | [CVE-2026-138083](https://nvd.nist.gov/vuln/detail/CVE-2026-138083) | Medium | 5.5 | A vulnerability was found in 2227324689 gpmall up to c5dd5bacb052e2d4afda5ed1f7f07c17428192d5. This issue affects the f… |
-| 2026-11-28 21:17:06 | [CVE-2026-138084](https://nvd.nist.gov/vuln/detail/CVE-2026-138084) | Low | 2.1 | A security flaw has been discovered in DefaultFuction Sales and Inventory Management System Project In PHP 1.0. Impacte… |
-| 2026-11-28 21:17:07 | [CVE-2026-138085](https://nvd.nist.gov/vuln/detail/CVE-2026-138085) | Low | 2.1 | A weakness has been identified in ThingsBoard up to 4.2.2.7/4.3.1.7/4.4.0. The affected element is the function downloa… |
+| 2026-11-28 22:16:51 | [CVE-2026-138086](https://nvd.nist.gov/vuln/detail/CVE-2026-138086) | Medium | 5.5 | A security vulnerability has been detected in wonderunit storyboarder 3.0.0. The impacted element is the function Mobil… |
+| 2026-11-28 22:16:52 | [CVE-2026-138087](https://nvd.nist.gov/vuln/detail/CVE-2026-138087) | Medium | 5.5 | A flaw has been found in linhaojun857 aurora up to 07e9524caacf6ceb021f3408e73f900f230d05f2. This impacts the function… |
 
 ## Data source
 
