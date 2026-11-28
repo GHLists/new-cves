@@ -9,19 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 20:20 UTC
+## Latest list — 2026-11-28 21:19 UTC
 
-New CVEs published between 2026-11-28 19:18 UTC and 2026-11-28 20:20 UTC.
+New CVEs published between 2026-11-28 20:20 UTC and 2026-11-28 21:19 UTC.
 
-[Full CSV](data/new-cves-2026-11-28T20-20-54-423896Z.csv)
+[Full CSV](data/new-cves-2026-11-28T21-19-32-317773Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-28 20:17:49 | [CVE-2026-126988](https://nvd.nist.gov/vuln/detail/CVE-2026-126988) | Medium | 6.1 | The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Stored Cross-Site Scrip… |
-| 2026-11-28 20:17:50 | [CVE-2026-138078](https://nvd.nist.gov/vuln/detail/CVE-2026-138078) | Medium | 6.9 | A weakness has been identified in 0x2E fusion up to 1.3.0. Affected is an unknown function of the file backend/internal… |
-| 2026-11-28 20:17:50 | [CVE-2026-138079](https://nvd.nist.gov/vuln/detail/CVE-2026-138079) | Medium | 5.3 | A security vulnerability has been detected in TencentCloud Octop up to 1.0.3b7. Affected by this vulnerability is the f… |
-| 2026-11-28 20:17:50 | [CVE-2026-138080](https://nvd.nist.gov/vuln/detail/CVE-2026-138080) | Medium | 5.5 | A vulnerability was detected in TencentCloud Octop up to 1.0.3b7. Affected by this issue is the function _enforce_wizar… |
-| 2026-11-28 20:17:50 | [CVE-2026-138081](https://nvd.nist.gov/vuln/detail/CVE-2026-138081) | Low | 2.1 | A flaw has been found in alexta69 MeTube up to 2026.09.23. This affects the function _read_json_request of the file /ad… |
+| 2026-11-28 21:17:06 | [CVE-2026-138082](https://nvd.nist.gov/vuln/detail/CVE-2026-138082) | Critical | 9.3 | A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifco… |
+| 2026-11-28 21:17:06 | [CVE-2026-138083](https://nvd.nist.gov/vuln/detail/CVE-2026-138083) | Medium | 5.5 | A vulnerability was found in 2227324689 gpmall up to c5dd5bacb052e2d4afda5ed1f7f07c17428192d5. This issue affects the f… |
+| 2026-11-28 21:17:06 | [CVE-2026-138084](https://nvd.nist.gov/vuln/detail/CVE-2026-138084) | Low | 2.1 | A security flaw has been discovered in DefaultFuction Sales and Inventory Management System Project In PHP 1.0. Impacte… |
+| 2026-11-28 21:17:07 | [CVE-2026-138085](https://nvd.nist.gov/vuln/detail/CVE-2026-138085) | Low | 2.1 | A weakness has been identified in ThingsBoard up to 4.2.2.7/4.3.1.7/4.4.0. The affected element is the function downloa… |
 
 ## Data source
 
