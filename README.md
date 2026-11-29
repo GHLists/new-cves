@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 17:20 UTC
+## Latest list — 2026-11-29 18:18 UTC
 
-New CVEs published between 2026-11-29 16:18 UTC and 2026-11-29 17:20 UTC.
+New CVEs published between 2026-11-29 17:20 UTC and 2026-11-29 18:18 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T17-20-20-864891Z.csv)
+[Full CSV](data/new-cves-2026-11-29T18-18-42-126183Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 17:17:27 | [CVE-2026-138286](https://nvd.nist.gov/vuln/detail/CVE-2026-138286) | Critical | 10.0 | A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_ch… |
-| 2026-11-29 17:17:28 | [CVE-2026-138287](https://nvd.nist.gov/vuln/detail/CVE-2026-138287) | Critical | 9.3 | A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the f… |
-| 2026-11-29 17:17:28 | [CVE-2026-138288](https://nvd.nist.gov/vuln/detail/CVE-2026-138288) | Critical | 9.3 | A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.… |
-| 2026-11-29 17:17:28 | [CVE-2026-138289](https://nvd.nist.gov/vuln/detail/CVE-2026-138289) | High | 8.6 | A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the compo… |
+| 2026-11-29 18:17:07 | [CVE-2026-138290](https://nvd.nist.gov/vuln/detail/CVE-2026-138290) | Critical | 9.3 | A vulnerability was determined in D-Link DSL-2640B 3.0.6.0.41. Affected is the function scoutflt/scinflt of the compone… |
+| 2026-11-29 18:17:08 | [CVE-2026-138291](https://nvd.nist.gov/vuln/detail/CVE-2026-138291) | Low | 1.9 | A vulnerability was identified in Droidrun Mobilerun up to 0.7.4. Affected by this vulnerability is the function handle… |
+| 2026-11-29 18:17:08 | [CVE-2026-138292](https://nvd.nist.gov/vuln/detail/CVE-2026-138292) | Low | 1.8 | A security flaw has been discovered in Droidrun Mobilerun up to 0.7.4. Affected by this issue is the function Load of t… |
+| 2026-11-29 18:17:08 | [CVE-2026-138408](https://nvd.nist.gov/vuln/detail/CVE-2026-138408) | High | 7.7 | In Forgejo before 15.0.12 and 16.x and 17.x before 17.0.2, email_verified can be spoofed, sometimes leading to account… |
 
 ## Data source
 
