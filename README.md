@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 11:21 UTC
+## Latest list — 2026-11-29 12:18 UTC
 
-New CVEs published between 2026-11-29 10:18 UTC and 2026-11-29 11:21 UTC.
+New CVEs published between 2026-11-29 11:21 UTC and 2026-11-29 12:18 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T11-21-11-419195Z.csv)
+[Full CSV](data/new-cves-2026-11-29T12-18-38-888708Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 11:16:57 | [CVE-2026-138215](https://nvd.nist.gov/vuln/detail/CVE-2026-138215) | Low | 2.1 | A vulnerability was detected in OSGeo libgeotiff up to 1.7.4. Affected by this issue is the function GTIFProj4ToLatLong… |
-| 2026-11-29 11:16:59 | [CVE-2026-138216](https://nvd.nist.gov/vuln/detail/CVE-2026-138216) | Low | 2.1 | A flaw has been found in kyz libmspack up to 1.11. This affects the function print_dir of the file test/chminfo.c of th… |
-| 2026-11-29 11:16:59 | [CVE-2026-138217](https://nvd.nist.gov/vuln/detail/CVE-2026-138217) | Low | 2.1 | A vulnerability has been found in itsourcecode Insurance Management System 1.0. This vulnerability affects unknown code… |
-| 2026-11-29 11:16:59 | [CVE-2026-138218](https://nvd.nist.gov/vuln/detail/CVE-2026-138218) | Medium | 5.5 | A vulnerability was found in itsourcecode Stock Management System 1.0. This issue affects some unknown processing of th… |
+| 2026-11-29 12:17:06 | [CVE-2026-138219](https://nvd.nist.gov/vuln/detail/CVE-2026-138219) | Medium | 5.5 | A vulnerability was determined in itsourcecode Stock Management System 1.0. Impacted is an unknown function of the file… |
+| 2026-11-29 12:17:07 | [CVE-2026-138220](https://nvd.nist.gov/vuln/detail/CVE-2026-138220) | Low | 2.1 | A vulnerability was identified in itsourcecode Stock Management System 1.0. The affected element is an unknown function… |
+| 2026-11-29 12:17:07 | [CVE-2026-138221](https://nvd.nist.gov/vuln/detail/CVE-2026-138221) | Low | 2.1 | A security flaw has been discovered in itsourcecode Stock Management System 1.0. The impacted element is an unknown fun… |
+| 2026-11-29 12:17:07 | [CVE-2026-138222](https://nvd.nist.gov/vuln/detail/CVE-2026-138222) | Low | 2.1 | A weakness has been identified in itsourcecode Stock Management System 1.0. This affects an unknown function of the fil… |
 
 ## Data source
 
