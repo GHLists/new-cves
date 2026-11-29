@@ -9,19 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 06:18 UTC
+## Latest list — 2026-11-29 07:18 UTC
 
-New CVEs published between 2026-11-29 05:21 UTC and 2026-11-29 06:18 UTC.
+New CVEs published between 2026-11-29 06:18 UTC and 2026-11-29 07:18 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T06-18-42-119415Z.csv)
+[Full CSV](data/new-cves-2026-11-29T07-18-43-436698Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 06:17:50 | [CVE-2026-138168](https://nvd.nist.gov/vuln/detail/CVE-2026-138168) | Low | 2.1 | A vulnerability was determined in itsourcecode Insurance Management System 1.0. This affects an unknown part of the fil… |
-| 2026-11-29 06:17:51 | [CVE-2026-138169](https://nvd.nist.gov/vuln/detail/CVE-2026-138169) | Low | 2.0 | A vulnerability was identified in itsourcecode Insurance Management System 1.0. This vulnerability affects unknown code… |
-| 2026-11-29 06:17:52 | [CVE-2026-138170](https://nvd.nist.gov/vuln/detail/CVE-2026-138170) | Low | 2.1 | A security flaw has been discovered in itsourcecode Event Management System 1.0. This issue affects some unknown proces… |
-| 2026-11-29 06:17:52 | [CVE-2026-138199](https://nvd.nist.gov/vuln/detail/CVE-2026-138199) | High | 8.6 | A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/service… |
-| 2026-11-29 06:17:52 | [CVE-2026-138345](https://nvd.nist.gov/vuln/detail/CVE-2026-138345) | High | 7.1 | Y Soft SAFEQ Cloud PC Client for Windows before 2026.09.03.4, when installed or reinstalled with the /USESERVICEACCOUNT… |
+| 2026-11-29 07:17:52 | [CVE-2026-138200](https://nvd.nist.gov/vuln/detail/CVE-2026-138200) | Medium | 5.5 | A vulnerability was determined in D-Link DIR-629 1.03.B01. This impacts the function hedwigcgi_main of the file hedwig.… |
+| 2026-11-29 07:17:59 | [CVE-2026-138201](https://nvd.nist.gov/vuln/detail/CVE-2026-138201) | High | 8.6 | A vulnerability was identified in D-Link DIR-629 1.03.B01_CN. Affected is an unknown function of the file /etc/services… |
+| 2026-11-29 07:17:59 | [CVE-2026-138202](https://nvd.nist.gov/vuln/detail/CVE-2026-138202) | Medium | 5.5 | A security flaw has been discovered in Marmotedu iam up to 1.6.3. Affected by this vulnerability is the function newJWT… |
+| 2026-11-29 07:18:00 | [CVE-2026-138346](https://nvd.nist.gov/vuln/detail/CVE-2026-138346) | High | 8.7 | In Y Soft SAFEQ Cloud PC Client for Windows and macOS before 2026.09.03.4, under specific conditions, an attacker who a… |
 
 ## Data source
 
