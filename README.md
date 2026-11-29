@@ -9,18 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 07:18 UTC
+## Latest list — 2026-11-29 08:20 UTC
 
-New CVEs published between 2026-11-29 06:18 UTC and 2026-11-29 07:18 UTC.
+New CVEs published between 2026-11-29 07:18 UTC and 2026-11-29 08:20 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T07-18-43-436698Z.csv)
+[Full CSV](data/new-cves-2026-11-29T08-20-29-989013Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 07:17:52 | [CVE-2026-138200](https://nvd.nist.gov/vuln/detail/CVE-2026-138200) | Medium | 5.5 | A vulnerability was determined in D-Link DIR-629 1.03.B01. This impacts the function hedwigcgi_main of the file hedwig.… |
-| 2026-11-29 07:17:59 | [CVE-2026-138201](https://nvd.nist.gov/vuln/detail/CVE-2026-138201) | High | 8.6 | A vulnerability was identified in D-Link DIR-629 1.03.B01_CN. Affected is an unknown function of the file /etc/services… |
-| 2026-11-29 07:17:59 | [CVE-2026-138202](https://nvd.nist.gov/vuln/detail/CVE-2026-138202) | Medium | 5.5 | A security flaw has been discovered in Marmotedu iam up to 1.6.3. Affected by this vulnerability is the function newJWT… |
-| 2026-11-29 07:18:00 | [CVE-2026-138346](https://nvd.nist.gov/vuln/detail/CVE-2026-138346) | High | 8.7 | In Y Soft SAFEQ Cloud PC Client for Windows and macOS before 2026.09.03.4, under specific conditions, an attacker who a… |
+| 2026-11-29 08:17:00 | [CVE-2026-138203](https://nvd.nist.gov/vuln/detail/CVE-2026-138203) | Low | 2.1 | A weakness has been identified in itsourcecode Event Management System 1.0. Affected by this issue is some unknown func… |
+| 2026-11-29 08:17:01 | [CVE-2026-138205](https://nvd.nist.gov/vuln/detail/CVE-2026-138205) | Low | 1.9 | A security vulnerability has been detected in shareAI-lab Kode-CLI up to 2.2.1. This affects the function readSettingsF… |
+| 2026-11-29 08:17:01 | [CVE-2026-138206](https://nvd.nist.gov/vuln/detail/CVE-2026-138206) | Low | 1.9 | A vulnerability was detected in Neovateai neovate-code up to 0.28.5. This vulnerability affects the function createTask… |
 
 ## Data source
 
