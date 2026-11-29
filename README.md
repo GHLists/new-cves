@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 02:22 UTC
+## Latest list — 2026-11-29 03:21 UTC
 
-New CVEs published between 2026-11-29 01:19 UTC and 2026-11-29 02:22 UTC.
+New CVEs published between 2026-11-29 02:22 UTC and 2026-11-29 03:21 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T02-22-03-369323Z.csv)
+[Full CSV](data/new-cves-2026-11-29T03-21-26-146833Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 02:18:08 | [CVE-2026-138101](https://nvd.nist.gov/vuln/detail/CVE-2026-138101) | Low | 2.1 | A weakness has been identified in MassGen up to 0.1.97. This affects the function _generate_subagent_yaml_config of the… |
-| 2026-11-29 02:18:08 | [CVE-2026-138102](https://nvd.nist.gov/vuln/detail/CVE-2026-138102) | High | 8.6 | A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the fil… |
-| 2026-11-29 02:18:08 | [CVE-2026-138103](https://nvd.nist.gov/vuln/detail/CVE-2026-138103) | Medium | 5.5 | A vulnerability was detected in ssssssss-team magic-api up to 2.2.2. This issue affects the function saveFile of the fi… |
-| 2026-11-29 02:18:08 | [CVE-2026-138104](https://nvd.nist.gov/vuln/detail/CVE-2026-138104) | Medium | 5.5 | A flaw has been found in ssssssss-team magic-api up to 2.2.2. Impacted is the function push of the file magic-api/src/m… |
+| 2026-11-29 03:17:05 | [CVE-2026-138105](https://nvd.nist.gov/vuln/detail/CVE-2026-138105) | Medium | 5.5 | A vulnerability has been found in ssssssss-team magic-api 2.2.2. The affected element is an unknown function of the fil… |
+| 2026-11-29 03:17:06 | [CVE-2026-138106](https://nvd.nist.gov/vuln/detail/CVE-2026-138106) | Low | 2.1 | A vulnerability was found in Sipeed PicoClaw up to 0.5.3. The impacted element is the function ReloadProviderAndConfig… |
+| 2026-11-29 03:17:07 | [CVE-2026-138107](https://nvd.nist.gov/vuln/detail/CVE-2026-138107) | Low | 2.1 | A vulnerability was determined in nextlevelbuilder GoClaw up to 3.15.0-beta.233. This affects the function setupToolReg… |
+| 2026-11-29 03:17:10 | [CVE-2026-138108](https://nvd.nist.gov/vuln/detail/CVE-2026-138108) | Medium | 5.5 | A vulnerability was identified in plexand-ai plandex up to 2.2.1. This impacts the function GetPlanSettings of the file… |
 
 ## Data source
 
