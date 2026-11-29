@@ -9,18 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 04:19 UTC
+## Latest list — 2026-11-29 05:21 UTC
 
-New CVEs published between 2026-11-29 03:21 UTC and 2026-11-29 04:19 UTC.
+New CVEs published between 2026-11-29 04:19 UTC and 2026-11-29 05:21 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T04-19-45-830936Z.csv)
+[Full CSV](data/new-cves-2026-11-29T05-21-50-421629Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 04:17:09 | [CVE-2026-138109](https://nvd.nist.gov/vuln/detail/CVE-2026-138109) | Medium | 5.5 | A security flaw has been discovered in davenardella snap7 up to 1.4.3. Affected is the function TS7Worker::PerformFunct… |
-| 2026-11-29 04:17:10 | [CVE-2026-138110](https://nvd.nist.gov/vuln/detail/CVE-2026-138110) | Low | 1.9 | A weakness has been identified in VXControl PentAGI up to 2.2.0. Affected by this vulnerability is the function parseSa… |
-| 2026-11-29 04:17:10 | [CVE-2026-138111](https://nvd.nist.gov/vuln/detail/CVE-2026-138111) | Medium | 5.5 | A security vulnerability has been detected in Armur-Ai Pentest-Swarm-AI up to 0.3.7. Affected by this issue is the func… |
-| 2026-11-29 04:17:10 | [CVE-2026-138112](https://nvd.nist.gov/vuln/detail/CVE-2026-138112) | Medium | 5.5 | A vulnerability was detected in metadist synaplan up to 5.6.6. This affects the function createApiKey of the file backe… |
+| 2026-11-29 05:18:02 | [CVE-2026-138113](https://nvd.nist.gov/vuln/detail/CVE-2026-138113) | Medium | 5.5 | A flaw has been found in metadist synaplan up to 5.6.6. This vulnerability affects the function getUserIdFromRequest of… |
+| 2026-11-29 05:18:07 | [CVE-2026-138165](https://nvd.nist.gov/vuln/detail/CVE-2026-138165) | Critical | 9.3 | A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the compo… |
+| 2026-11-29 05:18:09 | [CVE-2026-138166](https://nvd.nist.gov/vuln/detail/CVE-2026-138166) | Medium | 5.5 | A vulnerability has been found in wxiaoqi Spring-Cloud-Platform up to 3.0. Affected by this vulnerability is the functi… |
+| 2026-11-29 05:18:10 | [CVE-2026-138167](https://nvd.nist.gov/vuln/detail/CVE-2026-138167) | Low | 1.9 | A vulnerability was found in OpenHands software-agent-sdk up to 1.64.1. Affected by this issue is the function FileSett… |
+| 2026-11-29 05:18:12 | [CVE-2026-138340](https://nvd.nist.gov/vuln/detail/CVE-2026-138340) | Medium | 6.5 | KDE Smb4K before 4.0.8 mishandles '.' as the name of a share, a different vulnerability than CVE-2025-66003. |
+| 2026-11-29 05:18:12 | [CVE-2026-138341](https://nvd.nist.gov/vuln/detail/CVE-2026-138341) | High | 7.0 | In KDE Smb4K before 4.0.7, the mount helper allows mounting shares with an SMB protocol version before 2.1 (e.g., versi… |
 
 ## Data source
 
