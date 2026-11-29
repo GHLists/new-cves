@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 01:19 UTC
+## Latest list — 2026-11-29 02:22 UTC
 
-New CVEs published between 2026-11-29 00:19 UTC and 2026-11-29 01:19 UTC.
+New CVEs published between 2026-11-29 01:19 UTC and 2026-11-29 02:22 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T01-19-22-817488Z.csv)
+[Full CSV](data/new-cves-2026-11-29T02-22-03-369323Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 01:16:57 | [CVE-2026-138097](https://nvd.nist.gov/vuln/detail/CVE-2026-138097) | Medium | 6.9 | A vulnerability was found in weison-tech yii2-cms up to 1.0.2. This impacts the function isActive of the file AccessCon… |
-| 2026-11-29 01:16:57 | [CVE-2026-138098](https://nvd.nist.gov/vuln/detail/CVE-2026-138098) | Medium | 6.9 | A vulnerability was determined in weison-tech yii2-cms up to 1.0.2. Affected is an unknown function of the file protect… |
-| 2026-11-29 01:16:58 | [CVE-2026-138099](https://nvd.nist.gov/vuln/detail/CVE-2026-138099) | High | 7.7 | A vulnerability was identified in Tenda AC10U 1.18.6. Affected by this vulnerability is the function readUsb of the com… |
-| 2026-11-29 01:16:58 | [CVE-2026-138100](https://nvd.nist.gov/vuln/detail/CVE-2026-138100) | Medium | 5.5 | A security flaw has been discovered in MassGen up to 0.1.97. Affected by this issue is the function __init__ of the fil… |
+| 2026-11-29 02:18:08 | [CVE-2026-138101](https://nvd.nist.gov/vuln/detail/CVE-2026-138101) | Low | 2.1 | A weakness has been identified in MassGen up to 0.1.97. This affects the function _generate_subagent_yaml_config of the… |
+| 2026-11-29 02:18:08 | [CVE-2026-138102](https://nvd.nist.gov/vuln/detail/CVE-2026-138102) | High | 8.6 | A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the fil… |
+| 2026-11-29 02:18:08 | [CVE-2026-138103](https://nvd.nist.gov/vuln/detail/CVE-2026-138103) | Medium | 5.5 | A vulnerability was detected in ssssssss-team magic-api up to 2.2.2. This issue affects the function saveFile of the fi… |
+| 2026-11-29 02:18:08 | [CVE-2026-138104](https://nvd.nist.gov/vuln/detail/CVE-2026-138104) | Medium | 5.5 | A flaw has been found in ssssssss-team magic-api up to 2.2.2. Impacted is the function push of the file magic-api/src/m… |
 
 ## Data source
 
