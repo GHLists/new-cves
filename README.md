@@ -9,20 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 05:21 UTC
+## Latest list — 2026-11-29 06:18 UTC
 
-New CVEs published between 2026-11-29 04:19 UTC and 2026-11-29 05:21 UTC.
+New CVEs published between 2026-11-29 05:21 UTC and 2026-11-29 06:18 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T05-21-50-421629Z.csv)
+[Full CSV](data/new-cves-2026-11-29T06-18-42-119415Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 05:18:02 | [CVE-2026-138113](https://nvd.nist.gov/vuln/detail/CVE-2026-138113) | Medium | 5.5 | A flaw has been found in metadist synaplan up to 5.6.6. This vulnerability affects the function getUserIdFromRequest of… |
-| 2026-11-29 05:18:07 | [CVE-2026-138165](https://nvd.nist.gov/vuln/detail/CVE-2026-138165) | Critical | 9.3 | A flaw has been found in D-Link R15 up to 1.22. Affected is an unknown function of the file /flupl/nodered of the compo… |
-| 2026-11-29 05:18:09 | [CVE-2026-138166](https://nvd.nist.gov/vuln/detail/CVE-2026-138166) | Medium | 5.5 | A vulnerability has been found in wxiaoqi Spring-Cloud-Platform up to 3.0. Affected by this vulnerability is the functi… |
-| 2026-11-29 05:18:10 | [CVE-2026-138167](https://nvd.nist.gov/vuln/detail/CVE-2026-138167) | Low | 1.9 | A vulnerability was found in OpenHands software-agent-sdk up to 1.64.1. Affected by this issue is the function FileSett… |
-| 2026-11-29 05:18:12 | [CVE-2026-138340](https://nvd.nist.gov/vuln/detail/CVE-2026-138340) | Medium | 6.5 | KDE Smb4K before 4.0.8 mishandles '.' as the name of a share, a different vulnerability than CVE-2025-66003. |
-| 2026-11-29 05:18:12 | [CVE-2026-138341](https://nvd.nist.gov/vuln/detail/CVE-2026-138341) | High | 7.0 | In KDE Smb4K before 4.0.7, the mount helper allows mounting shares with an SMB protocol version before 2.1 (e.g., versi… |
+| 2026-11-29 06:17:50 | [CVE-2026-138168](https://nvd.nist.gov/vuln/detail/CVE-2026-138168) | Low | 2.1 | A vulnerability was determined in itsourcecode Insurance Management System 1.0. This affects an unknown part of the fil… |
+| 2026-11-29 06:17:51 | [CVE-2026-138169](https://nvd.nist.gov/vuln/detail/CVE-2026-138169) | Low | 2.0 | A vulnerability was identified in itsourcecode Insurance Management System 1.0. This vulnerability affects unknown code… |
+| 2026-11-29 06:17:52 | [CVE-2026-138170](https://nvd.nist.gov/vuln/detail/CVE-2026-138170) | Low | 2.1 | A security flaw has been discovered in itsourcecode Event Management System 1.0. This issue affects some unknown proces… |
+| 2026-11-29 06:17:52 | [CVE-2026-138199](https://nvd.nist.gov/vuln/detail/CVE-2026-138199) | High | 8.6 | A vulnerability was found in D-Link DIR-629 1.03.B01 CN. This affects the function dhcps4start of the file /etc/service… |
+| 2026-11-29 06:17:52 | [CVE-2026-138345](https://nvd.nist.gov/vuln/detail/CVE-2026-138345) | High | 7.1 | Y Soft SAFEQ Cloud PC Client for Windows before 2026.09.03.4, when installed or reinstalled with the /USESERVICEACCOUNT… |
 
 ## Data source
 
