@@ -9,19 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 23:20 UTC
+## Latest list — 2026-11-29 00:19 UTC
 
-New CVEs published between 2026-11-28 22:18 UTC and 2026-11-28 23:20 UTC.
+New CVEs published between 2026-11-28 23:20 UTC and 2026-11-29 00:19 UTC.
 
-[Full CSV](data/new-cves-2026-11-28T23-20-31-803457Z.csv)
+[Full CSV](data/new-cves-2026-11-29T00-19-02-279171Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-28 23:16:56 | [CVE-2026-138088](https://nvd.nist.gov/vuln/detail/CVE-2026-138088) | Medium | 5.5 | A vulnerability has been found in SchneeHertz exhentai-manga-manager up to 1.6.16. Affected is the function mangaToLANr… |
-| 2026-11-28 23:16:57 | [CVE-2026-138089](https://nvd.nist.gov/vuln/detail/CVE-2026-138089) | Medium | 5.5 | A vulnerability was found in Youzan ZanProxy up to 5.1.0. Affected by this vulnerability is the function processRedirec… |
-| 2026-11-28 23:16:57 | [CVE-2026-138090](https://nvd.nist.gov/vuln/detail/CVE-2026-138090) | Critical | 9.3 | A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of t… |
-| 2026-11-28 23:16:57 | [CVE-2026-138091](https://nvd.nist.gov/vuln/detail/CVE-2026-138091) | Critical | 9.3 | A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet of the file /goform/te… |
-| 2026-11-28 23:16:58 | [CVE-2026-84040](https://nvd.nist.gov/vuln/detail/CVE-2026-84040) |  |  | Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. |
+| 2026-11-29 00:16:57 | [CVE-2026-138092](https://nvd.nist.gov/vuln/detail/CVE-2026-138092) | Medium | 4.8 | A security flaw has been discovered in ggml-org llama.cpp up to 0.8.0. This vulnerability affects the function ggml_rol… |
+| 2026-11-29 00:16:58 | [CVE-2026-138093](https://nvd.nist.gov/vuln/detail/CVE-2026-138093) | Medium | 6.9 | A weakness has been identified in alexander-torosh yona-cms up to 0.5.0. This issue affects the function loginAction of… |
+| 2026-11-29 00:16:58 | [CVE-2026-138094](https://nvd.nist.gov/vuln/detail/CVE-2026-138094) | Medium | 4.8 | A security vulnerability has been detected in ggml-org llama.cpp up to 0.6.0. Impacted is the function ggml_acc_impl of… |
+| 2026-11-29 00:16:58 | [CVE-2026-138096](https://nvd.nist.gov/vuln/detail/CVE-2026-138096) | Medium | 6.9 | A vulnerability has been found in weison-tech yii2-cms up to 1.0.2. This affects an unknown function of the file protec… |
 
 ## Data source
 
