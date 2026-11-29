@@ -9,22 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 16:18 UTC
+## Latest list — 2026-11-29 17:20 UTC
 
-New CVEs published between 2026-11-29 15:20 UTC and 2026-11-29 16:18 UTC.
+New CVEs published between 2026-11-29 16:18 UTC and 2026-11-29 17:20 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T16-18-35-446697Z.csv)
+[Full CSV](data/new-cves-2026-11-29T17-20-20-864891Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 16:17:50 | [CVE-2015-20131](https://nvd.nist.gov/vuln/detail/CVE-2015-20131) | High | 7.1 | D-Link DIR-820L rev A before 1.06B02 and rev B before 2.03B01 contain a missing authentication vulnerability in the ncc… |
-| 2026-11-29 16:17:51 | [CVE-2017-20292](https://nvd.nist.gov/vuln/detail/CVE-2017-20292) | Critical | 9.3 | Cerio DT-300N CenOS 3.0 firmware through 1.1.12 contains an undocumented operator web account with hard-coded default p… |
-| 2026-11-29 16:17:51 | [CVE-2026-138282](https://nvd.nist.gov/vuln/detail/CVE-2026-138282) | High | 7.7 | A vulnerability was identified in Tenda FH1201 1.2.0.19(946). This affects the function TendaAte of the file /goform/at… |
-| 2026-11-29 16:17:53 | [CVE-2026-138283](https://nvd.nist.gov/vuln/detail/CVE-2026-138283) | Medium | 5.5 | A security flaw has been discovered in Tenda FH1201 1.2.0.19(946). This vulnerability affects the function UploadCfg of… |
-| 2026-11-29 16:17:54 | [CVE-2026-138284](https://nvd.nist.gov/vuln/detail/CVE-2026-138284) | High | 7.7 | A weakness has been identified in Tenda FH1201 1.2.0.19(946). This issue affects the function authSecurityHandler of th… |
-| 2026-11-29 16:17:55 | [CVE-2026-138285](https://nvd.nist.gov/vuln/detail/CVE-2026-138285) | High | 7.7 | A security vulnerability has been detected in Tenda FH1201 1.2.0.19(946). Impacted is the function webCgiGetUploadFile… |
-| 2026-11-29 16:17:55 | [CVE-2026-138382](https://nvd.nist.gov/vuln/detail/CVE-2026-138382) | High | 7.3 | Open Asset Import Library (assimp) 5.3.0 through 6.0.6 contains a use-after-free and double free vulnerability in the I… |
-| 2026-11-29 16:17:55 | [CVE-2026-138383](https://nvd.nist.gov/vuln/detail/CVE-2026-138383) | Low | 2.3 | Gokapi 2.2.4 contains an incomplete fix for CVE-2026-30961 that allows guests holding file request links to bypass the… |
+| 2026-11-29 17:17:27 | [CVE-2026-138286](https://nvd.nist.gov/vuln/detail/CVE-2026-138286) | Critical | 10.0 | A vulnerability was detected in ComputerUseAgent AutoCua up to 0.1.9. The affected element is the function _is_owner_ch… |
+| 2026-11-29 17:17:28 | [CVE-2026-138287](https://nvd.nist.gov/vuln/detail/CVE-2026-138287) | Critical | 9.3 | A flaw has been found in D-Link DSL-2640B 3.0.6.0.41. The impacted element is the function cgiPortMapQrySwitch of the f… |
+| 2026-11-29 17:17:28 | [CVE-2026-138288](https://nvd.nist.gov/vuln/detail/CVE-2026-138288) | Critical | 9.3 | A vulnerability has been found in D-Link DSL-2640B 3.0.6.0.41. This affects the function cgiWanCfg of the file /wancfg.… |
+| 2026-11-29 17:17:28 | [CVE-2026-138289](https://nvd.nist.gov/vuln/detail/CVE-2026-138289) | High | 8.6 | A vulnerability was found in D-Link DSL-2640B 3.0.6.0.41. This impacts the function SecCfgMngr::setDmzHost of the compo… |
 
 ## Data source
 
