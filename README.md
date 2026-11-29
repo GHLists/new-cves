@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 00:19 UTC
+## Latest list — 2026-11-29 01:19 UTC
 
-New CVEs published between 2026-11-28 23:20 UTC and 2026-11-29 00:19 UTC.
+New CVEs published between 2026-11-29 00:19 UTC and 2026-11-29 01:19 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T00-19-02-279171Z.csv)
+[Full CSV](data/new-cves-2026-11-29T01-19-22-817488Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 00:16:57 | [CVE-2026-138092](https://nvd.nist.gov/vuln/detail/CVE-2026-138092) | Medium | 4.8 | A security flaw has been discovered in ggml-org llama.cpp up to 0.8.0. This vulnerability affects the function ggml_rol… |
-| 2026-11-29 00:16:58 | [CVE-2026-138093](https://nvd.nist.gov/vuln/detail/CVE-2026-138093) | Medium | 6.9 | A weakness has been identified in alexander-torosh yona-cms up to 0.5.0. This issue affects the function loginAction of… |
-| 2026-11-29 00:16:58 | [CVE-2026-138094](https://nvd.nist.gov/vuln/detail/CVE-2026-138094) | Medium | 4.8 | A security vulnerability has been detected in ggml-org llama.cpp up to 0.6.0. Impacted is the function ggml_acc_impl of… |
-| 2026-11-29 00:16:58 | [CVE-2026-138096](https://nvd.nist.gov/vuln/detail/CVE-2026-138096) | Medium | 6.9 | A vulnerability has been found in weison-tech yii2-cms up to 1.0.2. This affects an unknown function of the file protec… |
+| 2026-11-29 01:16:57 | [CVE-2026-138097](https://nvd.nist.gov/vuln/detail/CVE-2026-138097) | Medium | 6.9 | A vulnerability was found in weison-tech yii2-cms up to 1.0.2. This impacts the function isActive of the file AccessCon… |
+| 2026-11-29 01:16:57 | [CVE-2026-138098](https://nvd.nist.gov/vuln/detail/CVE-2026-138098) | Medium | 6.9 | A vulnerability was determined in weison-tech yii2-cms up to 1.0.2. Affected is an unknown function of the file protect… |
+| 2026-11-29 01:16:58 | [CVE-2026-138099](https://nvd.nist.gov/vuln/detail/CVE-2026-138099) | High | 7.7 | A vulnerability was identified in Tenda AC10U 1.18.6. Affected by this vulnerability is the function readUsb of the com… |
+| 2026-11-29 01:16:58 | [CVE-2026-138100](https://nvd.nist.gov/vuln/detail/CVE-2026-138100) | Medium | 5.5 | A security flaw has been discovered in MassGen up to 0.1.97. Affected by this issue is the function __init__ of the fil… |
 
 ## Data source
 
