@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 10:18 UTC
+## Latest list — 2026-11-29 11:21 UTC
 
-New CVEs published between 2026-11-29 09:20 UTC and 2026-11-29 10:18 UTC.
+New CVEs published between 2026-11-29 10:18 UTC and 2026-11-29 11:21 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T10-18-34-645427Z.csv)
+[Full CSV](data/new-cves-2026-11-29T11-21-11-419195Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 10:16:58 | [CVE-2026-138211](https://nvd.nist.gov/vuln/detail/CVE-2026-138211) | Low | 2.1 | A vulnerability was identified in CCExtractor up to 0.96.6. This affects the function process_avc_sample of the file sr… |
-| 2026-11-29 10:16:58 | [CVE-2026-138212](https://nvd.nist.gov/vuln/detail/CVE-2026-138212) | Low | 0.9 | A security flaw has been discovered in CCExtractor up to 0.96.6. This impacts the function sei_message of the file src/… |
-| 2026-11-29 10:16:58 | [CVE-2026-138213](https://nvd.nist.gov/vuln/detail/CVE-2026-138213) | Low | 2.1 | A weakness has been identified in KhronosGroup KTX-Software up to 5.0.0-rc2. Affected is the function printKTX2Info2/pr… |
-| 2026-11-29 10:16:58 | [CVE-2026-138214](https://nvd.nist.gov/vuln/detail/CVE-2026-138214) | Low | 2.1 | A security vulnerability has been detected in OSGeo libgeotiff up to 1.7.4. Affected by this vulnerability is the funct… |
+| 2026-11-29 11:16:57 | [CVE-2026-138215](https://nvd.nist.gov/vuln/detail/CVE-2026-138215) | Low | 2.1 | A vulnerability was detected in OSGeo libgeotiff up to 1.7.4. Affected by this issue is the function GTIFProj4ToLatLong… |
+| 2026-11-29 11:16:59 | [CVE-2026-138216](https://nvd.nist.gov/vuln/detail/CVE-2026-138216) | Low | 2.1 | A flaw has been found in kyz libmspack up to 1.11. This affects the function print_dir of the file test/chminfo.c of th… |
+| 2026-11-29 11:16:59 | [CVE-2026-138217](https://nvd.nist.gov/vuln/detail/CVE-2026-138217) | Low | 2.1 | A vulnerability has been found in itsourcecode Insurance Management System 1.0. This vulnerability affects unknown code… |
+| 2026-11-29 11:16:59 | [CVE-2026-138218](https://nvd.nist.gov/vuln/detail/CVE-2026-138218) | Medium | 5.5 | A vulnerability was found in itsourcecode Stock Management System 1.0. This issue affects some unknown processing of th… |
 
 ## Data source
 
