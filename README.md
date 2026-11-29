@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 09:20 UTC
+## Latest list — 2026-11-29 10:18 UTC
 
-New CVEs published between 2026-11-29 08:20 UTC and 2026-11-29 09:20 UTC.
+New CVEs published between 2026-11-29 09:20 UTC and 2026-11-29 10:18 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T09-20-36-383455Z.csv)
+[Full CSV](data/new-cves-2026-11-29T10-18-34-645427Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 09:16:55 | [CVE-2026-138207](https://nvd.nist.gov/vuln/detail/CVE-2026-138207) | Low | 1.9 | A flaw has been found in letta-ai letta-code up to 0.34.71. This issue affects the function loadPermissions of the file… |
-| 2026-11-29 09:16:56 | [CVE-2026-138208](https://nvd.nist.gov/vuln/detail/CVE-2026-138208) | Low | 2.1 | A vulnerability has been found in MediaArea MediaInfoLib up to 26.10. Impacted is the function File_Mpeg4::moov_trak_md… |
-| 2026-11-29 09:16:56 | [CVE-2026-138209](https://nvd.nist.gov/vuln/detail/CVE-2026-138209) | Low | 2.1 | A vulnerability was found in BBC bmx up to 1.7. The affected element is the function GetReferencedPackage of the file s… |
-| 2026-11-29 09:16:56 | [CVE-2026-138210](https://nvd.nist.gov/vuln/detail/CVE-2026-138210) | Low | 2.1 | A vulnerability was determined in BBC bmx 1.6.0. The impacted element is the function mxf_get_ul of the file deps/libMX… |
+| 2026-11-29 10:16:58 | [CVE-2026-138211](https://nvd.nist.gov/vuln/detail/CVE-2026-138211) | Low | 2.1 | A vulnerability was identified in CCExtractor up to 0.96.6. This affects the function process_avc_sample of the file sr… |
+| 2026-11-29 10:16:58 | [CVE-2026-138212](https://nvd.nist.gov/vuln/detail/CVE-2026-138212) | Low | 0.9 | A security flaw has been discovered in CCExtractor up to 0.96.6. This impacts the function sei_message of the file src/… |
+| 2026-11-29 10:16:58 | [CVE-2026-138213](https://nvd.nist.gov/vuln/detail/CVE-2026-138213) | Low | 2.1 | A weakness has been identified in KhronosGroup KTX-Software up to 5.0.0-rc2. Affected is the function printKTX2Info2/pr… |
+| 2026-11-29 10:16:58 | [CVE-2026-138214](https://nvd.nist.gov/vuln/detail/CVE-2026-138214) | Low | 2.1 | A security vulnerability has been detected in OSGeo libgeotiff up to 1.7.4. Affected by this vulnerability is the funct… |
 
 ## Data source
 
