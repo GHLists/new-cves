@@ -9,17 +9,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 20:20 UTC
+## Latest list — 2026-11-29 21:20 UTC
 
-New CVEs published between 2026-11-29 19:18 UTC and 2026-11-29 20:20 UTC.
+New CVEs published between 2026-11-29 20:20 UTC and 2026-11-29 21:20 UTC.
 
-[Full CSV](data/new-cves-2026-11-29T20-20-20-446349Z.csv)
+[Full CSV](data/new-cves-2026-11-29T21-20-17-0463Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-29 20:16:57 | [CVE-2026-138307](https://nvd.nist.gov/vuln/detail/CVE-2026-138307) | Low | 2.1 | A vulnerability has been found in itsourcecode Stock Management System 1.0. This issue affects some unknown processing… |
-| 2026-11-29 20:16:58 | [CVE-2026-138308](https://nvd.nist.gov/vuln/detail/CVE-2026-138308) | Low | 2.1 | A vulnerability was determined in Ylianst MeshCentral up to 1.3.1. The affected element is the function serverCommandAd… |
-| 2026-11-29 20:16:58 | [CVE-2026-138309](https://nvd.nist.gov/vuln/detail/CVE-2026-138309) | Medium | 5.5 | A vulnerability was identified in lettoz libnodave up to 0.8.5. The impacted element is the function _daveSetupReceived… |
+| 2026-11-29 21:17:00 | [CVE-2026-102961](https://nvd.nist.gov/vuln/detail/CVE-2026-102961) | Medium | 5.9 | Zephyr's IPv6, IPv4 and IEEE 802.15.4 (6LoWPAN) fragment reassembly implementations each keep a global reassembly cache… |
+| 2026-11-29 21:17:01 | [CVE-2026-104376](https://nvd.nist.gov/vuln/detail/CVE-2026-104376) | High | 7.7 | The kernel object core framework (kernel/obj_core.c) linked every participating kernel object (semaphores, mutexes, mes… |
+| 2026-11-29 21:17:01 | [CVE-2026-104377](https://nvd.nist.gov/vuln/detail/CVE-2026-104377) | Low | 3.7 | The Zephyr TFTP client library (subsys/net/lib/tftp/tftp_client.c) reports server ERROR packets to the application thro… |
+| 2026-11-29 21:17:01 | [CVE-2026-104378](https://nvd.nist.gov/vuln/detail/CVE-2026-104378) | High | 8.8 | The Synopsys DesignWare I3C controller driver (drivers/i3c/i3c_dw.c) builds one command descriptor per target when issu… |
+| 2026-11-29 21:17:01 | [CVE-2026-104379](https://nvd.nist.gov/vuln/detail/CVE-2026-104379) | Medium | 5.9 | net_if_try_send_data() in subsys/net/ip/net_if.c reads net_pkt_family(pkt) a second time after calling net_ipv6_prepare… |
+| 2026-11-29 21:17:01 | [CVE-2026-104929](https://nvd.nist.gov/vuln/detail/CVE-2026-104929) | Medium | 6.5 | The STM32WBA HCI driver (drivers/bluetooth/hci/hci_stm32wba.c) receives every HCI event and ACL/ISO packet from the ST… |
+| 2026-11-29 21:17:01 | [CVE-2026-104930](https://nvd.nist.gov/vuln/detail/CVE-2026-104930) | Medium | 5.9 | The STM32 Ethernet driver built with CONFIG_ETH_STM32_HAL_API_V2 can stop receiving permanently after it drops one fram… |
+| 2026-11-29 21:17:01 | [CVE-2026-105415](https://nvd.nist.gov/vuln/detail/CVE-2026-105415) | High | 7.0 | The Espressif MCPWM PWM driver (drivers/pwm/pwm_mc_esp32.c) indexed its per-channel configuration array config->channel… |
+| 2026-11-29 21:17:02 | [CVE-2026-130477](https://nvd.nist.gov/vuln/detail/CVE-2026-130477) | High | 8.8 | In the kernel's user-mode object management, unref_check() in kernel/userspace/userspace.c frees a dynamically allocate… |
+| 2026-11-29 21:17:02 | [CVE-2026-138310](https://nvd.nist.gov/vuln/detail/CVE-2026-138310) | Medium | 5.5 | A security flaw has been discovered in lettoz libnodave up to 0.8.5. This affects the function _daveReadISOPacket of th… |
+| 2026-11-29 21:17:02 | [CVE-2026-138311](https://nvd.nist.gov/vuln/detail/CVE-2026-138311) | High | 8.7 | A weakness has been identified in RT-Thread 5.3.0. This impacts the function get_rx_value64_of of the file components/d… |
+| 2026-11-29 21:17:02 | [CVE-2026-138312](https://nvd.nist.gov/vuln/detail/CVE-2026-138312) | Low | 1.9 | A security vulnerability has been detected in RT-Thread up to 5.3.0. Affected is the function pipe_fops_ioctl of the fi… |
+| 2026-11-29 21:17:02 | [CVE-2026-138313](https://nvd.nist.gov/vuln/detail/CVE-2026-138313) | Low | 1.9 | A vulnerability was detected in RT-Thread up to 5.3.0. Affected by this vulnerability is the function _graphic_read/_gr… |
+| 2026-11-29 21:17:02 | [CVE-2026-95821](https://nvd.nist.gov/vuln/detail/CVE-2026-95821) | Medium | 6.5 | The SOCKS5 client in subsys/net/lib/socks/socks.c passes the addresses of two of socks5_tcp_connect()'s own stack varia… |
 
 ## Data source
 
