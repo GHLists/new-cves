@@ -9,18 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 02:21 UTC
+## Latest list — 2026-11-30 03:20 UTC
 
-New CVEs published between 2026-11-30 01:20 UTC and 2026-11-30 02:21 UTC.
+New CVEs published between 2026-11-30 02:21 UTC and 2026-11-30 03:20 UTC.
 
-[Full CSV](data/new-cves-2026-11-30T02-21-27-449835Z.csv)
+[Full CSV](data/new-cves-2026-11-30T03-20-15-967929Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-30 02:17:48 | [CVE-2026-131924](https://nvd.nist.gov/vuln/detail/CVE-2026-131924) | Medium | 6.1 | LiteSpeed Web Server (LSWS) before 6.3.7 build 10 allows a shared-hosting tenant to execute code under a specific unint… |
-| 2026-11-30 02:17:48 | [CVE-2026-138356](https://nvd.nist.gov/vuln/detail/CVE-2026-138356) | High | 8.5 | A vulnerability was found in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected is an unknown function of the file applic… |
-| 2026-11-30 02:17:48 | [CVE-2026-138357](https://nvd.nist.gov/vuln/detail/CVE-2026-138357) | High | 8.6 | A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this vulnerability is an unknown… |
-| 2026-11-30 02:17:49 | [CVE-2026-138358](https://nvd.nist.gov/vuln/detail/CVE-2026-138358) | High | 8.6 | A vulnerability was identified in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this issue is the function http_i… |
+| 2026-11-30 03:17:28 | [CVE-2026-138359](https://nvd.nist.gov/vuln/detail/CVE-2026-138359) | Low | 2.1 | A security flaw has been discovered in itsourcecode Stock Management System 1.0. This affects an unknown part of the fi… |
+| 2026-11-30 03:17:28 | [CVE-2026-138360](https://nvd.nist.gov/vuln/detail/CVE-2026-138360) | Low | 2.1 | A weakness has been identified in itsourcecode Stock Management System 1.0. This vulnerability affects unknown code of… |
+| 2026-11-30 03:17:28 | [CVE-2026-138361](https://nvd.nist.gov/vuln/detail/CVE-2026-138361) | Critical | 9.3 | A security vulnerability has been detected in D-Link R18 1.20.B01. This issue affects the function is_session_valid of… |
+| 2026-11-30 03:17:28 | [CVE-2026-138362](https://nvd.nist.gov/vuln/detail/CVE-2026-138362) | Critical | 9.3 | A vulnerability was detected in D-Link R18 A1 1.20.B01. Impacted is the function GetDeviceSettings of the component htt… |
+| 2026-11-30 03:17:28 | [CVE-2026-138363](https://nvd.nist.gov/vuln/detail/CVE-2026-138363) | Medium | 5.5 | A flaw has been found in Open5GS 2.8.0. The affected element is the function pcf_metrics_inst_by_slice_add of the file… |
 
 ## Data source
 
