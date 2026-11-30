@@ -9,27 +9,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 20:19 UTC
+## Latest list — 2026-11-30 21:20 UTC
 
-New CVEs published between 2026-11-30 19:19 UTC and 2026-11-30 20:19 UTC.
+New CVEs published between 2026-11-30 20:19 UTC and 2026-11-30 21:20 UTC.
 
-[Full CSV](data/new-cves-2026-11-30T20-19-10-423528Z.csv)
+[Full CSV](data/new-cves-2026-11-30T21-20-36-037002Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-30 20:17:43 | [CVE-2026-104815](https://nvd.nist.gov/vuln/detail/CVE-2026-104815) | Medium | 6.7 | LibreOffice Calc can take the data of a pivot table or a database range from a database that the document names by addr… |
-| 2026-11-30 20:17:45 | [CVE-2026-116770](https://nvd.nist.gov/vuln/detail/CVE-2026-116770) | Critical | 9.0 | The Host Group Updater, a standalone tool available with Secure Access prior to 14.10, has a security vulnerability tha… |
-| 2026-11-30 20:17:45 | [CVE-2026-125628](https://nvd.nist.gov/vuln/detail/CVE-2026-125628) | High | 7.5 | A **type confusion** has been found in the ldapsrv_do_call() function in ldap_backend.c of the LDAP server in the **Sam… |
-| 2026-11-30 20:17:46 | [CVE-2026-126796](https://nvd.nist.gov/vuln/detail/CVE-2026-126796) | Medium | 6.7 | A LibreOffice Writer document can contain its own database. When the document was opened, that database was registered… |
-| 2026-11-30 20:17:56 | [CVE-2026-139855](https://nvd.nist.gov/vuln/detail/CVE-2026-139855) | Low | 2.1 | A weakness has been identified in SourceCodester Student Grading System 1.0. This issue affects some unknown processing… |
-| 2026-11-30 20:17:56 | [CVE-2026-140025](https://nvd.nist.gov/vuln/detail/CVE-2026-140025) | Medium | 4.6 | Improper Resolution of Path Equivalence (CWE-41) in the active content confirmation of PeaZip from 10.5.0 before 11.3.0… |
-| 2026-11-30 20:17:56 | [CVE-2026-140033](https://nvd.nist.gov/vuln/detail/CVE-2026-140033) | High | 8.6 | Shift Crypto BitBox02 firmware before 9.26.2 and bootloader before 1.2.0 contain an out-of-bounds write in hid_req() th… |
-| 2026-11-30 20:17:57 | [CVE-2026-140034](https://nvd.nist.gov/vuln/detail/CVE-2026-140034) | Medium | 6.8 | Fraunhofer HHI VVdeC 3.3.0 contains a NULL pointer dereference vulnerability in DecLibParser::xDecodeSliceHead() that a… |
-| 2026-11-30 20:17:57 | [CVE-2026-140035](https://nvd.nist.gov/vuln/detail/CVE-2026-140035) | Medium | 6.8 | Fraunhofer HHI VVdeC 3.3.0 contains a NULL pointer dereference vulnerability in Picture::getSubPicBuf() that allows att… |
-| 2026-11-30 20:17:57 | [CVE-2026-140036](https://nvd.nist.gov/vuln/detail/CVE-2026-140036) | Medium | 6.8 | GPAC through 26.07.0 contains a NULL pointer dereference vulnerability in gf_scene_ns_new() in src/compositor/scene_ns.… |
-| 2026-11-30 20:17:57 | [CVE-2026-140037](https://nvd.nist.gov/vuln/detail/CVE-2026-140037) | High | 7.1 | GPAC through 26.07.0 contains a stack-based buffer overflow in SDP_IsDynamicPayload() in src/ietf/sdp.c that allows att… |
-| 2026-11-30 20:17:58 | [CVE-2026-5202](https://nvd.nist.gov/vuln/detail/CVE-2026-5202) | Medium | 6.7 | LibreOffice documents can link to external content, such as images, objects, sounds and database data, and ask the user… |
-| 2026-11-30 20:17:58 | [CVE-2026-63271](https://nvd.nist.gov/vuln/detail/CVE-2026-63271) | Medium | 6.7 | LibreOffice presentations can link to sounds, and SVG images and XHTML documents can link to images and objects. A craf… |
+| 2026-11-30 21:17:16 | [CVE-2026-125019](https://nvd.nist.gov/vuln/detail/CVE-2026-125019) | High | 8.6 | Improper privilege management in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a delegated, non-… |
+| 2026-11-30 21:17:16 | [CVE-2026-125083](https://nvd.nist.gov/vuln/detail/CVE-2026-125083) | High | 7.6 | The vault-auth plugin in Kong Gateway Enterprise and Kong AI Gateway does not escape the access token in the HashiCorp… |
+| 2026-11-30 21:17:17 | [CVE-2026-125088](https://nvd.nist.gov/vuln/detail/CVE-2026-125088) | High | 8.6 | Incorrect authorization in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a workspace-scoped admi… |
+| 2026-11-30 21:17:17 | [CVE-2026-125089](https://nvd.nist.gov/vuln/detail/CVE-2026-125089) | High | 8.3 | The graphql-proxy-cache-advanced plugin in Kong Gateway Enterprise and Kong AI Gateway can serve a cached response to a… |
+| 2026-11-30 21:17:17 | [CVE-2026-125092](https://nvd.nist.gov/vuln/detail/CVE-2026-125092) | High | 7.0 | Kong Gateway Enterprise and Kong AI Gateway match Routes using the raw request target including a URI fragment, allowin… |
+| 2026-11-30 21:17:18 | [CVE-2026-128967](https://nvd.nist.gov/vuln/detail/CVE-2026-128967) | High | 7.0 | The ldap-auth and ldap-auth-advanced plugins in Kong Gateway Enterprise and Kong AI Gateway key their credential cache… |
+| 2026-11-30 21:17:24 | [CVE-2026-137190](https://nvd.nist.gov/vuln/detail/CVE-2026-137190) | High | 7.0 | Vite+ is a unified toolchain and entry point for web development. From 0.3.3 until 1.5.1, the global vp command line in… |
+| 2026-11-30 21:17:24 | [CVE-2026-137191](https://nvd.nist.gov/vuln/detail/CVE-2026-137191) | High | 7.8 | Vite+ is a unified toolchain and entry point for web development. From 0.2.9 until 1.5.1, the global vp setup path down… |
+| 2026-11-30 21:17:25 | [CVE-2026-137196](https://nvd.nist.gov/vuln/detail/CVE-2026-137196) | Medium | 6.3 | Glob matches files using patterns the shell uses. From 13.0.5 until 14.0.6, the Ignore class in src/ignore.ts does not… |
+| 2026-11-30 21:17:25 | [CVE-2026-137197](https://nvd.nist.gov/vuln/detail/CVE-2026-137197) | High | 8.1 | cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.8 and 7.1.1, applications runnin… |
+| 2026-11-30 21:17:25 | [CVE-2026-137198](https://nvd.nist.gov/vuln/detail/CVE-2026-137198) | High | 8.3 | cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. From 6.0.6 until 6.0.7 and from 7.0.4 until 7… |
+| 2026-11-30 21:17:25 | [CVE-2026-137199](https://nvd.nist.gov/vuln/detail/CVE-2026-137199) | Critical | 9.2 | cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.7 and 7.1.0, Windows application… |
+| 2026-11-30 21:17:25 | [CVE-2026-137200](https://nvd.nist.gov/vuln/detail/CVE-2026-137200) | High | 7.5 | Socket.IO enables bidirectional and low-latency communication for every platform. Prior to Engine.IO 6.6.12, a remote u… |
+| 2026-11-30 21:17:26 | [CVE-2026-137930](https://nvd.nist.gov/vuln/detail/CVE-2026-137930) | Medium | 5.9 | Improper removal of sensitive information before transfer in the redirect handling of the http_request tool in Strands… |
+| 2026-11-30 21:17:30 | [CVE-2026-139856](https://nvd.nist.gov/vuln/detail/CVE-2026-139856) | Medium | 5.5 | A security vulnerability has been detected in Dromara Jpom up to 2.11.13. Impacted is the function listPage of the file… |
+| 2026-11-30 21:17:30 | [CVE-2026-139857](https://nvd.nist.gov/vuln/detail/CVE-2026-139857) | Low | 2.1 | A vulnerability was detected in Dromara Jpom up to 2.11.14. The affected element is the function toIndex of the file mo… |
+| 2026-11-30 21:17:30 | [CVE-2026-139994](https://nvd.nist.gov/vuln/detail/CVE-2026-139994) | Medium | 4.7 | React Router is a router for React. From 7.11.0 until 7.18.4 and 8.4.0, react Router's unstable RSC Data mode and RSC F… |
+| 2026-11-30 21:17:31 | [CVE-2026-139996](https://nvd.nist.gov/vuln/detail/CVE-2026-139996) | High | 7.4 | React Router is a router for React. From 7.0.0 until 7.18.5 and 8.5.1, React Router Framework mode contains a prototype… |
+| 2026-11-30 21:17:33 | [CVE-2026-92440](https://nvd.nist.gov/vuln/detail/CVE-2026-92440) | High | 7.0 | Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is or… |
+| 2026-11-30 21:17:33 | [CVE-2026-93329](https://nvd.nist.gov/vuln/detail/CVE-2026-93329) | High | 8.7 | A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud Gemin… |
 
 ## Data source
 
