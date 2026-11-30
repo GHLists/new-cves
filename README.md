@@ -9,19 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 06:18 UTC
+## Latest list — 2026-11-30 07:19 UTC
 
-New CVEs published between 2026-11-30 05:18 UTC and 2026-11-30 06:18 UTC.
+New CVEs published between 2026-11-30 06:18 UTC and 2026-11-30 07:19 UTC.
 
-[Full CSV](data/new-cves-2026-11-30T06-18-38-554353Z.csv)
+[Full CSV](data/new-cves-2026-11-30T07-19-57-335811Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-30 06:17:22 | [CVE-2026-134923](https://nvd.nist.gov/vuln/detail/CVE-2026-134923) |  |  | Rejected reason: Red Hat Product Security has come to the conclusion that this CVE is not needed. |
-| 2026-11-30 06:17:24 | [CVE-2026-138388](https://nvd.nist.gov/vuln/detail/CVE-2026-138388) | Low | 1.9 | A security vulnerability has been detected in matt1398 claude-devtools up to 0.5.0. This impacts the function registerS… |
-| 2026-11-30 06:17:25 | [CVE-2026-138389](https://nvd.nist.gov/vuln/detail/CVE-2026-138389) | Medium | 5.5 | A vulnerability was detected in agent0ai agent-zero up to 2.16. Affected is the function requires_auth of the file help… |
-| 2026-11-30 06:17:25 | [CVE-2026-138390](https://nvd.nist.gov/vuln/detail/CVE-2026-138390) | Low | 2.0 | A flaw has been found in agent0ai agent-zero up to 2.16. Affected by this vulnerability is the function InfectionChecke… |
-| 2026-11-30 06:17:25 | [CVE-2026-138391](https://nvd.nist.gov/vuln/detail/CVE-2026-138391) | Critical | 9.3 | A vulnerability has been found in D-Link DI-8100 16.07.26A1. Affected by this issue is the function httpd_do_recv of th… |
+| 2026-11-30 07:16:45 | [CVE-2026-137691](https://nvd.nist.gov/vuln/detail/CVE-2026-137691) | Medium | 6.1 | A reflected cross-site scripting (XSS) vulnerability exists in the web interface of the GeoVision GV-FR2020 IP Camera d… |
+| 2026-11-30 07:16:46 | [CVE-2026-138392](https://nvd.nist.gov/vuln/detail/CVE-2026-138392) | Critical | 9.4 | A vulnerability was found in Tenda CP3 Pro 27.5.52.101. This affects the function CNetApp::OnConfigNetwork of the file… |
+| 2026-11-30 07:16:46 | [CVE-2026-138393](https://nvd.nist.gov/vuln/detail/CVE-2026-138393) | Low | 2.1 | A vulnerability was determined in SciSharp BotSharp. This vulnerability affects the function ExecuteSqlQuery of the fil… |
+| 2026-11-30 07:16:47 | [CVE-2026-138394](https://nvd.nist.gov/vuln/detail/CVE-2026-138394) | Medium | 5.5 | A vulnerability was identified in romzes13 WorkOrderCMS 0.1.0. This issue affects the function deleteWorkorder of the f… |
+| 2026-11-30 07:16:47 | [CVE-2026-138395](https://nvd.nist.gov/vuln/detail/CVE-2026-138395) | Medium | 5.5 | A security flaw has been discovered in Black-coffe easy-php-cms 4ca1f761d05fd819b202daf1355ff46881a8f93a/acbb257b2afbf1… |
+| 2026-11-30 07:16:47 | [CVE-2026-138650](https://nvd.nist.gov/vuln/detail/CVE-2026-138650) | High | 8.7 | Property Management System developed by ChanGate has a SQL Injection vulnerability. Authenticated remote attackers can… |
+| 2026-11-30 07:16:47 | [CVE-2026-138651](https://nvd.nist.gov/vuln/detail/CVE-2026-138651) | High | 8.7 | Property Management System developed by ChanGate has a SQL Injection vulnerability, allowing authenticated remote attac… |
 
 ## Data source
 
