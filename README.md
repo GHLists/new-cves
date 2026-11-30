@@ -9,20 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 01:20 UTC
+## Latest list — 2026-11-30 02:21 UTC
 
-New CVEs published between 2026-11-30 00:21 UTC and 2026-11-30 01:20 UTC.
+New CVEs published between 2026-11-30 01:20 UTC and 2026-11-30 02:21 UTC.
 
-[Full CSV](data/new-cves-2026-11-30T01-20-51-997914Z.csv)
+[Full CSV](data/new-cves-2026-11-30T02-21-27-449835Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-30 01:17:03 | [CVE-2026-120359](https://nvd.nist.gov/vuln/detail/CVE-2026-120359) |  |  | FindBin::libs versions from 4.1.0 before 5.4.0 for Perl add the current directory to LD_LIBRARY_PATH with the ld_lib op… |
-| 2026-11-30 01:17:03 | [CVE-2026-120361](https://nvd.nist.gov/vuln/detail/CVE-2026-120361) |  |  | FindBin::Bin versions from 4.0.1 before 5.4.0 for Perl execute code from the script's directory name via a string eval.… |
-| 2026-11-30 01:17:04 | [CVE-2026-138337](https://nvd.nist.gov/vuln/detail/CVE-2026-138337) | Low | 2.1 | A vulnerability was found in jarun buku up to 5.1. Affected by this issue is the function BookmarkModelView of the file… |
-| 2026-11-30 01:17:04 | [CVE-2026-138354](https://nvd.nist.gov/vuln/detail/CVE-2026-138354) | High | 8.6 | A flaw has been found in Tenda AC6 15.03.05.19. This affects the function GetValue in the library libCfm.so of the file… |
-| 2026-11-30 01:17:04 | [CVE-2026-138355](https://nvd.nist.gov/vuln/detail/CVE-2026-138355) | Critical | 9.3 | A vulnerability has been found in D-Link R95 1.04B04Beta. This impacts the function SetTriggerPPPoEValidate of the file… |
-| 2026-11-30 01:17:04 | [CVE-2026-120362](https://nvd.nist.gov/vuln/detail/CVE-2026-120362) |  |  | Email::Address::XS versions before 1.06 for Perl allow injection of extra addresses when formatting a display name that… |
+| 2026-11-30 02:17:48 | [CVE-2026-131924](https://nvd.nist.gov/vuln/detail/CVE-2026-131924) | Medium | 6.1 | LiteSpeed Web Server (LSWS) before 6.3.7 build 10 allows a shared-hosting tenant to execute code under a specific unint… |
+| 2026-11-30 02:17:48 | [CVE-2026-138356](https://nvd.nist.gov/vuln/detail/CVE-2026-138356) | High | 8.5 | A vulnerability was found in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected is an unknown function of the file applic… |
+| 2026-11-30 02:17:48 | [CVE-2026-138357](https://nvd.nist.gov/vuln/detail/CVE-2026-138357) | High | 8.6 | A vulnerability was determined in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this vulnerability is an unknown… |
+| 2026-11-30 02:17:49 | [CVE-2026-138358](https://nvd.nist.gov/vuln/detail/CVE-2026-138358) | High | 8.6 | A vulnerability was identified in D-Link DMS-3130 and DXS-3130 1.20.P006. Affected by this issue is the function http_i… |
 
 ## Data source
 
