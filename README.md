@@ -9,34 +9,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 21:20 UTC
+## Latest list — 2026-11-30 22:20 UTC
 
-New CVEs published between 2026-11-30 20:19 UTC and 2026-11-30 21:20 UTC.
+New CVEs published between 2026-11-30 21:20 UTC and 2026-11-30 22:20 UTC.
 
-[Full CSV](data/new-cves-2026-11-30T21-20-36-037002Z.csv)
+[Full CSV](data/new-cves-2026-11-30T22-20-59-311557Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-30 21:17:16 | [CVE-2026-125019](https://nvd.nist.gov/vuln/detail/CVE-2026-125019) | High | 8.6 | Improper privilege management in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a delegated, non-… |
-| 2026-11-30 21:17:16 | [CVE-2026-125083](https://nvd.nist.gov/vuln/detail/CVE-2026-125083) | High | 7.6 | The vault-auth plugin in Kong Gateway Enterprise and Kong AI Gateway does not escape the access token in the HashiCorp… |
-| 2026-11-30 21:17:17 | [CVE-2026-125088](https://nvd.nist.gov/vuln/detail/CVE-2026-125088) | High | 8.6 | Incorrect authorization in the Admins API of Kong Gateway Enterprise and Kong AI Gateway allows a workspace-scoped admi… |
-| 2026-11-30 21:17:17 | [CVE-2026-125089](https://nvd.nist.gov/vuln/detail/CVE-2026-125089) | High | 8.3 | The graphql-proxy-cache-advanced plugin in Kong Gateway Enterprise and Kong AI Gateway can serve a cached response to a… |
-| 2026-11-30 21:17:17 | [CVE-2026-125092](https://nvd.nist.gov/vuln/detail/CVE-2026-125092) | High | 7.0 | Kong Gateway Enterprise and Kong AI Gateway match Routes using the raw request target including a URI fragment, allowin… |
-| 2026-11-30 21:17:18 | [CVE-2026-128967](https://nvd.nist.gov/vuln/detail/CVE-2026-128967) | High | 7.0 | The ldap-auth and ldap-auth-advanced plugins in Kong Gateway Enterprise and Kong AI Gateway key their credential cache… |
-| 2026-11-30 21:17:24 | [CVE-2026-137190](https://nvd.nist.gov/vuln/detail/CVE-2026-137190) | High | 7.0 | Vite+ is a unified toolchain and entry point for web development. From 0.3.3 until 1.5.1, the global vp command line in… |
-| 2026-11-30 21:17:24 | [CVE-2026-137191](https://nvd.nist.gov/vuln/detail/CVE-2026-137191) | High | 7.8 | Vite+ is a unified toolchain and entry point for web development. From 0.2.9 until 1.5.1, the global vp setup path down… |
-| 2026-11-30 21:17:25 | [CVE-2026-137196](https://nvd.nist.gov/vuln/detail/CVE-2026-137196) | Medium | 6.3 | Glob matches files using patterns the shell uses. From 13.0.5 until 14.0.6, the Ignore class in src/ignore.ts does not… |
-| 2026-11-30 21:17:25 | [CVE-2026-137197](https://nvd.nist.gov/vuln/detail/CVE-2026-137197) | High | 8.1 | cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.8 and 7.1.1, applications runnin… |
-| 2026-11-30 21:17:25 | [CVE-2026-137198](https://nvd.nist.gov/vuln/detail/CVE-2026-137198) | High | 8.3 | cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. From 6.0.6 until 6.0.7 and from 7.0.4 until 7… |
-| 2026-11-30 21:17:25 | [CVE-2026-137199](https://nvd.nist.gov/vuln/detail/CVE-2026-137199) | Critical | 9.2 | cross-spawn is a cross-platform solution for Node.js spawn and spawnSync. Prior to 6.0.7 and 7.1.0, Windows application… |
-| 2026-11-30 21:17:25 | [CVE-2026-137200](https://nvd.nist.gov/vuln/detail/CVE-2026-137200) | High | 7.5 | Socket.IO enables bidirectional and low-latency communication for every platform. Prior to Engine.IO 6.6.12, a remote u… |
-| 2026-11-30 21:17:26 | [CVE-2026-137930](https://nvd.nist.gov/vuln/detail/CVE-2026-137930) | Medium | 5.9 | Improper removal of sensitive information before transfer in the redirect handling of the http_request tool in Strands… |
-| 2026-11-30 21:17:30 | [CVE-2026-139856](https://nvd.nist.gov/vuln/detail/CVE-2026-139856) | Medium | 5.5 | A security vulnerability has been detected in Dromara Jpom up to 2.11.13. Impacted is the function listPage of the file… |
-| 2026-11-30 21:17:30 | [CVE-2026-139857](https://nvd.nist.gov/vuln/detail/CVE-2026-139857) | Low | 2.1 | A vulnerability was detected in Dromara Jpom up to 2.11.14. The affected element is the function toIndex of the file mo… |
-| 2026-11-30 21:17:30 | [CVE-2026-139994](https://nvd.nist.gov/vuln/detail/CVE-2026-139994) | Medium | 4.7 | React Router is a router for React. From 7.11.0 until 7.18.4 and 8.4.0, react Router's unstable RSC Data mode and RSC F… |
-| 2026-11-30 21:17:31 | [CVE-2026-139996](https://nvd.nist.gov/vuln/detail/CVE-2026-139996) | High | 7.4 | React Router is a router for React. From 7.0.0 until 7.18.5 and 8.5.1, React Router Framework mode contains a prototype… |
-| 2026-11-30 21:17:33 | [CVE-2026-92440](https://nvd.nist.gov/vuln/detail/CVE-2026-92440) | High | 7.0 | Incorrect route priority calculation in Kong Gateway Enterprise and Kong AI Gateway, when route_match_calculation is or… |
-| 2026-11-30 21:17:33 | [CVE-2026-93329](https://nvd.nist.gov/vuln/detail/CVE-2026-93329) | High | 8.7 | A Confused Deputy and Server-Side Request Forgery (SSRF) vulnerability in the /api-proxy endpoint in Google Cloud Gemin… |
+| 2026-11-30 22:17:26 | [CVE-2026-126783](https://nvd.nist.gov/vuln/detail/CVE-2026-126783) | Medium | 6.8 | Fortra's Globalscape EFT uses a predictable pseudo-random number generator when creating web authentication and session… |
+| 2026-11-30 22:17:27 | [CVE-2026-137097](https://nvd.nist.gov/vuln/detail/CVE-2026-137097) |  |  | Net::WoRMS versions before 1.901 for Perl allow SQL injection via SOAP response fields in the SQL output of printRecord… |
+| 2026-11-30 22:17:28 | [CVE-2026-139858](https://nvd.nist.gov/vuln/detail/CVE-2026-139858) | Low | 2.1 | A flaw has been found in Dromara Jpom up to 2.11.14. The impacted element is the function toIndex of the file IndexCont… |
+| 2026-11-30 22:17:28 | [CVE-2026-139859](https://nvd.nist.gov/vuln/detail/CVE-2026-139859) | Medium | 5.5 | A vulnerability has been found in itsourcecode Stock Management System 1.0. This affects an unknown function of the fil… |
+| 2026-11-30 22:17:28 | [CVE-2026-139860](https://nvd.nist.gov/vuln/detail/CVE-2026-139860) | Medium | 5.5 | A vulnerability was found in itsourcecode Stock Management System 1.0. This impacts an unknown function of the file php… |
+| 2026-11-30 22:17:28 | [CVE-2026-139997](https://nvd.nist.gov/vuln/detail/CVE-2026-139997) | Medium | 5.3 | React Router is a router for React. From 6.4.0 until 7.18.3 and 8.3.1, react Router loader responses and action respons… |
+| 2026-11-30 22:17:29 | [CVE-2026-139998](https://nvd.nist.gov/vuln/detail/CVE-2026-139998) | High | 8.7 | React Router is a router for React. From 6.0.0 until 7.18.3 and 8.3.1, react Router's regular-expression-based route ma… |
+| 2026-11-30 22:17:29 | [CVE-2026-139999](https://nvd.nist.gov/vuln/detail/CVE-2026-139999) | Medium | 6.0 | React Router is a router for React. From 7.12.0 until 7.18.3 and 8.3.1, React Router's server-side origin validation ma… |
+| 2026-11-30 22:17:29 | [CVE-2026-140000](https://nvd.nist.gov/vuln/detail/CVE-2026-140000) | High | 7.5 | websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.2, StreamReader.read() u… |
+| 2026-11-30 22:17:29 | [CVE-2026-140001](https://nvd.nist.gov/vuln/detail/CVE-2026-140001) | High | 7.5 | websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.1, the fragmented-messag… |
+| 2026-11-30 22:17:29 | [CVE-2026-140002](https://nvd.nist.gov/vuln/detail/CVE-2026-140002) | High | 7.5 | websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.1, receiving a WebSocket… |
+| 2026-11-30 22:17:29 | [CVE-2026-140003](https://nvd.nist.gov/vuln/detail/CVE-2026-140003) | High | 7.5 | websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, the draft76 handshake… |
+| 2026-11-30 22:17:29 | [CVE-2026-140004](https://nvd.nist.gov/vuln/detail/CVE-2026-140004) | Critical | 9.1 | websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, a bug in the draft75… |
+| 2026-11-30 22:17:30 | [CVE-2026-140005](https://nvd.nist.gov/vuln/detail/CVE-2026-140005) | High | 7.5 | websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.8.0, pong payloads are use… |
+| 2026-11-30 22:17:30 | [CVE-2026-140006](https://nvd.nist.gov/vuln/detail/CVE-2026-140006) | Medium | 5.4 | minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 7.4.0 unti… |
+| 2026-11-30 22:17:30 | [CVE-2026-140007](https://nvd.nist.gov/vuln/detail/CVE-2026-140007) | Medium | 5.9 | minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.3 unt… |
+| 2026-11-30 22:17:30 | [CVE-2026-140008](https://nvd.nist.gov/vuln/detail/CVE-2026-140008) | High | 8.7 | minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.0 unt… |
+| 2026-11-30 22:17:30 | [CVE-2026-140009](https://nvd.nist.gov/vuln/detail/CVE-2026-140009) | High | 7.5 | ws is an open source WebSocket client and server for Node.js. Prior to 5.2.8, 6.2.7, 7.5.14, and 8.23.0, a malicious We… |
+| 2026-11-30 22:17:30 | [CVE-2026-140010](https://nvd.nist.gov/vuln/detail/CVE-2026-140010) | High | 8.7 | HTML Minifier Next is a configurable HTML minifier and the enhanced successor to HTML Minifier. Prior to html-minifier-… |
+| 2026-11-30 22:17:31 | [CVE-2026-140011](https://nvd.nist.gov/vuln/detail/CVE-2026-140011) | High | 7.5 | permessage-deflate-ruby provides the per-message DEFLATE compression extension for WebSocket connections. Prior to perm… |
+| 2026-11-30 22:17:31 | [CVE-2026-140012](https://nvd.nist.gov/vuln/detail/CVE-2026-140012) | Medium | 5.3 | Terser is a JavaScript parser, mangler, and compressor toolkit for ES6+. Prior to 4.8.2, and from 5.0.0 to before 5.51.… |
+| 2026-11-30 22:17:31 | [CVE-2026-140014](https://nvd.nist.gov/vuln/detail/CVE-2026-140014) | Medium | 6.5 | cookie is an HTTP cookie parsing and cookie jar management library for Rust. From 0.11.3 until 0.12.0 and from 0.14.0 u… |
+| 2026-11-30 22:17:31 | [CVE-2026-140015](https://nvd.nist.gov/vuln/detail/CVE-2026-140015) | High | 7.5 | websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.1, a server piping socke… |
+| 2026-11-30 22:17:31 | [CVE-2026-140016](https://nvd.nist.gov/vuln/detail/CVE-2026-140016) | Critical | 9.1 | websocket-driver is a WebSocket protocol handler with pluggable input and output. Prior to 0.9.0, message parsing for d… |
+| 2026-11-30 22:17:31 | [CVE-2026-75938](https://nvd.nist.gov/vuln/detail/CVE-2026-75938) | High | 8.8 | A flaw was found in openshift/cluster-api-provider-ibmcloud. When the IBMPowerVSCluster.Spec.Ignition is configured, th… |
 
 ## Data source
 
