@@ -9,43 +9,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 09:18 UTC
+## Latest list — 2026-11-30 10:20 UTC
 
-New CVEs published between 2026-11-30 08:22 UTC and 2026-11-30 09:18 UTC.
+New CVEs published between 2026-11-30 09:18 UTC and 2026-11-30 10:20 UTC.
 
-[Full CSV](data/new-cves-2026-11-30T09-18-42-814689Z.csv)
+[Full CSV](data/new-cves-2026-11-30T10-20-39-428823Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-11-30 09:17:16 | [CVE-2025-0983](https://nvd.nist.gov/vuln/detail/CVE-2025-0983) |  |  | A stored cross-site scripting (XSS) vulnerability was discovered in BMC versions earlier than R14. In a successful expl… |
-| 2026-11-30 09:17:17 | [CVE-2025-27757](https://nvd.nist.gov/vuln/detail/CVE-2025-27757) |  |  | A reflected cross-site scripting (XSS) vulnerability was discovered in Nokia BMC versions earlier than R14. Unvalidated… |
-| 2026-11-30 09:17:18 | [CVE-2026-124264](https://nvd.nist.gov/vuln/detail/CVE-2026-124264) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in silverplugins217 Dynamic… |
-| 2026-11-30 09:17:18 | [CVE-2026-127071](https://nvd.nist.gov/vuln/detail/CVE-2026-127071) | Critical | 9.2 | The affected products contain a use-after-free vulnerability in the WebSocket handling of the web server component. An… |
-| 2026-11-30 09:17:18 | [CVE-2026-127072](https://nvd.nist.gov/vuln/detail/CVE-2026-127072) | High | 8.7 | The affected products perform insufficient validation of length values when processing WebVisu HTTP or WebSocket reques… |
-| 2026-11-30 09:17:18 | [CVE-2026-127146](https://nvd.nist.gov/vuln/detail/CVE-2026-127146) | Medium | 5.3 | The CmpAppBP component of the CODESYS Control runtime system does not sufficiently verify authorization for some debug… |
-| 2026-11-30 09:17:19 | [CVE-2026-127147](https://nvd.nist.gov/vuln/detail/CVE-2026-127147) | High | 7.1 | The CmpSettings component of the CODESYS Control runtime system performs improper length checking when handling online… |
-| 2026-11-30 09:17:19 | [CVE-2026-127148](https://nvd.nist.gov/vuln/detail/CVE-2026-127148) | Critical | 9.3 | The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length c… |
-| 2026-11-30 09:17:19 | [CVE-2026-127149](https://nvd.nist.gov/vuln/detail/CVE-2026-127149) | High | 7.1 | The CmpRedundancy component of the CODESYS Control runtime system does not sufficiently verify authorization for redund… |
-| 2026-11-30 09:17:19 | [CVE-2026-127150](https://nvd.nist.gov/vuln/detail/CVE-2026-127150) | High | 7.0 | The CmpOpenSSL component of the CODESYS Control runtime system does not sufficiently check file names for path traversa… |
-| 2026-11-30 09:17:20 | [CVE-2026-127167](https://nvd.nist.gov/vuln/detail/CVE-2026-127167) | High | 8.6 | The CmpLinuxRTDiag component of the CODESYS Control runtime system for Linux performs improper length checking when han… |
-| 2026-11-30 09:17:20 | [CVE-2026-127168](https://nvd.nist.gov/vuln/detail/CVE-2026-127168) | Medium | 5.3 | The SysModule component of the CODESYS Control runtime system for Linux writes limited internal system information to a… |
-| 2026-11-30 09:17:20 | [CVE-2026-127169](https://nvd.nist.gov/vuln/detail/CVE-2026-127169) | High | 8.7 | The affected products do not properly handle certain return values generated during TCP connection processing. An unaut… |
-| 2026-11-30 09:17:20 | [CVE-2026-127170](https://nvd.nist.gov/vuln/detail/CVE-2026-127170) | High | 8.7 | The affected products contain a memory leak in the packet processing of the network stack. An unauthenticated remote at… |
-| 2026-11-30 09:17:20 | [CVE-2026-129004](https://nvd.nist.gov/vuln/detail/CVE-2026-129004) | Medium | 4.3 | Cross-Site Request Forgery (CSRF) vulnerability in iHomefinder, Inc. Optima Express optima-express allows Cross Site Re… |
-| 2026-11-30 09:17:21 | [CVE-2026-129005](https://nvd.nist.gov/vuln/detail/CVE-2026-129005) | Medium | 5.3 | Insertion of Sensitive Information Into Debugging Code vulnerability in iHomefinder, Inc. Optima Express optima-express… |
-| 2026-11-30 09:17:21 | [CVE-2026-135011](https://nvd.nist.gov/vuln/detail/CVE-2026-135011) | Medium | 5.3 | Missing Authorization vulnerability in LA-Studio LA-Studio Element Kit for Elementor lastudio-element-kit allows Exploi… |
-| 2026-11-30 09:17:21 | [CVE-2026-136009](https://nvd.nist.gov/vuln/detail/CVE-2026-136009) | Medium | 4.3 | Missing Authorization vulnerability in Bold Grid weForms weforms allows Exploiting Incorrectly Configured Access Contro… |
-| 2026-11-30 09:17:21 | [CVE-2026-136010](https://nvd.nist.gov/vuln/detail/CVE-2026-136010) | Medium | 5.3 | Insertion of Sensitive Information into Externally-Accessible File or Directory vulnerability in Bold Grid weForms wefo… |
-| 2026-11-30 09:17:21 | [CVE-2026-137988](https://nvd.nist.gov/vuln/detail/CVE-2026-137988) | Medium | 5.3 | Missing Authorization vulnerability in SpeedyCache SpeedyCache speedycache allows Exploiting Incorrectly Configured Acc… |
-| 2026-11-30 09:17:21 | [CVE-2026-138035](https://nvd.nist.gov/vuln/detail/CVE-2026-138035) | Medium | 5.3 | Missing Authorization vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Exploiting Incorrectl… |
-| 2026-11-30 09:17:22 | [CVE-2026-138399](https://nvd.nist.gov/vuln/detail/CVE-2026-138399) | Low | 2.1 | A flaw has been found in itsourcecode Stock Management System 1.0. This impacts an unknown function of the file php_act… |
-| 2026-11-30 09:17:22 | [CVE-2026-138400](https://nvd.nist.gov/vuln/detail/CVE-2026-138400) | Low | 2.1 | A vulnerability has been found in itsourcecode Stock Management System 1.0. Affected is an unknown function of the file… |
-| 2026-11-30 09:17:22 | [CVE-2026-138401](https://nvd.nist.gov/vuln/detail/CVE-2026-138401) | Medium | 5.3 | A vulnerability was found in KarthikNarla Restaurant-Management-System 1.0. Affected by this vulnerability is an unknow… |
-| 2026-11-30 09:17:23 | [CVE-2026-138402](https://nvd.nist.gov/vuln/detail/CVE-2026-138402) | Medium | 5.5 | A vulnerability was determined in anshikasharma09 Blood-Bank-Management-System up to 39e2aab0cd81a811e520cb63caab68d9dc… |
-| 2026-11-30 09:17:23 | [CVE-2026-138407](https://nvd.nist.gov/vuln/detail/CVE-2026-138407) | Critical | 9.3 | A vulnerability has been found in Beetel 777VR1 Broadband Router 01.00.09/01.00.09_55. This issue affects some unknown… |
-| 2026-11-30 09:17:23 | [CVE-2026-138678](https://nvd.nist.gov/vuln/detail/CVE-2026-138678) | Medium | 5.3 | The AIL Framework (ail-project/ail-framework) allowed authenticated users to configure arbitrary outbound HTTP/HTTPS de… |
-| 2026-11-30 09:17:23 | [CVE-2026-79626](https://nvd.nist.gov/vuln/detail/CVE-2026-79626) | High | 8.7 | The affected products contain a use-after-free vulnerability in the WebSocket handling of the web server component. An… |
-| 2026-11-30 09:17:24 | [CVE-2026-93583](https://nvd.nist.gov/vuln/detail/CVE-2026-93583) | High | 7.6 | A stored Cross-Site Scripting (XSS) vulnerability has been identified in EV Observe before 2026.2. An authenticated use… |
+| 2026-11-30 10:16:44 | [CVE-2025-27758](https://nvd.nist.gov/vuln/detail/CVE-2025-27758) |  |  | An improper access control vulnerability was discovered in Nokia BMC versions earlier than R14.0. Successful exploitati… |
+| 2026-11-30 10:16:46 | [CVE-2026-127054](https://nvd.nist.gov/vuln/detail/CVE-2026-127054) | High | 7.2 | XML external entity injection (XXE) in the parser for requests to a REST interface. During testing with an authenticate… |
+| 2026-11-30 10:16:46 | [CVE-2026-136005](https://nvd.nist.gov/vuln/detail/CVE-2026-136005) | Medium | 5.3 | Missing Authorization vulnerability in theMarketer theMarketer themarketer allows Exploiting Incorrectly Configured Acc… |
+| 2026-11-30 10:16:46 | [CVE-2026-136042](https://nvd.nist.gov/vuln/detail/CVE-2026-136042) | Medium | 4.3 | Missing Authorization vulnerability in Haptiq picu picu allows Exploiting Incorrectly Configured Access Control Securit… |
+| 2026-11-30 10:16:46 | [CVE-2026-138410](https://nvd.nist.gov/vuln/detail/CVE-2026-138410) | Low | 2.1 | A weakness has been identified in BookStackApp BookStack up to 26.09.1. This impacts the function restrictEntityRelatio… |
+| 2026-11-30 10:16:47 | [CVE-2026-138412](https://nvd.nist.gov/vuln/detail/CVE-2026-138412) | Medium | 5.5 | A security vulnerability has been detected in 0957822 reserve-system ad5e485ad450fdf51485ff4753fbd63e40699152. Affected… |
+| 2026-11-30 10:16:47 | [CVE-2026-138413](https://nvd.nist.gov/vuln/detail/CVE-2026-138413) | Low | 1.9 | A vulnerability was detected in DarkMatter-999 college-management-system up to ad939821801b51a27cbcf7cf105c1346b62bbd2e… |
+| 2026-11-30 10:16:47 | [CVE-2026-81056](https://nvd.nist.gov/vuln/detail/CVE-2026-81056) | Medium | 5.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Informa… |
+| 2026-11-30 10:16:47 | [CVE-2026-81057](https://nvd.nist.gov/vuln/detail/CVE-2026-81057) | High | 7.8 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Privilege Management… |
+| 2026-11-30 10:16:48 | [CVE-2026-81058](https://nvd.nist.gov/vuln/detail/CVE-2026-81058) | Medium | 5.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Restriction of XML Ex… |
+| 2026-11-30 10:16:48 | [CVE-2026-81059](https://nvd.nist.gov/vuln/detail/CVE-2026-81059) | Low | 3.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Informa… |
+| 2026-11-30 10:16:48 | [CVE-2026-81060](https://nvd.nist.gov/vuln/detail/CVE-2026-81060) | High | 7.8 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Limitation of a Pathn… |
+| 2026-11-30 10:16:48 | [CVE-2026-81061](https://nvd.nist.gov/vuln/detail/CVE-2026-81061) | Medium | 4.0 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Crit… |
 
 ## Data source
 
