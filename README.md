@@ -9,22 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 08:19 UTC
+## Latest list — 2026-12-01 09:19 UTC
 
-New CVEs published between 2026-12-01 07:19 UTC and 2026-12-01 08:19 UTC.
+New CVEs published between 2026-12-01 08:19 UTC and 2026-12-01 09:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-01T08-19-04-300337Z.csv)
+[Full CSV](data/new-cves-2026-12-01T09-19-08-132513Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-01 08:17:13 | [CVE-2026-115837](https://nvd.nist.gov/vuln/detail/CVE-2026-115837) | Medium | 4.3 | A flaw was found in sequoia-openpgp. Argon2 string-to-key parameters supplied by the sender are used without a cost lim… |
-| 2026-12-01 08:17:13 | [CVE-2026-115838](https://nvd.nist.gov/vuln/detail/CVE-2026-115838) | Medium | 5.3 | A flaw was found in sequoia-openpgp. Ed25519 signature verification accepts the identity public key and other low-order… |
-| 2026-12-01 08:17:13 | [CVE-2026-125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | Critical | 9.3 | Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be executed by sending a special… |
-| 2026-12-01 08:17:13 | [CVE-2026-140132](https://nvd.nist.gov/vuln/detail/CVE-2026-140132) | Low | 2.0 | A vulnerability was found in engigu baihu-panel up to 1.6.2. Affected is the function restoreScriptsDir of the file int… |
-| 2026-12-01 08:17:13 | [CVE-2026-140133](https://nvd.nist.gov/vuln/detail/CVE-2026-140133) | Medium | 5.5 | A vulnerability was determined in mcp-use up to 1.7.1. Affected by this vulnerability is the function _build_namespace… |
-| 2026-12-01 08:17:13 | [CVE-2026-140254](https://nvd.nist.gov/vuln/detail/CVE-2026-140254) | Low | 2.1 | A flaw has been found in itsourcecode Stock Management System 1.0. The affected element is an unknown function of the f… |
-| 2026-12-01 08:17:14 | [CVE-2026-140255](https://nvd.nist.gov/vuln/detail/CVE-2026-140255) | Medium | 5.5 | A vulnerability has been found in code-projects POS Pharmacy System 1.0. The impacted element is an unknown function of… |
-| 2026-12-01 08:17:14 | [CVE-2026-79702](https://nvd.nist.gov/vuln/detail/CVE-2026-79702) | Low | 2.1 | In Teltonika Networks RUTOS devices a vulnerability exists whereby a lower privilege user can view Site Manager wireles… |
+| 2026-12-01 09:17:37 | [CVE-2026-104616](https://nvd.nist.gov/vuln/detail/CVE-2026-104616) | High | 7.7 | Missing authentication when copying Secrets and ConfigMaps listed in a Bundle's downstreamResources could be used by lo… |
+| 2026-12-01 09:17:38 | [CVE-2026-110478](https://nvd.nist.gov/vuln/detail/CVE-2026-110478) | High | 7.7 | In Teltonika Networks RUTOS devices a vulnerability exists that may allow a remote attacker to achieve root-level code… |
+| 2026-12-01 09:17:38 | [CVE-2026-118964](https://nvd.nist.gov/vuln/detail/CVE-2026-118964) | Medium | 6.3 | An unauthenticated remote attacker could bypass the need of knowing the username by passing * character as username and… |
+| 2026-12-01 09:17:39 | [CVE-2026-122025](https://nvd.nist.gov/vuln/detail/CVE-2026-122025) | Medium | 6.9 | An unauthenticated remote attacker can enumerate the valid local accounts, identify which are locked/disabled or passwo… |
+| 2026-12-01 09:17:39 | [CVE-2026-129107](https://nvd.nist.gov/vuln/detail/CVE-2026-129107) | Critical | 9.8 | An unauthenticated remote attacker can obtain hard-coded credentials from exported device data and leverage them to gai… |
+| 2026-12-01 09:17:39 | [CVE-2026-140256](https://nvd.nist.gov/vuln/detail/CVE-2026-140256) | Medium | 5.5 | A vulnerability was found in Pharmacy POS Pharmacy System 1.0. This affects the function pq of the file main/deletecust… |
+| 2026-12-01 09:17:39 | [CVE-2026-140257](https://nvd.nist.gov/vuln/detail/CVE-2026-140257) | Medium | 5.5 | A vulnerability was determined in Campcodes Online Hotel Reservation System 1.0. This impacts an unknown function of th… |
+| 2026-12-01 09:17:39 | [CVE-2026-140260](https://nvd.nist.gov/vuln/detail/CVE-2026-140260) | Low | 2.1 | A vulnerability was identified in SGLang up to 0.5.23. Affected is the function NGRAMWorker of the file python/sglang/s… |
 
 ## Data source
 
