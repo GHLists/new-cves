@@ -9,26 +9,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 04:19 UTC
+## Latest list — 2026-12-01 05:20 UTC
 
-New CVEs published between 2026-12-01 03:21 UTC and 2026-12-01 04:19 UTC.
+New CVEs published between 2026-12-01 04:19 UTC and 2026-12-01 05:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-01T04-19-39-302575Z.csv)
+[Full CSV](data/new-cves-2026-12-01T05-20-44-472126Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-01 04:17:18 | [CVE-2026-119000](https://nvd.nist.gov/vuln/detail/CVE-2026-119000) | Medium | 5.0 | DoS vulnerability in the image codec module. Impact: Successful exploitation of this vulnerability may affect availabil… |
-| 2026-12-01 04:17:18 | [CVE-2026-119001](https://nvd.nist.gov/vuln/detail/CVE-2026-119001) | High | 8.4 | OOB write vulnerability in the image processing module. Impact: Successful exploitation of this vulnerability may affec… |
-| 2026-12-01 04:17:18 | [CVE-2026-119002](https://nvd.nist.gov/vuln/detail/CVE-2026-119002) | High | 8.4 | OOB read vulnerability in the image processing module. Impact: Successful exploitation of this vulnerability may affect… |
-| 2026-12-01 04:17:18 | [CVE-2026-119010](https://nvd.nist.gov/vuln/detail/CVE-2026-119010) | Medium | 5.3 | Race condition vulnerability in the DSoftBus module. Impact: Successful exploitation of this vulnerability will affect… |
-| 2026-12-01 04:17:18 | [CVE-2026-121474](https://nvd.nist.gov/vuln/detail/CVE-2026-121474) | Low | 3.3 | A flaw was found in sequoia-net. When inserting a certificate into a Web Key Directory (WKD) or creating a policy file,… |
-| 2026-12-01 04:17:19 | [CVE-2026-121475](https://nvd.nist.gov/vuln/detail/CVE-2026-121475) | Low | 3.8 | A flaw was found in openpgp-cert-d. When acquiring a write lock, the application opens and truncates the lock file with… |
-| 2026-12-01 04:17:19 | [CVE-2026-121476](https://nvd.nist.gov/vuln/detail/CVE-2026-121476) | Low | 3.8 | A flaw was found in openpgp-cert-d. When updating a certificate, the application opens the certificate file for writing… |
-| 2026-12-01 04:17:19 | [CVE-2026-121477](https://nvd.nist.gov/vuln/detail/CVE-2026-121477) | Low | 3.8 | A flaw was found in openpgp-cert-d. When reading a certificate, the component opens and reads the certificate file with… |
-| 2026-12-01 04:17:19 | [CVE-2026-139983](https://nvd.nist.gov/vuln/detail/CVE-2026-139983) | Medium | 5.5 | A vulnerability was identified in walinejs Waline up to 1.43.4. This issue affects some unknown processing. Such manipu… |
-| 2026-12-01 04:17:20 | [CVE-2026-139984](https://nvd.nist.gov/vuln/detail/CVE-2026-139984) | Medium | 5.5 | A weakness has been identified in walinejs Waline up to 1.43.6. The affected element is an unknown function of the comp… |
-| 2026-12-01 04:17:20 | [CVE-2026-140040](https://nvd.nist.gov/vuln/detail/CVE-2026-140040) | High | 8.6 | A vulnerability was detected in WAVLINK WL-WN530BE1-A M30BE1_V251117. The affected element is the function port_forward… |
-| 2026-12-01 04:17:20 | [CVE-2026-140041](https://nvd.nist.gov/vuln/detail/CVE-2026-140041) | High | 8.5 | A flaw has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. The impacted element is the function FUN_0001f94c of the… |
+| 2026-12-01 05:18:21 | [CVE-2025-7377](https://nvd.nist.gov/vuln/detail/CVE-2025-7377) | Medium | 5.2 | Information Exposure Vulnerability in Storage Virtualization OS. This issue affects Hitachi Virtual Storage Platform 51… |
+| 2026-12-01 05:18:24 | [CVE-2026-119003](https://nvd.nist.gov/vuln/detail/CVE-2026-119003) | Medium | 5.1 | OOB read vulnerability in the image processing module. Impact: Successful exploitation of this vulnerability may affect… |
+| 2026-12-01 05:18:24 | [CVE-2026-119006](https://nvd.nist.gov/vuln/detail/CVE-2026-119006) | Medium | 5.1 | Permission control vulnerability in the network management module. Impact: Successful exploitation of this vulnerabilit… |
+| 2026-12-01 05:18:24 | [CVE-2026-119007](https://nvd.nist.gov/vuln/detail/CVE-2026-119007) | Medium | 5.9 | Race condition vulnerability in the location service module. Impact: Successful exploitation of this vulnerability will… |
+| 2026-12-01 05:18:24 | [CVE-2026-119008](https://nvd.nist.gov/vuln/detail/CVE-2026-119008) | Medium | 6.2 | Vulnerability of improper data management in the location service module. Impact: Successful exploitation of this vulne… |
+| 2026-12-01 05:18:24 | [CVE-2026-11550](https://nvd.nist.gov/vuln/detail/CVE-2026-11550) | Medium | 4.9 | Insertion of Sensitive Information into Log File in Hitachi Disk Array Systems. This issue affects Hitachi Virtual Stor… |
+| 2026-12-01 05:18:40 | [CVE-2026-140042](https://nvd.nist.gov/vuln/detail/CVE-2026-140042) | High | 8.6 | A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94c of the f… |
+| 2026-12-01 05:18:40 | [CVE-2026-140043](https://nvd.nist.gov/vuln/detail/CVE-2026-140043) | Medium | 5.5 | A vulnerability was found in frangoteam FUXA up to 1.3.5. This impacts the function updateDeviceValues of the file serv… |
+| 2026-12-01 05:18:40 | [CVE-2026-140050](https://nvd.nist.gov/vuln/detail/CVE-2026-140050) | Medium | 5.5 | A vulnerability has been found in NASA Trick up to 25.1.1. Affected by this vulnerability is the function Trick::MonteC… |
+| 2026-12-01 05:18:41 | [CVE-2026-140051](https://nvd.nist.gov/vuln/detail/CVE-2026-140051) | Medium | 5.5 | A vulnerability was found in g-mr SmartCall 1.0.9. Affected by this issue is the function online of the file smart-upms… |
+| 2026-12-01 05:18:41 | [CVE-2026-140052](https://nvd.nist.gov/vuln/detail/CVE-2026-140052) | Medium | 5.5 | A vulnerability was identified in g-mr SmartCall up to 1.0.9. This vulnerability affects the function token of the file… |
+| 2026-12-01 05:18:41 | [CVE-2026-34869](https://nvd.nist.gov/vuln/detail/CVE-2026-34869) | Medium | 6.4 | Insertion of Sensitive Information into Log File in Hitachi Disk Array Systems. This issue affects Hitachi Virtual Stor… |
+| 2026-12-01 05:18:41 | [CVE-2026-34870](https://nvd.nist.gov/vuln/detail/CVE-2026-34870) | Medium | 5.3 | Allocation of Resources Without Limits or Throttling in Hitachi Disk Array Systems. This issue affects Hitachi Virtual… |
+| 2026-12-01 05:18:42 | [CVE-2026-41531](https://nvd.nist.gov/vuln/detail/CVE-2026-41531) | Medium | 5.3 | Improper Validation of Integrity Check Value in Hitachi Disk Array Systems. This issue affects Hitachi Virtual Storage… |
 
 ## Data source
 
