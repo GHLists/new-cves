@@ -9,28 +9,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 05:20 UTC
+## Latest list — 2026-12-01 06:20 UTC
 
-New CVEs published between 2026-12-01 04:19 UTC and 2026-12-01 05:20 UTC.
+New CVEs published between 2026-12-01 05:20 UTC and 2026-12-01 06:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-01T05-20-44-472126Z.csv)
+[Full CSV](data/new-cves-2026-12-01T06-20-45-093623Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-01 05:18:21 | [CVE-2025-7377](https://nvd.nist.gov/vuln/detail/CVE-2025-7377) | Medium | 5.2 | Information Exposure Vulnerability in Storage Virtualization OS. This issue affects Hitachi Virtual Storage Platform 51… |
-| 2026-12-01 05:18:24 | [CVE-2026-119003](https://nvd.nist.gov/vuln/detail/CVE-2026-119003) | Medium | 5.1 | OOB read vulnerability in the image processing module. Impact: Successful exploitation of this vulnerability may affect… |
-| 2026-12-01 05:18:24 | [CVE-2026-119006](https://nvd.nist.gov/vuln/detail/CVE-2026-119006) | Medium | 5.1 | Permission control vulnerability in the network management module. Impact: Successful exploitation of this vulnerabilit… |
-| 2026-12-01 05:18:24 | [CVE-2026-119007](https://nvd.nist.gov/vuln/detail/CVE-2026-119007) | Medium | 5.9 | Race condition vulnerability in the location service module. Impact: Successful exploitation of this vulnerability will… |
-| 2026-12-01 05:18:24 | [CVE-2026-119008](https://nvd.nist.gov/vuln/detail/CVE-2026-119008) | Medium | 6.2 | Vulnerability of improper data management in the location service module. Impact: Successful exploitation of this vulne… |
-| 2026-12-01 05:18:24 | [CVE-2026-11550](https://nvd.nist.gov/vuln/detail/CVE-2026-11550) | Medium | 4.9 | Insertion of Sensitive Information into Log File in Hitachi Disk Array Systems. This issue affects Hitachi Virtual Stor… |
-| 2026-12-01 05:18:40 | [CVE-2026-140042](https://nvd.nist.gov/vuln/detail/CVE-2026-140042) | High | 8.6 | A vulnerability has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. This affects the function FUN_0001f94c of the f… |
-| 2026-12-01 05:18:40 | [CVE-2026-140043](https://nvd.nist.gov/vuln/detail/CVE-2026-140043) | Medium | 5.5 | A vulnerability was found in frangoteam FUXA up to 1.3.5. This impacts the function updateDeviceValues of the file serv… |
-| 2026-12-01 05:18:40 | [CVE-2026-140050](https://nvd.nist.gov/vuln/detail/CVE-2026-140050) | Medium | 5.5 | A vulnerability has been found in NASA Trick up to 25.1.1. Affected by this vulnerability is the function Trick::MonteC… |
-| 2026-12-01 05:18:41 | [CVE-2026-140051](https://nvd.nist.gov/vuln/detail/CVE-2026-140051) | Medium | 5.5 | A vulnerability was found in g-mr SmartCall 1.0.9. Affected by this issue is the function online of the file smart-upms… |
-| 2026-12-01 05:18:41 | [CVE-2026-140052](https://nvd.nist.gov/vuln/detail/CVE-2026-140052) | Medium | 5.5 | A vulnerability was identified in g-mr SmartCall up to 1.0.9. This vulnerability affects the function token of the file… |
-| 2026-12-01 05:18:41 | [CVE-2026-34869](https://nvd.nist.gov/vuln/detail/CVE-2026-34869) | Medium | 6.4 | Insertion of Sensitive Information into Log File in Hitachi Disk Array Systems. This issue affects Hitachi Virtual Stor… |
-| 2026-12-01 05:18:41 | [CVE-2026-34870](https://nvd.nist.gov/vuln/detail/CVE-2026-34870) | Medium | 5.3 | Allocation of Resources Without Limits or Throttling in Hitachi Disk Array Systems. This issue affects Hitachi Virtual… |
-| 2026-12-01 05:18:42 | [CVE-2026-41531](https://nvd.nist.gov/vuln/detail/CVE-2026-41531) | Medium | 5.3 | Improper Validation of Integrity Check Value in Hitachi Disk Array Systems. This issue affects Hitachi Virtual Storage… |
+| 2026-12-01 06:17:23 | [CVE-2026-123085](https://nvd.nist.gov/vuln/detail/CVE-2026-123085) | Medium | 6.5 | The WPvivid Plugins Pro plugin for WordPress is vulnerable to Directory Traversal in all versions up to, and including,… |
+| 2026-12-01 06:17:23 | [CVE-2026-124997](https://nvd.nist.gov/vuln/detail/CVE-2026-124997) | Critical | 9.8 | The WP Remote Users Sync plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover in versions up… |
+| 2026-12-01 06:17:23 | [CVE-2026-130037](https://nvd.nist.gov/vuln/detail/CVE-2026-130037) | High | 7.5 | The Hippoo Mobile App for WooCommerce plugin for WordPress is vulnerable to Privilege Escalation via Account Takeover i… |
+| 2026-12-01 06:17:23 | [CVE-2026-131579](https://nvd.nist.gov/vuln/detail/CVE-2026-131579) | High | 7.5 | The Hippoo Mobile App for WooCommerce plugin for WordPress is vulnerable to Missing Authorization via the `wc-hippoo/v1… |
+| 2026-12-01 06:17:24 | [CVE-2026-132227](https://nvd.nist.gov/vuln/detail/CVE-2026-132227) | Medium | 6.4 | The ShopLentor – All-in-One WooCommerce Growth & Store Enhancement Plugin plugin for WordPress is vulnerable to Stored… |
+| 2026-12-01 06:17:24 | [CVE-2026-133420](https://nvd.nist.gov/vuln/detail/CVE-2026-133420) | Medium | 6.4 | The WP Job Portal – AI-Powered Recruitment System for Company or Job Board website plugin for WordPress is vulnerable t… |
+| 2026-12-01 06:17:26 | [CVE-2026-135625](https://nvd.nist.gov/vuln/detail/CVE-2026-135625) | High | 7.5 | The Simple Download Monitor plugin for WordPress is vulnerable to Path Traversal in all versions up to, and including,… |
+| 2026-12-01 06:17:50 | [CVE-2026-140053](https://nvd.nist.gov/vuln/detail/CVE-2026-140053) | Medium | 5.5 | A weakness has been identified in g-mr SmartCall up to 1.0.9. Impacted is the function queryUserByLoginId of the file U… |
+| 2026-12-01 06:17:50 | [CVE-2026-140056](https://nvd.nist.gov/vuln/detail/CVE-2026-140056) | Low | 2.0 | A security vulnerability has been detected in yangzongzhuan RuoYi up to 4.8.3. The affected element is the function men… |
+| 2026-12-01 06:17:50 | [CVE-2026-140057](https://nvd.nist.gov/vuln/detail/CVE-2026-140057) | Low | 2.0 | A vulnerability was detected in yangzongzhuan RuoYi up to 4.8.3. The impacted element is an unknown function of the fil… |
+| 2026-12-01 06:17:51 | [CVE-2026-140127](https://nvd.nist.gov/vuln/detail/CVE-2026-140127) | Medium | 5.3 | A vulnerability was detected in emqx neuron up to 2.15.0. This impacts the function http_handle_dir of the file /web of… |
+| 2026-12-01 06:17:51 | [CVE-2026-140448](https://nvd.nist.gov/vuln/detail/CVE-2026-140448) | High | 8.0 | Improper path matching in Snowflake CLI & Snowflake CLI labs versions prior to 3.33.0 caused the snow stage execute and… |
 
 ## Data source
 
