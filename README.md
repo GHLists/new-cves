@@ -9,32 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 13:19 UTC
+## Latest list — 2026-12-01 14:21 UTC
 
-New CVEs published between 2026-12-01 12:22 UTC and 2026-12-01 13:19 UTC.
+New CVEs published between 2026-12-01 13:19 UTC and 2026-12-01 14:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-01T13-19-04-238044Z.csv)
+[Full CSV](data/new-cves-2026-12-01T14-21-41-362141Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-01 13:17:10 | [CVE-2026-108043](https://nvd.nist.gov/vuln/detail/CVE-2026-108043) | Critical | 9.2 | An unauthenticated remote attacker who controls the server responses (e.g. through a man-in-the-middle position or a co… |
-| 2026-12-01 13:17:10 | [CVE-2026-108044](https://nvd.nist.gov/vuln/detail/CVE-2026-108044) | Critical | 9.3 | An unauthenticated remote attacker can use the routing service of the VPN client, which runs with elevated privileges,… |
-| 2026-12-01 13:17:10 | [CVE-2026-108045](https://nvd.nist.gov/vuln/detail/CVE-2026-108045) | High | 8.5 | An authenticated local attacker with low privileges can use the routing service of the legacy VPN client, which runs wi… |
-| 2026-12-01 13:17:11 | [CVE-2026-133350](https://nvd.nist.gov/vuln/detail/CVE-2026-133350) | High | 8.7 | Joomla Extension - joomdonation.com - Unauthenticated stored XSS in document details in EDocman < 4.3 - Document titles… |
-| 2026-12-01 13:17:11 | [CVE-2026-133352](https://nvd.nist.gov/vuln/detail/CVE-2026-133352) | Medium | 6.9 | Joomla Extension - joomdonation.com - Unauthenticated mail relay in document sharing in EDocman < 4.3 - The document sh… |
-| 2026-12-01 13:17:11 | [CVE-2026-133353](https://nvd.nist.gov/vuln/detail/CVE-2026-133353) | Medium | 6.9 | Joomla Extension - joomdonation.com - Authenticated SQL injection in administrator list filters in EDocman < 4.3 - Date… |
-| 2026-12-01 13:17:11 | [CVE-2026-135111](https://nvd.nist.gov/vuln/detail/CVE-2026-135111) | Medium | 5.9 | An **incorrect child count after a failed fork** issue has been found in the smbd_accept_connection() function in sourc… |
-| 2026-12-01 13:17:11 | [CVE-2026-136336](https://nvd.nist.gov/vuln/detail/CVE-2026-136336) | High | 8.7 | Joomla Extension - joomdonation.com - Unauthenticated SQL injection in user documents sorting in EDocman < 4.3 - The so… |
-| 2026-12-01 13:17:11 | [CVE-2026-136338](https://nvd.nist.gov/vuln/detail/CVE-2026-136338) | Medium | 6.9 | Joomla Extension - joomdonation.com - Missing authorization in document upload in EDocman < 4.3 - The document upload s… |
-| 2026-12-01 13:17:12 | [CVE-2026-136339](https://nvd.nist.gov/vuln/detail/CVE-2026-136339) | High | 8.7 | Joomla Extension - joomdonation.com - Download password and licence checks bypassed in alternative download tasks in ED… |
-| 2026-12-01 13:17:12 | [CVE-2026-136340](https://nvd.nist.gov/vuln/detail/CVE-2026-136340) | Medium | 6.9 | Joomla Extension - joomdonation.com - Exposure of unpublished documents in media player view in EDocman < 4.3 - The med… |
-| 2026-12-01 13:17:12 | [CVE-2026-136343](https://nvd.nist.gov/vuln/detail/CVE-2026-136343) | Medium | 6.9 | Joomla Extension - joomdonation.com - Missing brute force protection for download passwords in EDocman < 4.3 - The down… |
-| 2026-12-01 13:17:12 | [CVE-2026-136344](https://nvd.nist.gov/vuln/detail/CVE-2026-136344) | Medium | 5.3 | Joomla Extension - joomdonation.com - Login CSRF in frontend login task in EDocman < 4.3 - The frontend login task did… |
-| 2026-12-01 13:17:12 | [CVE-2026-136345](https://nvd.nist.gov/vuln/detail/CVE-2026-136345) | Medium | 6.9 | Joomla Extension - joomdonation.com - Unauthenticated thumbnail deletion in document delete task in EDocman < 4.3 - The… |
-| 2026-12-01 13:17:15 | [CVE-2026-140585](https://nvd.nist.gov/vuln/detail/CVE-2026-140585) | Medium | 5.5 | A weakness has been identified in Anurag-cod4fun Voting-System up to 40d49f5728c5936dd5bef9c91ba76a0c67b395f6. Impacted… |
-| 2026-12-01 13:17:16 | [CVE-2026-65427](https://nvd.nist.gov/vuln/detail/CVE-2026-65427) |  |  | Improper file permissions vulnerability was discovered in some system files and directories in SR Linux. An authenticat… |
-| 2026-12-01 13:17:17 | [CVE-2026-65428](https://nvd.nist.gov/vuln/detail/CVE-2026-65428) |  |  | A vulnerability was discovered in the support daemon service in SR Linux. An authenticated user could modify system fil… |
-| 2026-12-01 13:17:17 | [CVE-2026-65429](https://nvd.nist.gov/vuln/detail/CVE-2026-65429) |  |  | User authentication could be bypassed on the JSON-RPC interface when SPIFFE-IDs are configured in an SR Linux system. A… |
+| 2026-12-01 14:18:04 | [CVE-2026-100961](https://nvd.nist.gov/vuln/detail/CVE-2026-100961) | High | 7.8 | NVIDIA NVTabular contains a vulnerability where a remote attacker could cause deserialization of untrusted data. A succ… |
+| 2026-12-01 14:18:06 | [CVE-2026-103652](https://nvd.nist.gov/vuln/detail/CVE-2026-103652) | Medium | 6.5 | Improper neutralization of special elements used in an LDAP query ('LDAP injection') vulnerability in HAVELSAN A.Ş. Lim… |
+| 2026-12-01 14:18:06 | [CVE-2026-115719](https://nvd.nist.gov/vuln/detail/CVE-2026-115719) | Medium | 5.4 | Missing Authorization vulnerability in HAVELSAN A.Ş. Liman MYS allows Accessing Functionality Not Properly Constrained… |
+| 2026-12-01 14:18:11 | [CVE-2026-136998](https://nvd.nist.gov/vuln/detail/CVE-2026-136998) | Medium | 5.6 | Docker Sandboxes versions since 0.43.0, before 0.55.0 recorded approved credential destinations but did not enforce the… |
+| 2026-12-01 14:18:21 | [CVE-2026-140586](https://nvd.nist.gov/vuln/detail/CVE-2026-140586) | Medium | 5.5 | A security vulnerability has been detected in Anurag-cod4fun Voting-System up to 108a732dc07f5c8366419a0612fc7d6476ea5c… |
+| 2026-12-01 14:18:22 | [CVE-2026-140587](https://nvd.nist.gov/vuln/detail/CVE-2026-140587) | Medium | 5.5 | A vulnerability was detected in SourceCodester Drug Recommendation System 1.0. The impacted element is an unknown funct… |
+| 2026-12-01 14:18:22 | [CVE-2026-140588](https://nvd.nist.gov/vuln/detail/CVE-2026-140588) | Low | 2.1 | A flaw has been found in Kinkando Dormitory-Management-System fec1a4d56880483124294772e42369cb319ae99b/4a1e43cc62ec46d9… |
+| 2026-12-01 14:18:23 | [CVE-2026-88911](https://nvd.nist.gov/vuln/detail/CVE-2026-88911) | High | 7.8 | A maliciously crafted F3D file containing a malformed Softimage PIC decal texture, when opened in the Autodesk Fusion d… |
+| 2026-12-01 14:18:23 | [CVE-2026-88913](https://nvd.nist.gov/vuln/detail/CVE-2026-88913) | High | 7.8 | A maliciously crafted F3D file, when opened in the Autodesk Fusion desktop application and processed during B-rep geome… |
+| 2026-12-01 14:18:23 | [CVE-2026-97403](https://nvd.nist.gov/vuln/detail/CVE-2026-97403) | Medium | 6.5 | Missing Authorization vulnerability in HAVELSAN A.Ş. Liman MYS allows Accessing Functionality Not Properly Constrained… |
 
 ## Data source
 
