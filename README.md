@@ -9,63 +9,49 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 11:19 UTC
+## Latest list — 2026-12-01 12:22 UTC
 
-New CVEs published between 2026-12-01 10:20 UTC and 2026-12-01 11:19 UTC.
+New CVEs published between 2026-12-01 11:19 UTC and 2026-12-01 12:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-01T11-19-02-688012Z.csv)
+[Full CSV](data/new-cves-2026-12-01T12-22-03-714862Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-01 11:18:49 | [CVE-2026-114224](https://nvd.nist.gov/vuln/detail/CVE-2026-114224) | High | 8.5 | Command injection in the Package Manager service in Teltonika Networks RUTOS 7.08.2 before 7.26.0 (RUT, RUTX, RUTM, RUT… |
-| 2026-12-01 11:18:50 | [CVE-2026-118787](https://nvd.nist.gov/vuln/detail/CVE-2026-118787) |  |  | A time-of-check to time-of-use (TOCTOU) race condition in NXP rpmsg-lite before v5.6.0 may allow a compromised peer cor… |
-| 2026-12-01 11:18:50 | [CVE-2026-123053](https://nvd.nist.gov/vuln/detail/CVE-2026-123053) | High | 8.1 | UfiTerm implements a proprietary protocol that allows a connected server to transfer files and invoke executable progra… |
-| 2026-12-01 11:18:51 | [CVE-2026-123054](https://nvd.nist.gov/vuln/detail/CVE-2026-123054) | High | 8.1 | Multiple UFI components download and execute software updates without validating the authenticity of the publisher cryp… |
-| 2026-12-01 11:18:51 | [CVE-2026-123055](https://nvd.nist.gov/vuln/detail/CVE-2026-123055) | Medium | 6.6 | The RLE.Uncompress routine of the UfiTerm/UfiExplorer component does not properly validate output boundaries when decom… |
-| 2026-12-01 11:18:51 | [CVE-2026-123056](https://nvd.nist.gov/vuln/detail/CVE-2026-123056) | Medium | 5.1 | Multiple TCP services listen on all interfaces without authentication on SmartCardServer. Attackers on the local networ… |
-| 2026-12-01 11:18:51 | [CVE-2026-123057](https://nvd.nist.gov/vuln/detail/CVE-2026-123057) | Medium | 4.7 | OAuth authentication material was exposed in publicly accessible configuration files and installation packages, allowin… |
-| 2026-12-01 11:18:51 | [CVE-2026-125166](https://nvd.nist.gov/vuln/detail/CVE-2026-125166) | High | 7.1 | The extension renders documentation files in the TYPO3 backend. It did not verify that a requested file lies inside the… |
-| 2026-12-01 11:18:51 | [CVE-2026-125167](https://nvd.nist.gov/vuln/detail/CVE-2026-125167) | High | 7.7 | The extension links an existing backend user to an OAuth account when the username or e-mail address reported by the id… |
-| 2026-12-01 11:18:51 | [CVE-2026-125168](https://nvd.nist.gov/vuln/detail/CVE-2026-125168) | High | 7.7 | The Keycloak resource server grants administrator rights to every new user, and with "overrideUser" enabled also to exi… |
-| 2026-12-01 11:18:52 | [CVE-2026-129715](https://nvd.nist.gov/vuln/detail/CVE-2026-129715) | Critical | 9.5 | Authentication bypass due to implicit type conversion in phpMiniAdmin, versions 1.9.150108 through 1.9.240801, both inc… |
-| 2026-12-01 11:18:52 | [CVE-2026-129771](https://nvd.nist.gov/vuln/detail/CVE-2026-129771) | Critical | 9.2 | The extension replaces the token check of the multisite backend login from the extension multisite_belogin. That login… |
-| 2026-12-01 11:18:52 | [CVE-2026-134135](https://nvd.nist.gov/vuln/detail/CVE-2026-134135) |  |  | Deserialization of untrusted data vulnerability in Apache TinkerPop: gremlin-server, creating the potential for authent… |
-| 2026-12-01 11:18:52 | [CVE-2026-125169](https://nvd.nist.gov/vuln/detail/CVE-2026-125169) | High | 7.7 | Disabled resource servers are only hidden from the login screen. Logins started directly with the request parameter "re… |
-| 2026-12-01 11:18:53 | [CVE-2026-138235](https://nvd.nist.gov/vuln/detail/CVE-2026-138235) | High | 8.2 | Embedded relations did not evaluate the access rules, storage folders and record types of the related resource. Anyone… |
-| 2026-12-01 11:18:53 | [CVE-2026-138236](https://nvd.nist.gov/vuln/detail/CVE-2026-138236) | High | 8.2 | Create and update responses returned the written record to callers who were allowed to write but not to read it. An upd… |
-| 2026-12-01 11:18:53 | [CVE-2026-138237](https://nvd.nist.gov/vuln/detail/CVE-2026-138237) | High | 8.2 | Records restricted to frontend user groups, such as content elements or pages with access settings, were served to ever… |
-| 2026-12-01 11:18:53 | [CVE-2026-138238](https://nvd.nist.gov/vuln/detail/CVE-2026-138238) | Medium | 6.0 | For requests with a language, ownership checks for update and delete were evaluated on the translation, while the defau… |
-| 2026-12-01 11:18:53 | [CVE-2026-138239](https://nvd.nist.gov/vuln/detail/CVE-2026-138239) | High | 8.2 | Records created through a relation accepted all columns of the related table, including password, user group and enable… |
-| 2026-12-01 11:18:53 | [CVE-2026-138240](https://nvd.nist.gov/vuln/detail/CVE-2026-138240) | High | 8.3 | Relation writes could reference inline child records and file references of other records, which moved them to the atta… |
-| 2026-12-01 11:18:53 | [CVE-2026-138241](https://nvd.nist.gov/vuln/detail/CVE-2026-138241) | High | 8.2 | Columns restricted to the create operation could also be changed by any update, including file references and uploads.… |
-| 2026-12-01 11:18:54 | [CVE-2026-138242](https://nvd.nist.gov/vuln/detail/CVE-2026-138242) | High | 7.6 | Invalid security role configurations, such as an owner role with arguments, were evaluated as a frontend group check an… |
-| 2026-12-01 11:18:54 | [CVE-2026-138243](https://nvd.nist.gov/vuln/detail/CVE-2026-138243) | High | 8.2 | Virtual properties restricted to the detail view were also returned in list responses when the resource did not use col… |
-| 2026-12-01 11:18:54 | [CVE-2026-138244](https://nvd.nist.gov/vuln/detail/CVE-2026-138244) | Critical | 9.2 | The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. The… |
-| 2026-12-01 11:18:54 | [CVE-2026-138245](https://nvd.nist.gov/vuln/detail/CVE-2026-138245) | High | 8.2 | The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. The… |
-| 2026-12-01 11:18:54 | [CVE-2026-138246](https://nvd.nist.gov/vuln/detail/CVE-2026-138246) | Medium | 6.9 | The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. Any… |
-| 2026-12-01 11:18:54 | [CVE-2026-138247](https://nvd.nist.gov/vuln/detail/CVE-2026-138247) | Medium | 5.3 | The pre-processors GenerateFileResource and GenerateUploadFile copy a file named in a record field into a storage. File… |
-| 2026-12-01 11:18:54 | [CVE-2026-138248](https://nvd.nist.gov/vuln/detail/CVE-2026-138248) | High | 8.6 | The CSV data target wrote to any path inside the project and accepted any file type. A backend administrator could writ… |
-| 2026-12-01 11:18:54 | [CVE-2026-138249](https://nvd.nist.gov/vuln/detail/CVE-2026-138249) | High | 8.6 | The console command t3import-export:convert-typoscript was available in the scheduler and wrote its output to any path.… |
-| 2026-12-01 11:18:55 | [CVE-2026-138250](https://nvd.nist.gov/vuln/detail/CVE-2026-138250) | Medium | 6.0 | The extension provides backend modules to manage addresses and to find duplicate addresses. Names of address properties… |
-| 2026-12-01 11:18:55 | [CVE-2026-138251](https://nvd.nist.gov/vuln/detail/CVE-2026-138251) | High | 7.2 | The extension derives the temporary folder of an upload from an identifier supplied by the client and validated this id… |
-| 2026-12-01 11:18:55 | [CVE-2026-138252](https://nvd.nist.gov/vuln/detail/CVE-2026-138252) | High | 7.7 | The check for forbidden file extensions could be bypassed by appending a Windows NTFS alternate data stream marker to t… |
-| 2026-12-01 11:18:55 | [CVE-2026-138253](https://nvd.nist.gov/vuln/detail/CVE-2026-138253) | Medium | 5.3 | The extension stores values submitted through forms that use its logging finisher and shows them in the record view of… |
-| 2026-12-01 11:18:55 | [CVE-2026-139819](https://nvd.nist.gov/vuln/detail/CVE-2026-139819) | Medium | 6.1 | In Eclipse Mojarra versions 2.3.0 to 4.0.30, 4.1.0 to 4.1.21 and 5.0.0-M1 to 5.0.0-M13, the JavaScript string literal w… |
-| 2026-12-01 11:18:55 | [CVE-2026-140261](https://nvd.nist.gov/vuln/detail/CVE-2026-140261) | Low | 2.1 | A security flaw has been discovered in SourceCodester Drug Recommendation System 1.0. Affected by this vulnerability is… |
-| 2026-12-01 11:18:56 | [CVE-2026-140262](https://nvd.nist.gov/vuln/detail/CVE-2026-140262) | Medium | 5.5 | A weakness has been identified in ngzxing IntellectKindergarten_Managamenet_System up to e01c2d383d08e78a4b96a923d6e795… |
-| 2026-12-01 11:18:56 | [CVE-2026-140263](https://nvd.nist.gov/vuln/detail/CVE-2026-140263) | Critical | 9.3 | A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This affects the function sub_415… |
-| 2026-12-01 11:18:56 | [CVE-2026-140267](https://nvd.nist.gov/vuln/detail/CVE-2026-140267) | Low | 2.1 | A vulnerability has been found in itsourcecode Stock Management System 1.0. Impacted is an unknown function of the file… |
-| 2026-12-01 11:18:56 | [CVE-2026-140268](https://nvd.nist.gov/vuln/detail/CVE-2026-140268) | Low | 2.1 | A vulnerability was found in itsourcecode Stock Management System 1.0. The affected element is an unknown function of t… |
-| 2026-12-01 11:18:56 | [CVE-2026-140269](https://nvd.nist.gov/vuln/detail/CVE-2026-140269) | Low | 2.1 | A vulnerability was determined in itsourcecode Stock Management System 1.0. The impacted element is an unknown function… |
-| 2026-12-01 11:18:57 | [CVE-2026-140270](https://nvd.nist.gov/vuln/detail/CVE-2026-140270) | Low | 2.1 | A vulnerability was identified in itsourcecode Stock Management System 1.0. This affects an unknown function of the fil… |
-| 2026-12-01 11:18:57 | [CVE-2026-140271](https://nvd.nist.gov/vuln/detail/CVE-2026-140271) | Low | 2.1 | A security flaw has been discovered in itsourcecode Stock Management System 1.0. This impacts an unknown function of th… |
-| 2026-12-01 11:18:57 | [CVE-2026-140272](https://nvd.nist.gov/vuln/detail/CVE-2026-140272) | Low | 2.1 | A weakness has been identified in itsourcecode Stock Management System 1.0. Affected is an unknown function of the file… |
-| 2026-12-01 11:18:57 | [CVE-2026-140884](https://nvd.nist.gov/vuln/detail/CVE-2026-140884) | Medium | 6.4 | A flaw was found in the first broker login flow of Keycloak, an identity and access management solution. The issue occu… |
-| 2026-12-01 11:18:57 | [CVE-2026-141091](https://nvd.nist.gov/vuln/detail/CVE-2026-141091) | Critical | 9.3 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in GiveWP Seamless D… |
-| 2026-12-01 11:18:57 | [CVE-2026-74249](https://nvd.nist.gov/vuln/detail/CVE-2026-74249) |  |  | Allocation of resources without limits or throttling vulnerability in Apache TinkerPop, which could be utilized in a Do… |
-| 2026-12-01 11:18:58 | [CVE-2026-81070](https://nvd.nist.gov/vuln/detail/CVE-2026-81070) | Medium | 6.8 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Authentication vulner… |
-| 2026-12-01 11:18:58 | [CVE-2026-81071](https://nvd.nist.gov/vuln/detail/CVE-2026-81071) | Low | 3.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authorization vulnerabi… |
-| 2026-12-01 11:18:58 | [CVE-2026-90640](https://nvd.nist.gov/vuln/detail/CVE-2026-90640) |  |  | The SVG import filter in Apache OpenOffice versions through 4.1.16 allows a crafted document to read any local file wit… |
+| 2026-12-01 12:17:27 | [CVE-2026-107132](https://nvd.nist.gov/vuln/detail/CVE-2026-107132) | High | 7.2 | A command injection vulnerability exists in the device's SFTP functionality. Under certain conditions, a user with Serv… |
+| 2026-12-01 12:17:27 | [CVE-2026-107133](https://nvd.nist.gov/vuln/detail/CVE-2026-107133) | High | 7.2 | A command injection vulnerability exists in the device's firmware update upload handler where commands embedded into th… |
+| 2026-12-01 12:17:27 | [CVE-2026-107135](https://nvd.nist.gov/vuln/detail/CVE-2026-107135) | Medium | 5.3 | An unauthenticated endpoint exposes different responses based on the validity and status of specified user levels. This… |
+| 2026-12-01 12:17:27 | [CVE-2026-107136](https://nvd.nist.gov/vuln/detail/CVE-2026-107136) | Medium | 5.9 | The product's firmware can be downloaded and inspected without authentication or device-specific protection mechanisms.… |
+| 2026-12-01 12:17:27 | [CVE-2026-107138](https://nvd.nist.gov/vuln/detail/CVE-2026-107138) | Medium | 5.3 | The password change mechanism does not require verification of the current password before a new password is set. As a… |
+| 2026-12-01 12:17:27 | [CVE-2026-107139](https://nvd.nist.gov/vuln/detail/CVE-2026-107139) | Medium | 6.5 | Authentication-related information is stored within the browser's local storage, potentially exposing credential-equiva… |
+| 2026-12-01 12:17:27 | [CVE-2026-107140](https://nvd.nist.gov/vuln/detail/CVE-2026-107140) | Medium | 5.3 | Insufficient access control within the REST API allows unauthenticated users to access information through certain API… |
+| 2026-12-01 12:17:27 | [CVE-2026-107141](https://nvd.nist.gov/vuln/detail/CVE-2026-107141) | Medium | 4.9 | Sensitive FTP and SFTP credentials stored within exported configuration files are insufficiently protected. An attacker… |
+| 2026-12-01 12:17:28 | [CVE-2026-107142](https://nvd.nist.gov/vuln/detail/CVE-2026-107142) | Low | 3.5 | Insufficient validation of SFTP server authenticity could allow a man-in-the-middle attacker knowing the configured cre… |
+| 2026-12-01 12:17:28 | [CVE-2026-107143](https://nvd.nist.gov/vuln/detail/CVE-2026-107143) | Low | 3.7 | Insufficient input validation within the TCP/IP snapshot trigger functionality could allow an authenticated attacker to… |
+| 2026-12-01 12:17:28 | [CVE-2026-118788](https://nvd.nist.gov/vuln/detail/CVE-2026-118788) |  |  | Improper input validation in the virtqueue handling of NXP rpmsg-lite before v5.6.0 may allow a compromised peer core t… |
+| 2026-12-01 12:17:29 | [CVE-2026-133348](https://nvd.nist.gov/vuln/detail/CVE-2026-133348) | High | 8.7 | Joomla Extension - joomdonation.com - Unauthenticated SQL injection in mass download in EDocman < 4.3 - Document IDs pa… |
+| 2026-12-01 12:17:30 | [CVE-2026-133349](https://nvd.nist.gov/vuln/detail/CVE-2026-133349) | High | 8.7 | Joomla Extension - joomdonation.com - Unauthenticated document creation and overwrite in EDocman < 4.3 - The frontend d… |
+| 2026-12-01 12:17:30 | [CVE-2026-133351](https://nvd.nist.gov/vuln/detail/CVE-2026-133351) | High | 8.7 | Joomla Extension - joomdonation.com - Access control bypass in document download in EDocman < 4.2 - A user-supplied req… |
+| 2026-12-01 12:17:30 | [CVE-2026-133735](https://nvd.nist.gov/vuln/detail/CVE-2026-133735) | High | 7.1 | Joomla Extension - joomlacontenteditor.net - Stored XSS through forged editor placeholder attributes in Joomla Content… |
+| 2026-12-01 12:17:31 | [CVE-2026-136330](https://nvd.nist.gov/vuln/detail/CVE-2026-136330) | High | 7.5 | Joomla Extension - joomlacontenteditor.net - XSS through forged editor placeholder attributes in inserted content in Jo… |
+| 2026-12-01 12:17:31 | [CVE-2026-136337](https://nvd.nist.gov/vuln/detail/CVE-2026-136337) | High | 8.2 | Joomla Extension - joomdonation.com - Unauthenticated SQL injection in Title Slider module in EDocman < 4.3 - The helpe… |
+| 2026-12-01 12:17:32 | [CVE-2026-136341](https://nvd.nist.gov/vuln/detail/CVE-2026-136341) | Medium | 6.3 | Joomla Extension - joomdonation.com - Exposure of bulk download archives in temporary folder in EDocman < 4.3 - ZIP arc… |
+| 2026-12-01 12:17:32 | [CVE-2026-136342](https://nvd.nist.gov/vuln/detail/CVE-2026-136342) | High | 8.6 | Joomla Extension - joomdonation.com - Privilege escalation through database import in EDocman < 4.3 - The backend datab… |
+| 2026-12-01 12:17:32 | [CVE-2026-136346](https://nvd.nist.gov/vuln/detail/CVE-2026-136346) | Medium | 6.9 | Joomla Extension - joomdonation.com - Exposure of AI service API key in public log file in EDocman < 4.3 - The AI summa… |
+| 2026-12-01 12:17:32 | [CVE-2026-140577](https://nvd.nist.gov/vuln/detail/CVE-2026-140577) | Medium | 5.5 | A vulnerability was identified in Anurag-cod4fun Voting-System up to 40d49f5728c5936dd5bef9c91ba76a0c67b395f6. This vul… |
+| 2026-12-01 12:17:32 | [CVE-2026-140578](https://nvd.nist.gov/vuln/detail/CVE-2026-140578) | Medium | 5.5 | A security flaw has been discovered in Anurag-cod4fun Voting-System up to 40d49f5728c5936dd5bef9c91ba76a0c67b395f6. Thi… |
+| 2026-12-01 12:17:33 | [CVE-2026-140880](https://nvd.nist.gov/vuln/detail/CVE-2026-140880) |  |  | The fix for CVE-2026-91012, released in Apache Karaf 4.4.12, restricts the file a new configuration is written to so th… |
+| 2026-12-01 12:17:33 | [CVE-2026-141173](https://nvd.nist.gov/vuln/detail/CVE-2026-141173) | High | 8.1 | A command injection vulnerability exists in the device's snapshot processing mechanism. Under specific runtime conditio… |
+| 2026-12-01 12:17:33 | [CVE-2026-141180](https://nvd.nist.gov/vuln/detail/CVE-2026-141180) | Medium | 5.9 | A flaw was found in libmodulemd. When parsing a module metadata document containing a malformed build options entry, an… |
+| 2026-12-01 12:17:34 | [CVE-2026-59110](https://nvd.nist.gov/vuln/detail/CVE-2026-59110) | High | 8.6 | The built-in FTP auto-update feature in WinLats 3.04 (winlats.exe) by SIA Assako Smart retrieves a replacement archive… |
+| 2026-12-01 12:17:34 | [CVE-2026-81072](https://nvd.nist.gov/vuln/detail/CVE-2026-81072) | Low | 3.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validatio… |
+| 2026-12-01 12:17:34 | [CVE-2026-81073](https://nvd.nist.gov/vuln/detail/CVE-2026-81073) | Low | 3.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of For… |
+| 2026-12-01 12:17:34 | [CVE-2026-81074](https://nvd.nist.gov/vuln/detail/CVE-2026-81074) | Low | 2.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use After Free vulnerability. A… |
+| 2026-12-01 12:17:35 | [CVE-2026-81075](https://nvd.nist.gov/vuln/detail/CVE-2026-81075) | High | 7.1 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SS… |
+| 2026-12-01 12:17:35 | [CVE-2026-81076](https://nvd.nist.gov/vuln/detail/CVE-2026-81076) | Medium | 6.8 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Crit… |
+| 2026-12-01 12:17:35 | [CVE-2026-81077](https://nvd.nist.gov/vuln/detail/CVE-2026-81077) | High | 7.7 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incorrect Authorization vulner… |
+| 2026-12-01 12:17:35 | [CVE-2026-81078](https://nvd.nist.gov/vuln/detail/CVE-2026-81078) | Medium | 6.2 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Crit… |
+| 2026-12-01 12:17:35 | [CVE-2026-81079](https://nvd.nist.gov/vuln/detail/CVE-2026-81079) | High | 8.4 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of CRL… |
+| 2026-12-01 12:17:35 | [CVE-2026-90468](https://nvd.nist.gov/vuln/detail/CVE-2026-90468) | Medium | 6.5 | The Quiz Cat – WordPress Quiz Plugin plugin for WordPress is vulnerable to generic SQL Injection via the 'meta_key' par… |
 
 ## Data source
 
