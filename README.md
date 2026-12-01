@@ -9,29 +9,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 03:21 UTC
+## Latest list — 2026-12-01 04:19 UTC
 
-New CVEs published between 2026-12-01 02:19 UTC and 2026-12-01 03:21 UTC.
+New CVEs published between 2026-12-01 03:21 UTC and 2026-12-01 04:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-01T03-21-34-623398Z.csv)
+[Full CSV](data/new-cves-2026-12-01T04-19-39-302575Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-01 03:17:11 | [CVE-2026-105843](https://nvd.nist.gov/vuln/detail/CVE-2026-105843) | High | 7.7 | A flaw was found in OpenShift Router. The regular expression used to validate the haproxy.router.openshift.io/hsts_head… |
-| 2026-12-01 03:17:11 | [CVE-2026-109101](https://nvd.nist.gov/vuln/detail/CVE-2026-109101) | Medium | 6.8 | A post-authentication buffer overflow vulnerability in the configuration-restoration CGI program of Zyxel GS1200-5v3 sw… |
-| 2026-12-01 03:17:12 | [CVE-2026-109102](https://nvd.nist.gov/vuln/detail/CVE-2026-109102) | High | 8.8 | A buffer overflow vulnerability in the logon CGI program of Zyxel GS1200-5v3 switch firmware versions through 1.00(ACPS… |
-| 2026-12-01 03:17:12 | [CVE-2026-109103](https://nvd.nist.gov/vuln/detail/CVE-2026-109103) | Medium | 6.8 | A post-authentication buffer overflow vulnerability in the password modification CGI program of Zyxel GS1200-5v3 switch… |
-| 2026-12-01 03:17:12 | [CVE-2026-109104](https://nvd.nist.gov/vuln/detail/CVE-2026-109104) | Medium | 4.5 | A post-authentication out-of-bounds write vulnerability in the ZON function of Zyxel GS1200-5v3 switch firmware version… |
-| 2026-12-01 03:17:13 | [CVE-2026-115423](https://nvd.nist.gov/vuln/detail/CVE-2026-115423) | Medium | 6.5 | A flaw was found in FreeIPA. An access control instruction (ACI) intended to allow presence-checking on password and Ke… |
-| 2026-12-01 03:17:13 | [CVE-2026-139979](https://nvd.nist.gov/vuln/detail/CVE-2026-139979) | Medium | 5.5 | A security vulnerability has been detected in Frangoteam FUXA up to 1.3.5. This affects an unknown part of the file ser… |
-| 2026-12-01 03:17:13 | [CVE-2026-139980](https://nvd.nist.gov/vuln/detail/CVE-2026-139980) | Low | 2.1 | A vulnerability was detected in PerfreeBlog up to 4.0.11. Affected by this issue is the function buildPage of the file… |
-| 2026-12-01 03:17:13 | [CVE-2026-139981](https://nvd.nist.gov/vuln/detail/CVE-2026-139981) | Low | 2.1 | A flaw has been found in PerfreeBlog up to 4.0.11. This affects an unknown part of the file CodegenController.java of t… |
-| 2026-12-01 03:17:14 | [CVE-2026-139982](https://nvd.nist.gov/vuln/detail/CVE-2026-139982) | Medium | 5.5 | A vulnerability was found in PerfreeBlog up to 4.0.11. This issue affects the function buildPage of the file MyBatisUti… |
-| 2026-12-01 03:17:14 | [CVE-2026-140038](https://nvd.nist.gov/vuln/detail/CVE-2026-140038) | Medium | 5.1 | A flaw was found in the gprofng component of binutils. The utility creates temporary directories in shared locations us… |
-| 2026-12-01 03:17:14 | [CVE-2026-140039](https://nvd.nist.gov/vuln/detail/CVE-2026-140039) | Medium | 5.7 | A flaw was found in libproxy. When Proxy Auto-Configuration (PAC) or Web Proxy Auto-Discovery (WPAD) is enabled, libpro… |
-| 2026-12-01 03:17:14 | [CVE-2026-140063](https://nvd.nist.gov/vuln/detail/CVE-2026-140063) | Medium | 6.5 | A flaw was found in glib2. An authenticated remote attacker can cause a Denial of Service (DoS) by sending a crafted D-… |
-| 2026-12-01 03:17:14 | [CVE-2026-140124](https://nvd.nist.gov/vuln/detail/CVE-2026-140124) | Medium | 6.5 | A flaw was found in glib2. When an application initiates a connection to an untrusted D-Bus endpoint, a malicious peer… |
-| 2026-12-01 03:17:15 | [CVE-2026-140330](https://nvd.nist.gov/vuln/detail/CVE-2026-140330) | High | 7.4 | A flaw was found in oauth-proxy. An unauthenticated remote attacker can bypass authentication to access protected resou… |
+| 2026-12-01 04:17:18 | [CVE-2026-119000](https://nvd.nist.gov/vuln/detail/CVE-2026-119000) | Medium | 5.0 | DoS vulnerability in the image codec module. Impact: Successful exploitation of this vulnerability may affect availabil… |
+| 2026-12-01 04:17:18 | [CVE-2026-119001](https://nvd.nist.gov/vuln/detail/CVE-2026-119001) | High | 8.4 | OOB write vulnerability in the image processing module. Impact: Successful exploitation of this vulnerability may affec… |
+| 2026-12-01 04:17:18 | [CVE-2026-119002](https://nvd.nist.gov/vuln/detail/CVE-2026-119002) | High | 8.4 | OOB read vulnerability in the image processing module. Impact: Successful exploitation of this vulnerability may affect… |
+| 2026-12-01 04:17:18 | [CVE-2026-119010](https://nvd.nist.gov/vuln/detail/CVE-2026-119010) | Medium | 5.3 | Race condition vulnerability in the DSoftBus module. Impact: Successful exploitation of this vulnerability will affect… |
+| 2026-12-01 04:17:18 | [CVE-2026-121474](https://nvd.nist.gov/vuln/detail/CVE-2026-121474) | Low | 3.3 | A flaw was found in sequoia-net. When inserting a certificate into a Web Key Directory (WKD) or creating a policy file,… |
+| 2026-12-01 04:17:19 | [CVE-2026-121475](https://nvd.nist.gov/vuln/detail/CVE-2026-121475) | Low | 3.8 | A flaw was found in openpgp-cert-d. When acquiring a write lock, the application opens and truncates the lock file with… |
+| 2026-12-01 04:17:19 | [CVE-2026-121476](https://nvd.nist.gov/vuln/detail/CVE-2026-121476) | Low | 3.8 | A flaw was found in openpgp-cert-d. When updating a certificate, the application opens the certificate file for writing… |
+| 2026-12-01 04:17:19 | [CVE-2026-121477](https://nvd.nist.gov/vuln/detail/CVE-2026-121477) | Low | 3.8 | A flaw was found in openpgp-cert-d. When reading a certificate, the component opens and reads the certificate file with… |
+| 2026-12-01 04:17:19 | [CVE-2026-139983](https://nvd.nist.gov/vuln/detail/CVE-2026-139983) | Medium | 5.5 | A vulnerability was identified in walinejs Waline up to 1.43.4. This issue affects some unknown processing. Such manipu… |
+| 2026-12-01 04:17:20 | [CVE-2026-139984](https://nvd.nist.gov/vuln/detail/CVE-2026-139984) | Medium | 5.5 | A weakness has been identified in walinejs Waline up to 1.43.6. The affected element is an unknown function of the comp… |
+| 2026-12-01 04:17:20 | [CVE-2026-140040](https://nvd.nist.gov/vuln/detail/CVE-2026-140040) | High | 8.6 | A vulnerability was detected in WAVLINK WL-WN530BE1-A M30BE1_V251117. The affected element is the function port_forward… |
+| 2026-12-01 04:17:20 | [CVE-2026-140041](https://nvd.nist.gov/vuln/detail/CVE-2026-140041) | High | 8.5 | A flaw has been found in WAVLINK WL-WN530BE1-A M30BE1_V251117. The impacted element is the function FUN_0001f94c of the… |
 
 ## Data source
 
