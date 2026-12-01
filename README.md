@@ -9,32 +9,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 18:21 UTC
+## Latest list — 2026-12-01 19:22 UTC
 
-New CVEs published between 2026-12-01 17:20 UTC and 2026-12-01 18:21 UTC.
+New CVEs published between 2026-12-01 18:21 UTC and 2026-12-01 19:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-01T18-21-21-885598Z.csv)
+[Full CSV](data/new-cves-2026-12-01T19-22-40-990123Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-01 18:17:26 | [CVE-2026-140044](https://nvd.nist.gov/vuln/detail/CVE-2026-140044) | High | 8.7 | Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privileg… |
-| 2026-12-01 18:17:26 | [CVE-2026-140234](https://nvd.nist.gov/vuln/detail/CVE-2026-140234) | High | 7.1 | node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, /\0.*/ truncation stops at \n, \r, U+2028 a… |
-| 2026-12-01 18:17:27 | [CVE-2026-140235](https://nvd.nist.gov/vuln/detail/CVE-2026-140235) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. From 7.5.0 until 8.0.0, parseKV splits length-delimited PAX… |
-| 2026-12-01 18:17:27 | [CVE-2026-140236](https://nvd.nist.gov/vuln/detail/CVE-2026-140236) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, ReadEntry still applies PAX size values to… |
-| 2026-12-01 18:17:27 | [CVE-2026-140237](https://nvd.nist.gov/vuln/detail/CVE-2026-140237) | Medium | 6.9 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 until 8.0.0, readEntry: pending PAX size reappli… |
-| 2026-12-01 18:17:27 | [CVE-2026-140238](https://nvd.nist.gov/vuln/detail/CVE-2026-140238) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, newline splitting of PAX extended header re… |
-| 2026-12-01 18:17:27 | [CVE-2026-140239](https://nvd.nist.gov/vuln/detail/CVE-2026-140239) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, a PAX Global Extended Header containing lin… |
-| 2026-12-01 18:17:27 | [CVE-2026-140240](https://nvd.nist.gov/vuln/detail/CVE-2026-140240) | High | 7.1 | node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.2, a small crafted archive can exhaust memory… |
-| 2026-12-01 18:17:28 | [CVE-2026-140241](https://nvd.nist.gov/vuln/detail/CVE-2026-140241) | High | 7.1 | node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, node-tar fails to handle an except… |
-| 2026-12-01 18:17:28 | [CVE-2026-140242](https://nvd.nist.gov/vuln/detail/CVE-2026-140242) | High | 7.1 | node-tar is a tar archive manipulation library for Node.js. From 7.0.0 until 7.5.24, tar: non-finite PAX size (Infinity… |
-| 2026-12-01 18:17:28 | [CVE-2026-140243](https://nvd.nist.gov/vuln/detail/CVE-2026-140243) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, there is a symlink escape from the… |
-| 2026-12-01 18:17:28 | [CVE-2026-140244](https://nvd.nist.gov/vuln/detail/CVE-2026-140244) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, the STRIPABSOLUTEPATH linkpath containment… |
-| 2026-12-01 18:17:28 | [CVE-2026-140245](https://nvd.nist.gov/vuln/detail/CVE-2026-140245) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, symlink linkpath containment bypass… |
-| 2026-12-01 18:17:28 | [CVE-2026-140246](https://nvd.nist.gov/vuln/detail/CVE-2026-140246) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, on non-Windows hosts, SymbolicLink extracti… |
-| 2026-12-01 18:17:29 | [CVE-2026-140247](https://nvd.nist.gov/vuln/detail/CVE-2026-140247) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. Prior to 8.0.0, a crafted archive can create a SymbolicLink… |
-| 2026-12-01 18:17:29 | [CVE-2026-140248](https://nvd.nist.gov/vuln/detail/CVE-2026-140248) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, with preservePaths disabled, a cra… |
-| 2026-12-01 18:17:29 | [CVE-2026-140249](https://nvd.nist.gov/vuln/detail/CVE-2026-140249) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, symlink target escapes the extracti… |
-| 2026-12-01 18:17:29 | [CVE-2026-141382](https://nvd.nist.gov/vuln/detail/CVE-2026-141382) | High | 8.1 | Exim before 4.100.3 allows attackers to send SMTP traffic that triggers a heap out-of-bounds write in expansion code ru… |
+| 2026-12-01 19:17:11 | [CVE-2026-136936](https://nvd.nist.gov/vuln/detail/CVE-2026-136936) | Critical | 9.2 | Unverified ownership in WebPros SolusVM 2 WHMCS module before 1.0.75 allows WHMCS clients to take over SolusVM 2 accoun… |
+| 2026-12-01 19:17:14 | [CVE-2026-140250](https://nvd.nist.gov/vuln/detail/CVE-2026-140250) | High | 7.2 | node-tar is a tar archive manipulation library for Node.js. From 7.5.5 until 8.0.0, tar.x incorrectly validates symboli… |
+| 2026-12-01 19:17:14 | [CVE-2026-140251](https://nvd.nist.gov/vuln/detail/CVE-2026-140251) | High | 7.1 | node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, node-tar contains a path-reservati… |
+| 2026-12-01 19:17:15 | [CVE-2026-140252](https://nvd.nist.gov/vuln/detail/CVE-2026-140252) | High | 7.1 | node-tar is a tar archive manipulation library for Node.js. From 7.5.22 until 8.0.0, during synchronous stream extracti… |
+| 2026-12-01 19:17:15 | [CVE-2026-16010](https://nvd.nist.gov/vuln/detail/CVE-2026-16010) | Critical | 9.4 | Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in ABB Ability™ Edge… |
+| 2026-12-01 19:17:15 | [CVE-2026-16011](https://nvd.nist.gov/vuln/detail/CVE-2026-16011) | High | 8.9 | Insertion of sensitive information into sent data vulnerability in ABB Ability™ Edgenius Gateway, ABB Ability™ Edgenius… |
+| 2026-12-01 19:17:15 | [CVE-2026-16012](https://nvd.nist.gov/vuln/detail/CVE-2026-16012) | High | 8.4 | Client-Side Enforcement of Server-Side Security vulnerability in ABB Ability™ Edgenius Gateway and ABB Ability™ Edgeniu… |
+| 2026-12-01 19:17:15 | [CVE-2026-18377](https://nvd.nist.gov/vuln/detail/CVE-2026-18377) | Critical | 9.3 | Authentication Bypass Using an Alternate Path or Channel vulnerability in ABB Ability™ Edgenius Gateway and ABB Ability… |
+| 2026-12-01 19:17:16 | [CVE-2026-65682](https://nvd.nist.gov/vuln/detail/CVE-2026-65682) | Low | 2.3 | Plane before 1.4.3 contains a missing authorization vulnerability in the workspace draft-to-issue endpoint that allows… |
+| 2026-12-01 19:17:16 | [CVE-2026-65684](https://nvd.nist.gov/vuln/detail/CVE-2026-65684) |  |  | Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. |
+| 2026-12-01 19:17:16 | [CVE-2026-66023](https://nvd.nist.gov/vuln/detail/CVE-2026-66023) | Low | 2.3 | GLPI 11.0.0 through 12.0.2 contains an authorization bypass vulnerability in form destination entity resolution that al… |
+| 2026-12-01 19:17:16 | [CVE-2026-67202](https://nvd.nist.gov/vuln/detail/CVE-2026-67202) | High | 8.2 | AppFlowy-Cloud through 0.9.64 contains a missing authentication vulnerability in the file storage API that allows unaut… |
+| 2026-12-01 19:17:16 | [CVE-2026-88960](https://nvd.nist.gov/vuln/detail/CVE-2026-88960) | Medium | 5.9 | An unauthenticated attacker who has obtained encrypted values from a Grafana database, for example from a backup, can s… |
 
 ## Data source
 
