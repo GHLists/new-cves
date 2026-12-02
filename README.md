@@ -9,62 +9,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 12:18 UTC
+## Latest list — 2026-12-02 13:21 UTC
 
-New CVEs published between 2026-12-02 11:21 UTC and 2026-12-02 12:18 UTC.
+New CVEs published between 2026-12-02 12:18 UTC and 2026-12-02 13:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-02T12-18-58-553786Z.csv)
+[Full CSV](data/new-cves-2026-12-02T13-21-43-527341Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-02 12:17:16 | [CVE-2026-109389](https://nvd.nist.gov/vuln/detail/CVE-2026-109389) | High | 7.5 | The NextMove Lite - Thank You Page for WooCommerce plugin for WordPress is vulnerable to Insecure Direct Object Referen… |
-| 2026-12-02 12:17:17 | [CVE-2026-118234](https://nvd.nist.gov/vuln/detail/CVE-2026-118234) | High | 7.2 | The Tangible: Loops & Logic plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'data[data][<fiel… |
-| 2026-12-02 12:17:17 | [CVE-2026-118985](https://nvd.nist.gov/vuln/detail/CVE-2026-118985) | Low | 3.1 | Mattermost Desktop App versions <=6.3 6.4.2.0 fail to scope the pre-auth and basic-auth challenge modals to the trigger… |
-| 2026-12-02 12:17:17 | [CVE-2026-119609](https://nvd.nist.gov/vuln/detail/CVE-2026-119609) | Medium | 5.4 | The Smush – Image Optimization, Compression, Lazy Load, WebP & CDN plugin for WordPress is vulnerable to Stored Cross-S… |
-| 2026-12-02 12:17:17 | [CVE-2026-120476](https://nvd.nist.gov/vuln/detail/CVE-2026-120476) | High | 7.2 | The Tangible: Loops & Logic plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'data[page]' para… |
-| 2026-12-02 12:17:17 | [CVE-2026-125037](https://nvd.nist.gov/vuln/detail/CVE-2026-125037) | Medium | 5.4 | The Zephyr Project Manager plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'attachm… |
-| 2026-12-02 12:17:17 | [CVE-2026-125301](https://nvd.nist.gov/vuln/detail/CVE-2026-125301) | High | 7.5 | The WPFront User Role Editor plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeo… |
-| 2026-12-02 12:17:18 | [CVE-2026-126044](https://nvd.nist.gov/vuln/detail/CVE-2026-126044) | High | 7.5 | The Woostify Pro plugin for WordPress is vulnerable to blind SQL Injection via the 'keyword' parameter in all versions… |
-| 2026-12-02 12:17:18 | [CVE-2026-126712](https://nvd.nist.gov/vuln/detail/CVE-2026-126712) | Medium | 6.8 | The Username Changer plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 3… |
-| 2026-12-02 12:17:18 | [CVE-2026-126756](https://nvd.nist.gov/vuln/detail/CVE-2026-126756) | Critical | 9.8 | The Listdom: AI-powered Business Directory with Classifieds Ads Listings plugin for WordPress is vulnerable to Deserial… |
-| 2026-12-02 12:17:18 | [CVE-2026-127920](https://nvd.nist.gov/vuln/detail/CVE-2026-127920) | High | 7.2 | The Flexible Checkout Fields for WooCommerce – WooCommerce Checkout Manager plugin for WordPress is vulnerable to Store… |
-| 2026-12-02 12:17:18 | [CVE-2026-128104](https://nvd.nist.gov/vuln/detail/CVE-2026-128104) | Medium | 5.4 | The Integration for Google Sheets and Contact Form 7, WPForms, Elementor, Ninja Forms plugin for WordPress is vulnerabl… |
-| 2026-12-02 12:17:19 | [CVE-2026-130325](https://nvd.nist.gov/vuln/detail/CVE-2026-130325) | High | 7.2 | The WPML Multilingual & Multicurrency for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting… |
-| 2026-12-02 12:17:19 | [CVE-2026-131591](https://nvd.nist.gov/vuln/detail/CVE-2026-131591) | High | 7.2 | The No External Links plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in… |
-| 2026-12-02 12:17:19 | [CVE-2026-131612](https://nvd.nist.gov/vuln/detail/CVE-2026-131612) | Medium | 5.4 | The Essential Addons for Elementor – Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to Stored… |
-| 2026-12-02 12:17:19 | [CVE-2026-131805](https://nvd.nist.gov/vuln/detail/CVE-2026-131805) | High | 7.2 | The Link Library plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'link_description' parameter… |
-| 2026-12-02 12:17:19 | [CVE-2026-132612](https://nvd.nist.gov/vuln/detail/CVE-2026-132612) | Medium | 5.4 | The Jeg Kit for Elementor – Powerful Addons for Elementor, Widgets & Templates for WordPress plugin for WordPress is vu… |
-| 2026-12-02 12:17:19 | [CVE-2026-132616](https://nvd.nist.gov/vuln/detail/CVE-2026-132616) | Medium | 5.4 | The Featured Image Pro Post Grid plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'proto_short… |
-| 2026-12-02 12:17:20 | [CVE-2026-133365](https://nvd.nist.gov/vuln/detail/CVE-2026-133365) | High | 7.2 | The WCMultiShipping — Mondial Relay, Inpost & Chronopost for WooCommerce plugin for WordPress is vulnerable to Stored C… |
-| 2026-12-02 12:17:20 | [CVE-2026-133368](https://nvd.nist.gov/vuln/detail/CVE-2026-133368) | High | 7.2 | The Swatchly – Product Variation Swatches for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scrip… |
-| 2026-12-02 12:17:20 | [CVE-2026-133411](https://nvd.nist.gov/vuln/detail/CVE-2026-133411) | High | 7.2 | The SupportCandy – Helpdesk, Support Ticket System & AI Chatbot plugin for WordPress is vulnerable to Stored Cross-Site… |
-| 2026-12-02 12:17:20 | [CVE-2026-135273](https://nvd.nist.gov/vuln/detail/CVE-2026-135273) | High | 7.5 | The WP Directory Kit plugin for WordPress is vulnerable to SQL Injection via the 'post_id' parameter of the 'map_infowi… |
-| 2026-12-02 12:17:20 | [CVE-2026-136222](https://nvd.nist.gov/vuln/detail/CVE-2026-136222) | Medium | 6.4 | The Zephyr Project Manager plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'slug' parameter i… |
-| 2026-12-02 12:17:20 | [CVE-2026-136586](https://nvd.nist.gov/vuln/detail/CVE-2026-136586) | High | 7.2 | The Tilopay plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'description' parameter in all ve… |
-| 2026-12-02 12:17:21 | [CVE-2026-136589](https://nvd.nist.gov/vuln/detail/CVE-2026-136589) | Medium | 5.4 | The MW WP Form plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_id (selector) → post_tit… |
-| 2026-12-02 12:17:21 | [CVE-2026-136594](https://nvd.nist.gov/vuln/detail/CVE-2026-136594) | High | 7.2 | The Quick PayPal Payments: Payment Button & Form plugin for WordPress is vulnerable to Stored Cross-Site Scripting via… |
-| 2026-12-02 12:17:21 | [CVE-2026-136598](https://nvd.nist.gov/vuln/detail/CVE-2026-136598) | High | 7.2 | The External Links plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all… |
-| 2026-12-02 12:17:21 | [CVE-2026-136937](https://nvd.nist.gov/vuln/detail/CVE-2026-136937) | High | 7.2 | The Transliterator – Multilingual and Multi-script Text Conversion plugin for WordPress is vulnerable to Stored Cross-S… |
-| 2026-12-02 12:17:21 | [CVE-2026-136941](https://nvd.nist.gov/vuln/detail/CVE-2026-136941) | Medium | 6.1 | The Appointment Booking Plugin – LatePoint \| Calendar & Scheduling for WordPress plugin for WordPress is vulnerable to… |
-| 2026-12-02 12:17:21 | [CVE-2026-137004](https://nvd.nist.gov/vuln/detail/CVE-2026-137004) | High | 7.2 | The MathML Block plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'comment' paramete… |
-| 2026-12-02 12:17:21 | [CVE-2026-137105](https://nvd.nist.gov/vuln/detail/CVE-2026-137105) | Medium | 6.1 | The Simple Colorbox plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in al… |
-| 2026-12-02 12:17:22 | [CVE-2026-142057](https://nvd.nist.gov/vuln/detail/CVE-2026-142057) | High | 7.5 | FOG Project before 1.5.10.1870 and 1.6.0-alpha.980 before 1.6.0-beta.2316 contains an insufficiently protected credenti… |
-| 2026-12-02 12:17:22 | [CVE-2026-142059](https://nvd.nist.gov/vuln/detail/CVE-2026-142059) | Medium | 5.2 | Netatalk 2.1.0 before 4.6.0 contains an improper link resolution vulnerability in check_addir() and read_addir() in bin… |
-| 2026-12-02 12:17:22 | [CVE-2026-142060](https://nvd.nist.gov/vuln/detail/CVE-2026-142060) | Medium | 4.8 | Netatalk 1.5.0 before 4.6.0 contains an improper privilege management vulnerability in afppasswd (bin/afppasswd/afppass… |
-| 2026-12-02 12:17:22 | [CVE-2026-142061](https://nvd.nist.gov/vuln/detail/CVE-2026-142061) | Medium | 5.3 | Netatalk 3.1.0 before 4.6.0 contains an out-of-bounds write vulnerability in decompose_w() in libatalk/unicode/util_uni… |
-| 2026-12-02 12:17:22 | [CVE-2026-142062](https://nvd.nist.gov/vuln/detail/CVE-2026-142062) | High | 7.1 | FOG Project 1.6.0-alpha.1315 before 1.6.0-beta.2760 contains a path traversal vulnerability in the snapin upload handle… |
-| 2026-12-02 12:17:23 | [CVE-2026-142063](https://nvd.nist.gov/vuln/detail/CVE-2026-142063) | Medium | 6.5 | FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2726 contains an improper authentication vulnerabi… |
-| 2026-12-02 12:17:23 | [CVE-2026-142064](https://nvd.nist.gov/vuln/detail/CVE-2026-142064) | High | 7.1 | FOG Project 1.6.0-alpha.980 before 1.6.0-beta.2726 contains a cross-site request forgery vulnerability in FOGPage::dele… |
-| 2026-12-02 12:17:23 | [CVE-2026-142065](https://nvd.nist.gov/vuln/detail/CVE-2026-142065) | High | 8.8 | FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2765 contains an OS command injection vulnerabilit… |
-| 2026-12-02 12:17:23 | [CVE-2026-142066](https://nvd.nist.gov/vuln/detail/CVE-2026-142066) | Medium | 6.5 | FOG Project 1.6.0-alpha.1385 before 1.6.0-beta.2726 contains an information disclosure vulnerability in BootMenu::gener… |
-| 2026-12-02 12:17:23 | [CVE-2026-142067](https://nvd.nist.gov/vuln/detail/CVE-2026-142067) | High | 7.6 | FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2737 contains an authorization bypass through user… |
-| 2026-12-02 12:17:23 | [CVE-2026-142068](https://nvd.nist.gov/vuln/detail/CVE-2026-142068) | High | 8.1 | FOG Project 1.6.0-alpha.1328 before 1.6.0-beta.2341 contains a path traversal vulnerability in the filedeletequeue API… |
-| 2026-12-02 12:17:23 | [CVE-2026-142069](https://nvd.nist.gov/vuln/detail/CVE-2026-142069) | Medium | 5.4 | FOG Project before 1.5.10.1870 and 1.6.0-alpha.980 before 1.6.0-beta.2356 contains a stored cross-site scripting vulner… |
-| 2026-12-02 12:17:24 | [CVE-2026-142071](https://nvd.nist.gov/vuln/detail/CVE-2026-142071) | High | 7.1 | Directus 10.13.0 before 12.1.0 contains an incomplete fix for CVE-2026-35412 where the TUS resumable upload endpoint ch… |
-| 2026-12-02 12:17:24 | [CVE-2026-142072](https://nvd.nist.gov/vuln/detail/CVE-2026-142072) | Medium | 6.8 | Directus 11.0.0 before 12.4.0 contains an incorrect authorization vulnerability in its GraphQL WebSocket subscription h… |
-| 2026-12-02 12:17:24 | [CVE-2026-15400](https://nvd.nist.gov/vuln/detail/CVE-2026-15400) | Medium | 4.9 | The Email Deliverability – SMTP Replacement, Email API Deliverability & Email Log plugin for WordPress is vulnerable to… |
-| 2026-12-02 12:17:24 | [CVE-2026-92819](https://nvd.nist.gov/vuln/detail/CVE-2026-92819) | Medium | 6.4 | The Simple Calendar – Google Calendar Plugin plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the… |
-| 2026-12-02 12:17:24 | [CVE-2026-142070](https://nvd.nist.gov/vuln/detail/CVE-2026-142070) | High | 8.2 | FOG Project before 1.5.10.2149 and 1.6.0-alpha.980 before 1.6.0-beta.2726 contains a missing authorization vulnerabilit… |
+| 2026-12-02 13:17:10 | [CVE-2026-109905](https://nvd.nist.gov/vuln/detail/CVE-2026-109905) | Low | 3.5 | A integer-underflow triggering a heap buffer overflow in set_bli_loader_entries in SUSE patches for grub2 could be used… |
+| 2026-12-02 13:17:10 | [CVE-2026-109906](https://nvd.nist.gov/vuln/detail/CVE-2026-109906) | Low | 3.1 | A use-after-free in low memory conditions in grub_cryptokey_add_or_update in SUSE specific grub2 patches before 2.12 co… |
+| 2026-12-02 13:17:10 | [CVE-2026-109907](https://nvd.nist.gov/vuln/detail/CVE-2026-109907) | Low | 3.1 | Lack of returning errors in insert_dir in SUSE specific patches to grub2 before 2.12 could be used by physical close at… |
+| 2026-12-02 13:17:10 | [CVE-2026-125768](https://nvd.nist.gov/vuln/detail/CVE-2026-125768) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Complianz Complia… |
+| 2026-12-02 13:17:11 | [CVE-2026-129003](https://nvd.nist.gov/vuln/detail/CVE-2026-129003) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in iHomefinder, Inc.… |
+| 2026-12-02 13:17:11 | [CVE-2026-129006](https://nvd.nist.gov/vuln/detail/CVE-2026-129006) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in iHomefinder, Inc.… |
+| 2026-12-02 13:17:11 | [CVE-2026-130413](https://nvd.nist.gov/vuln/detail/CVE-2026-130413) | Low | 2.3 | Incorrect Authorization vulnerability in erlef-cna Varsel allows a supporter to gain edit access to a case that they ma… |
+| 2026-12-02 13:17:11 | [CVE-2026-130619](https://nvd.nist.gov/vuln/detail/CVE-2026-130619) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Zephyr Project Ma… |
+| 2026-12-02 13:17:11 | [CVE-2026-129002](https://nvd.nist.gov/vuln/detail/CVE-2026-129002) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in iHomefinder, Inc.… |
+| 2026-12-02 13:17:12 | [CVE-2026-134591](https://nvd.nist.gov/vuln/detail/CVE-2026-134591) | High | 7.0 | Insertion of Sensitive Information into Log File vulnerability in erlef-cna Varsel allows a reader of the application l… |
+| 2026-12-02 13:17:12 | [CVE-2026-135012](https://nvd.nist.gov/vuln/detail/CVE-2026-135012) | Medium | 6.5 | Missing Authorization vulnerability in LA-Studio LA-Studio Element Kit for Elementor lastudio-element-kit allows Exploi… |
+| 2026-12-02 13:17:12 | [CVE-2026-135282](https://nvd.nist.gov/vuln/detail/CVE-2026-135282) | Medium | 6.7 | In JetBrains Kotlin before 2.5.0 code execution was possible via unsafe deserialization of KAPT classpath snapshots |
+| 2026-12-02 13:17:12 | [CVE-2026-135283](https://nvd.nist.gov/vuln/detail/CVE-2026-135283) | Medium | 5.3 | In JetBrains Kotlin before 2.5.0 path traversal was possible when unpacking the Kotlin/Native distribution |
+| 2026-12-02 13:17:12 | [CVE-2026-135284](https://nvd.nist.gov/vuln/detail/CVE-2026-135284) | High | 8.1 | In JetBrains Kotlin before 2.5.0 path traversal was possible via Kotlin Multiplatform dependency metadata |
+| 2026-12-02 13:17:12 | [CVE-2026-135285](https://nvd.nist.gov/vuln/detail/CVE-2026-135285) | Medium | 4.2 | In JetBrains Kotlin before 2.5.0 path traversal was possible via package names of Kotlin/JS libraries |
+| 2026-12-02 13:17:13 | [CVE-2026-136004](https://nvd.nist.gov/vuln/detail/CVE-2026-136004) | Medium | 6.3 | Authentication Bypass Using an Alternate Path or Channel vulnerability in Netgsm Netgsm netgsm allows Password Recovery… |
+| 2026-12-02 13:17:13 | [CVE-2026-136043](https://nvd.nist.gov/vuln/detail/CVE-2026-136043) | Critical | 9.8 | Incorrect Privilege Assignment vulnerability in ShopApper Mobile App for WooCommerce mobile-app-for-woocommerce allows… |
+| 2026-12-02 13:17:13 | [CVE-2026-136110](https://nvd.nist.gov/vuln/detail/CVE-2026-136110) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Wp Directory Kit… |
+| 2026-12-02 13:17:14 | [CVE-2026-137164](https://nvd.nist.gov/vuln/detail/CVE-2026-137164) | Medium | 5.1 | Permissive List of Allowed Inputs vulnerability in erlef-cna Varsel allows Content Spoofing through author-supplied cla… |
+| 2026-12-02 13:17:14 | [CVE-2026-137262](https://nvd.nist.gov/vuln/detail/CVE-2026-137262) | High | 7.4 | Improper Privilege Management vulnerability in erlef-cna Varsel allows a user whose role was lowered to keep acting wit… |
+| 2026-12-02 13:17:14 | [CVE-2026-142091](https://nvd.nist.gov/vuln/detail/CVE-2026-142091) | High | 8.5 | GSV-TTS-Lite before 0.4.8 contains an unsafe deserialization vulnerability in gsv_tts/Loader.py that allows attackers t… |
+| 2026-12-02 13:17:14 | [CVE-2026-142092](https://nvd.nist.gov/vuln/detail/CVE-2026-142092) | High | 8.5 | lvm_read before 2.0 contains an unsafe deserialization vulnerability in read() that allows attackers to execute code by… |
+| 2026-12-02 13:17:14 | [CVE-2026-142093](https://nvd.nist.gov/vuln/detail/CVE-2026-142093) | Medium | 5.3 | Aureus ERP through 1.8.0 contains an authorization bypass vulnerability in the products REST API that allows authentica… |
+| 2026-12-02 13:17:14 | [CVE-2026-142095](https://nvd.nist.gov/vuln/detail/CVE-2026-142095) | High | 8.7 | Swoole before 6.1.14 and 6.2.x before 6.2.7 contains a memory leak in the HTTP/2 header callback that copies each repea… |
+| 2026-12-02 13:17:15 | [CVE-2026-142096](https://nvd.nist.gov/vuln/detail/CVE-2026-142096) | High | 8.8 | Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in php_swoole_redis_server_onReceive() that… |
+| 2026-12-02 13:17:15 | [CVE-2026-142097](https://nvd.nist.gov/vuln/detail/CVE-2026-142097) | High | 8.8 | Swoole before 6.1.14 and 6.2.x before 6.2.7 contains an out-of-bounds read in onAccept() of swoole_http_server_coro.cc… |
+| 2026-12-02 13:17:15 | [CVE-2026-142098](https://nvd.nist.gov/vuln/detail/CVE-2026-142098) | High | 8.7 | Datenstrom Yellow 0.8.6 before 1.0.7 contains a CRLF injection vulnerability in the edit extension account action that… |
+| 2026-12-02 13:17:15 | [CVE-2026-142099](https://nvd.nist.gov/vuln/detail/CVE-2026-142099) | Low | 2.1 | FreeRDP before 3.34.0 contains a use-after-free vulnerability in the Windows RDPDR drive hotplug worker in rdpdr_main.c… |
+| 2026-12-02 13:17:15 | [CVE-2026-142100](https://nvd.nist.gov/vuln/detail/CVE-2026-142100) | Medium | 6.9 | Pangolin before 1.27.2 contains an information disclosure vulnerability that allows unauthenticated attackers to enumer… |
+| 2026-12-02 13:17:21 | [CVE-2026-81126](https://nvd.nist.gov/vuln/detail/CVE-2026-81126) | Low | 2.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Initialization vulner… |
+| 2026-12-02 13:17:21 | [CVE-2026-81127](https://nvd.nist.gov/vuln/detail/CVE-2026-81127) | Medium | 6.8 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Concurrent Execution using Shar… |
+| 2026-12-02 13:17:21 | [CVE-2026-81128](https://nvd.nist.gov/vuln/detail/CVE-2026-81128) | Low | 3.6 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Spe… |
+| 2026-12-02 13:17:21 | [CVE-2026-81129](https://nvd.nist.gov/vuln/detail/CVE-2026-81129) | Medium | 5.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Informa… |
+| 2026-12-02 13:17:21 | [CVE-2026-81130](https://nvd.nist.gov/vuln/detail/CVE-2026-81130) | Medium | 5.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Authorization Bypass Through U… |
 
 ## Data source
 
