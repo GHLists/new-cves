@@ -9,46 +9,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 19:19 UTC
+## Latest list — 2026-12-02 20:21 UTC
 
-New CVEs published between 2026-12-02 18:19 UTC and 2026-12-02 19:19 UTC.
+New CVEs published between 2026-12-02 19:19 UTC and 2026-12-02 20:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-02T19-19-03-016996Z.csv)
+[Full CSV](data/new-cves-2026-12-02T20-21-44-91078Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-02 19:17:51 | [CVE-2026-107163](https://nvd.nist.gov/vuln/detail/CVE-2026-107163) | High | 7.6 | Apache NiFi 2.0.0 through 2.12.0 replicate authenticated user requests between cluster nodes and identify the user thro… |
-| 2026-12-02 19:17:51 | [CVE-2026-107164](https://nvd.nist.gov/vuln/detail/CVE-2026-107164) | Low | 2.1 | Apache NiFi 1.18.0 through 2.12.0 allow a Process Group flow replacement to attach a Parameter Provider to an existing… |
-| 2026-12-02 19:17:51 | [CVE-2026-107165](https://nvd.nist.gov/vuln/detail/CVE-2026-107165) | Medium | 5.1 | Apache NiFi 1.18.0 through 2.12.0 can create a Parameter Context while applying parameters from a Parameter Provider. O… |
-| 2026-12-02 19:17:52 | [CVE-2026-111725](https://nvd.nist.gov/vuln/detail/CVE-2026-111725) | Medium | 5.3 | Apache NiFi 1.10.0 through 2.12.0 include an advanced user interface for the JoltTransformJSON Processor that evaluates… |
-| 2026-12-02 19:18:01 | [CVE-2026-141545](https://nvd.nist.gov/vuln/detail/CVE-2026-141545) | High | 8.7 | Capminal Contracts are the open-source smart contracts powering the Capminal protocol. Prior to commit 3e26129, capmina… |
-| 2026-12-02 19:18:01 | [CVE-2026-141546](https://nvd.nist.gov/vuln/detail/CVE-2026-141546) | Medium | 5.0 | KiCad MCP Pro is an MCP server connecting AI agents to KiCad schematic and PCB workflows. Prior to 4.20.1, variant_expo… |
-| 2026-12-02 19:18:01 | [CVE-2026-141547](https://nvd.nist.gov/vuln/detail/CVE-2026-141547) | High | 7.0 | PDM is a Python package and dependency manager. From 2.27.0 until 2.29.8, a repository-controlled pdm.toml can override… |
-| 2026-12-02 19:18:01 | [CVE-2026-142024](https://nvd.nist.gov/vuln/detail/CVE-2026-142024) | Low | 2.1 | A vulnerability was detected in n8n-io n8n up to 2.50.5. This issue affects the function handleAction of the file packa… |
-| 2026-12-02 19:18:01 | [CVE-2026-142025](https://nvd.nist.gov/vuln/detail/CVE-2026-142025) | Low | 2.1 | A flaw has been found in n8n-io n8n up to 2.50.5. Impacted is the function publish of the file packages/cli/src/workflo… |
-| 2026-12-02 19:18:02 | [CVE-2026-142029](https://nvd.nist.gov/vuln/detail/CVE-2026-142029) | Medium | 5.5 | A vulnerability was found in TCL UnionTV R609. Impacted is an unknown function of the file /vendor/etc/tbrowser2/config… |
-| 2026-12-02 19:18:02 | [CVE-2026-142032](https://nvd.nist.gov/vuln/detail/CVE-2026-142032) | Medium | 6.9 | A weakness has been identified in Frangoteam FUXA up to 1.3.5. This impacts the function getSanitizedSettings of the fi… |
-| 2026-12-02 19:18:02 | [CVE-2026-142439](https://nvd.nist.gov/vuln/detail/CVE-2026-142439) | Medium | 5.3 | A flaw was found in Netty's io_uring (a Linux asynchronous input/output framework) transport component. A remote attack… |
-| 2026-12-02 19:18:02 | [CVE-2026-142440](https://nvd.nist.gov/vuln/detail/CVE-2026-142440) | High | 7.5 | A flaw was found in netty-codec-dns. A remote attacker could exploit this vulnerability by sending specially crafted Do… |
-| 2026-12-02 19:18:02 | [CVE-2026-142442](https://nvd.nist.gov/vuln/detail/CVE-2026-142442) | Medium | 5.3 | A flaw was found in netty-codec-socks. A remote attacker can exploit this issue by sending a Socket Secure 5 (SOCKS5) h… |
-| 2026-12-02 19:18:03 | [CVE-2026-142443](https://nvd.nist.gov/vuln/detail/CVE-2026-142443) | High | 7.5 | A flaw was found in netty-codec-http. A remote, unauthenticated attacker could cause a Denial of Service (DoS) by exhau… |
-| 2026-12-02 19:18:03 | [CVE-2026-142444](https://nvd.nist.gov/vuln/detail/CVE-2026-142444) | High | 7.5 | A flaw was found in Netty's delimiter-based frame decoder. An unauthenticated remote attacker could exploit this vulner… |
-| 2026-12-02 19:18:03 | [CVE-2026-142445](https://nvd.nist.gov/vuln/detail/CVE-2026-142445) | High | 7.5 | A flaw was found in the XmlFrameDecoder component of netty-codec-xml. An unauthenticated remote attacker can exploit th… |
-| 2026-12-02 19:18:03 | [CVE-2026-142450](https://nvd.nist.gov/vuln/detail/CVE-2026-142450) | High | 7.5 | A flaw was found in Netty's HTTP/2 codec (netty-codec-http2). An unauthenticated remote attacker could exploit this vul… |
-| 2026-12-02 19:18:04 | [CVE-2026-142452](https://nvd.nist.gov/vuln/detail/CVE-2026-142452) | Medium | 5.3 | A flaw was found in netty-codec-http. A remote attacker can exploit this issue by providing file upload metadata contai… |
-| 2026-12-02 19:18:04 | [CVE-2026-142453](https://nvd.nist.gov/vuln/detail/CVE-2026-142453) | Medium | 5.3 | A flaw was found in the Netty HTTP/3 codec component. When a header decoding operation waits for missing table entries… |
-| 2026-12-02 19:18:04 | [CVE-2026-142454](https://nvd.nist.gov/vuln/detail/CVE-2026-142454) | Medium | 5.3 | A flaw was found in netty-codec-http. A remote attacker can exploit this issue by sending HTTP (Hypertext Transfer Prot… |
-| 2026-12-02 19:18:04 | [CVE-2026-142455](https://nvd.nist.gov/vuln/detail/CVE-2026-142455) | Medium | 5.3 | A flaw was found in netty-codec-http. A remote attacker can exploit this vulnerability by sending a Brotli-compressed H… |
-| 2026-12-02 19:18:04 | [CVE-2026-142451](https://nvd.nist.gov/vuln/detail/CVE-2026-142451) | Medium | 5.3 | A flaw was found in netty-codec-http. When handling HTTP requests with a null origin value, the component fails to incl… |
-| 2026-12-02 19:18:05 | [CVE-2026-142456](https://nvd.nist.gov/vuln/detail/CVE-2026-142456) | High | 8.2 | A flaw was found in netty-codec-haproxy. When processing PROXY v2 header messages containing nested Secure Sockets Laye… |
-| 2026-12-02 19:18:05 | [CVE-2026-142457](https://nvd.nist.gov/vuln/detail/CVE-2026-142457) | Medium | 5.3 | Netty's WebSocketServerExtensionHandler keeps a per-connection queue of negotiated WebSocket extensions (validExtension… |
-| 2026-12-02 19:18:05 | [CVE-2026-142525](https://nvd.nist.gov/vuln/detail/CVE-2026-142525) | Medium | 6.3 | Improper Output Neutralization for Logs (CWE-117) in add-and-commit from 2.3.0 before 11.1.0 allows a party who control… |
-| 2026-12-02 19:18:05 | [CVE-2026-18543](https://nvd.nist.gov/vuln/detail/CVE-2026-18543) | Critical | 9.3 | GoAnywhere MFT contains a stored cross-site scripting (XSS) vulnerability in the Recent Web User Logins dashboard gadge… |
-| 2026-12-02 19:18:06 | [CVE-2026-19564](https://nvd.nist.gov/vuln/detail/CVE-2026-19564) | Medium | 5.4 | An authenticated user can bypass Share permission restrictions and re-share accepted Shared Files items through manipul… |
-| 2026-12-02 19:18:06 | [CVE-2026-5431](https://nvd.nist.gov/vuln/detail/CVE-2026-5431) | High | 8.1 | The Honeywell Experion PKS contains an improper path sanitation. An attacker could potentially exploit this vulnerabili… |
-| 2026-12-02 19:18:06 | [CVE-2026-5432](https://nvd.nist.gov/vuln/detail/CVE-2026-5432) | High | 8.1 | The Honeywell Experion PKS contains an out-of-bounds read. An attacker could potentially exploit this vulnerability by… |
-| 2026-12-02 19:18:08 | [CVE-2026-97733](https://nvd.nist.gov/vuln/detail/CVE-2026-97733) | Medium | 6.1 | Apache NiFi 1.0.0 through 2.12.0 provide a Controller Service references REST API method that authorizes component stat… |
-| 2026-12-02 19:18:08 | [CVE-2026-97734](https://nvd.nist.gov/vuln/detail/CVE-2026-97734) | Low | 2.3 | Apache NiFi 1.10.0 through 2.12.0 provide Parameter Context update and validation REST API methods that accept a Parame… |
+| 2026-12-02 20:19:07 | [CVE-2026-104371](https://nvd.nist.gov/vuln/detail/CVE-2026-104371) | Low | 2.1 | The application shell loads Bootstrap 3.3.7 CSS from `maxcdn.bootstrapcdn.com` without an `integrity` attribute:\n\n```… |
+| 2026-12-02 20:19:08 | [CVE-2026-104372](https://nvd.nist.gov/vuln/detail/CVE-2026-104372) | Low | 2.1 | The repository declares 38 devDependencies and 41 runtime dependencies pinned to 2016-2017 versions and commits no `pac… |
+| 2026-12-02 20:19:08 | [CVE-2026-104373](https://nvd.nist.gov/vuln/detail/CVE-2026-104373) | Medium | 6.3 | The gulp build script hardcodes the internal SSA SMB/UNC share used as the development deployment target:\n\n```js\nvar… |
+| 2026-12-02 20:19:08 | [CVE-2026-104374](https://nvd.nist.gov/vuln/detail/CVE-2026-104374) | None | 0.0 | The repository is SSA's 2018 fork of GitHub Inc.'s `github/government.github.com` marketing site, created solely to con… |
+| 2026-12-02 20:19:08 | [CVE-2026-104375](https://nvd.nist.gov/vuln/detail/CVE-2026-104375) | Medium | 5.3 | The Genesys demo page — deployed publicly at `https://ssagov.github.io/genesys/demo/genesys-demo.html` and linked from… |
+| 2026-12-02 20:20:31 | [CVE-2026-133304](https://nvd.nist.gov/vuln/detail/CVE-2026-133304) | Medium | 5.7 | Docker Desktop versions before 4.101.0 insufficiently restricted internal network addresses, allowing a malicious conta… |
+| 2026-12-02 20:20:39 | [CVE-2026-141517](https://nvd.nist.gov/vuln/detail/CVE-2026-141517) | High | 7.2 | Improper resolution of path equivalence in the private state protection of Strands Box before 0.2.0 on macOS might allo… |
+| 2026-12-02 20:20:39 | [CVE-2026-141548](https://nvd.nist.gov/vuln/detail/CVE-2026-141548) | Low | 3.3 | pymonocypher uses cython to wrap the Monocypher C library. From 4.0.2.4 until 4.0.3.6, argon2i_32 in c_monocypher.pyx m… |
+| 2026-12-02 20:20:40 | [CVE-2026-141554](https://nvd.nist.gov/vuln/detail/CVE-2026-141554) | Low | 3.1 | AG2 is an open-source AgentOS. From 0.13.3 until 1.3.4, SandboxShellTool configured with readonly=True and ignore can r… |
+| 2026-12-02 20:20:40 | [CVE-2026-141553](https://nvd.nist.gov/vuln/detail/CVE-2026-141553) | Medium | 5.5 | termux-sync is an open source tool for backing up and restoring a Termux environment across devices. Prior to 1.3.8, te… |
+| 2026-12-02 20:20:45 | [CVE-2026-142441](https://nvd.nist.gov/vuln/detail/CVE-2026-142441) | High | 7.5 | A flaw was found in netty-handler. When processing IP (Internet Protocol) access control rules, the filter improperly d… |
+| 2026-12-02 20:20:46 | [CVE-2026-142446](https://nvd.nist.gov/vuln/detail/CVE-2026-142446) | Medium | 6.5 | A flaw was found in netty-handler. An unauthenticated remote attacker can exploit this vulnerability by sending a Trans… |
+| 2026-12-02 20:20:48 | [CVE-2026-142541](https://nvd.nist.gov/vuln/detail/CVE-2026-142541) | Medium | 6.3 | Improper Neutralization of Argument Delimiters in a Command (CWE-88) in add-and-commit from 5.0.0 before 11.0.0 allows… |
 
 ## Data source
 
