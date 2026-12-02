@@ -9,61 +9,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 10:20 UTC
+## Latest list — 2026-12-02 11:21 UTC
 
-New CVEs published between 2026-12-02 09:19 UTC and 2026-12-02 10:20 UTC.
+New CVEs published between 2026-12-02 10:20 UTC and 2026-12-02 11:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-02T10-20-16-507993Z.csv)
+[Full CSV](data/new-cves-2026-12-02T11-21-01-861885Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-02 10:17:11 | [CVE-2026-111591](https://nvd.nist.gov/vuln/detail/CVE-2026-111591) | Medium | 5.3 | The PAYCOMET WooCommerce plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including,… |
-| 2026-12-02 10:17:11 | [CVE-2026-115870](https://nvd.nist.gov/vuln/detail/CVE-2026-115870) | Medium | 4.9 | The Event Tickets with Ticket Scanner plugin for WordPress is vulnerable to SQL Injection via the 'search[value]' param… |
-| 2026-12-02 10:17:12 | [CVE-2026-118588](https://nvd.nist.gov/vuln/detail/CVE-2026-118588) | Medium | 4.3 | The Subscriptions for WooCommerce with Stripe Recurring Payments plugin for WordPress is vulnerable to authorization by… |
-| 2026-12-02 10:17:12 | [CVE-2026-119231](https://nvd.nist.gov/vuln/detail/CVE-2026-119231) | Critical | 9.1 | The 3D Print Pricing Calculator plugin for WordPress is vulnerable to limited file deletion due to insufficient file pa… |
-| 2026-12-02 10:17:12 | [CVE-2026-120034](https://nvd.nist.gov/vuln/detail/CVE-2026-120034) | Medium | 4.9 | The Ad Inserter – Ad Manager & AdSense Ads plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'a… |
-| 2026-12-02 10:17:12 | [CVE-2026-120080](https://nvd.nist.gov/vuln/detail/CVE-2026-120080) | Medium | 5.4 | The Ad Inserter – Ad Manager & AdSense Ads plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'c… |
-| 2026-12-02 10:17:12 | [CVE-2026-121793](https://nvd.nist.gov/vuln/detail/CVE-2026-121793) | High | 7.2 | The Colissimo shipping methods for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via th… |
-| 2026-12-02 10:17:12 | [CVE-2026-124073](https://nvd.nist.gov/vuln/detail/CVE-2026-124073) | Medium | 6.4 | The Featured Image from URL (FIFU) plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'title' pa… |
-| 2026-12-02 10:17:13 | [CVE-2026-129188](https://nvd.nist.gov/vuln/detail/CVE-2026-129188) | Medium | 4.3 | The User Profile Builder – Beautiful User Registration Forms, User Profiles & User Role Editor plugin for WordPress is… |
-| 2026-12-02 10:17:13 | [CVE-2026-130052](https://nvd.nist.gov/vuln/detail/CVE-2026-130052) | Medium | 5.3 | The Parsigate \| درگاه پرداخت ووکامرس و وردپرس plugin for WordPress is vulnerable to authorization bypass in all version… |
-| 2026-12-02 10:17:13 | [CVE-2026-131583](https://nvd.nist.gov/vuln/detail/CVE-2026-131583) | Medium | 4.3 | The Post to Google My Business (Google Business Profile) plugin for WordPress is vulnerable to authorization bypass in… |
-| 2026-12-02 10:17:13 | [CVE-2026-132604](https://nvd.nist.gov/vuln/detail/CVE-2026-132604) | Medium | 5.4 | The Better Messages – Chat Rooms, Group Chat, Private Messages & AI Chat Bots plugin for WordPress is vulnerable to Sto… |
-| 2026-12-02 10:17:14 | [CVE-2026-133401](https://nvd.nist.gov/vuln/detail/CVE-2026-133401) | High | 7.5 | The Bit integrations – Form Integration, Webhook, Spreadsheets, CRM, LMS & Email Automation plugin for WordPress is vul… |
-| 2026-12-02 10:17:14 | [CVE-2026-133927](https://nvd.nist.gov/vuln/detail/CVE-2026-133927) | Medium | 4.9 | The WebToffee WooCommerce Product Feeds – Google Shopping, Pinterest, TikTok Ads, & More plugin for WordPress is vulner… |
-| 2026-12-02 10:17:14 | [CVE-2026-134064](https://nvd.nist.gov/vuln/detail/CVE-2026-134064) | Medium | 4.3 | The Import Eventbrite Events plugin for WordPress is vulnerable to authorization bypass in all versions up to, and incl… |
-| 2026-12-02 10:17:14 | [CVE-2026-135644](https://nvd.nist.gov/vuln/detail/CVE-2026-135644) | Medium | 6.4 | The AliNext – AliExpress Dropshipping Plugin for WooCommerce (ali2woo-lite) plugin for WordPress is vulnerable to Store… |
-| 2026-12-02 10:17:14 | [CVE-2026-136521](https://nvd.nist.gov/vuln/detail/CVE-2026-136521) | Medium | 6.4 | The Advanced Classifieds & Directory Pro plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting vi… |
-| 2026-12-02 10:17:15 | [CVE-2026-136599](https://nvd.nist.gov/vuln/detail/CVE-2026-136599) | High | 7.2 | The CubeWP Framework plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'mt_keywords[]… |
-| 2026-12-02 10:17:15 | [CVE-2026-136859](https://nvd.nist.gov/vuln/detail/CVE-2026-136859) | Medium | 6.4 | The WP Spell Check plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_title' parameter in… |
-| 2026-12-02 10:17:15 | [CVE-2026-136900](https://nvd.nist.gov/vuln/detail/CVE-2026-136900) | High | 7.2 | The EU Withdrawal and Legal Guarantee Compliance plugin for WordPress is vulnerable to Stored Cross-Site Scripting via… |
-| 2026-12-02 10:17:15 | [CVE-2026-136901](https://nvd.nist.gov/vuln/detail/CVE-2026-136901) | High | 7.2 | The PiWeb Cancel order / Refund request for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripti… |
-| 2026-12-02 10:17:15 | [CVE-2026-136993](https://nvd.nist.gov/vuln/detail/CVE-2026-136993) | Medium | 5.3 | The Download Manager plugin for WordPress is vulnerable to Information Disclosure in versions up to, and including, 3.3… |
-| 2026-12-02 10:17:15 | [CVE-2026-137042](https://nvd.nist.gov/vuln/detail/CVE-2026-137042) | High | 7.2 | The EU Withdrawal Button for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'cus… |
-| 2026-12-02 10:17:16 | [CVE-2026-137140](https://nvd.nist.gov/vuln/detail/CVE-2026-137140) | Medium | 6.1 | The Customer Reviews for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'order.d… |
-| 2026-12-02 10:17:16 | [CVE-2026-137141](https://nvd.nist.gov/vuln/detail/CVE-2026-137141) | High | 7.2 | The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Stored Cross-Site Scrip… |
-| 2026-12-02 10:17:16 | [CVE-2026-137145](https://nvd.nist.gov/vuln/detail/CVE-2026-137145) | Medium | 6.4 | The BuddyPress Group Email Subscription plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ass_… |
-| 2026-12-02 10:17:16 | [CVE-2026-137274](https://nvd.nist.gov/vuln/detail/CVE-2026-137274) | High | 7.5 | The Product Table & List Builder for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all vers… |
-| 2026-12-02 10:17:16 | [CVE-2026-137279](https://nvd.nist.gov/vuln/detail/CVE-2026-137279) | Medium | 5.7 | The Creator LMS – WordPress LMS Plugin for Coaches, Cohorts & Course Creators plugin for WordPress is vulnerable to PHP… |
-| 2026-12-02 10:17:20 | [CVE-2026-139976](https://nvd.nist.gov/vuln/detail/CVE-2026-139976) | Medium | 6.1 | The WP Spell Check plugin for WordPress is vulnerable to Reflected Cross-Site Scripting via the 'new_words[]' parameter… |
-| 2026-12-02 10:17:20 | [CVE-2026-141534](https://nvd.nist.gov/vuln/detail/CVE-2026-141534) | Medium | 6.4 | The Media Player Addons for Elementor – Audio and Video Widgets for Elementor plugin for WordPress is vulnerable to Sto… |
-| 2026-12-02 10:17:20 | [CVE-2026-141992](https://nvd.nist.gov/vuln/detail/CVE-2026-141992) |  |  | Rejected reason: none |
-| 2026-12-02 10:17:21 | [CVE-2026-75909](https://nvd.nist.gov/vuln/detail/CVE-2026-75909) | Medium | 4.3 | The Hippoo Mobile App for WooCommerce plugin for WordPress is vulnerable to authorization bypass in all versions up to,… |
-| 2026-12-02 10:17:21 | [CVE-2026-81111](https://nvd.nist.gov/vuln/detail/CVE-2026-81111) | Medium | 5.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Spe… |
-| 2026-12-02 10:17:21 | [CVE-2026-81112](https://nvd.nist.gov/vuln/detail/CVE-2026-81112) | Low | 2.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Function Call With Incorrect Ar… |
-| 2026-12-02 10:17:21 | [CVE-2026-81113](https://nvd.nist.gov/vuln/detail/CVE-2026-81113) | Medium | 4.7 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authorization vulnerabi… |
-| 2026-12-02 10:17:21 | [CVE-2026-81114](https://nvd.nist.gov/vuln/detail/CVE-2026-81114) | Medium | 5.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Cryptographic… |
-| 2026-12-02 10:17:21 | [CVE-2026-81115](https://nvd.nist.gov/vuln/detail/CVE-2026-81115) | Medium | 6.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Authorization Bypass Through U… |
-| 2026-12-02 10:17:21 | [CVE-2026-81116](https://nvd.nist.gov/vuln/detail/CVE-2026-81116) | High | 7.1 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Spe… |
-| 2026-12-02 10:17:22 | [CVE-2026-81117](https://nvd.nist.gov/vuln/detail/CVE-2026-81117) | High | 7.1 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Selection of Less-Secure Algori… |
-| 2026-12-02 10:17:22 | [CVE-2026-81118](https://nvd.nist.gov/vuln/detail/CVE-2026-81118) | High | 8.4 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incorrect Authorization vulner… |
-| 2026-12-02 10:17:22 | [CVE-2026-81119](https://nvd.nist.gov/vuln/detail/CVE-2026-81119) | Medium | 5.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Cryptographic… |
-| 2026-12-02 10:17:22 | [CVE-2026-81120](https://nvd.nist.gov/vuln/detail/CVE-2026-81120) | Low | 3.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Credentials v… |
-| 2026-12-02 10:17:22 | [CVE-2026-81121](https://nvd.nist.gov/vuln/detail/CVE-2026-81121) | Low | 3.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Cryptographic… |
-| 2026-12-02 10:17:22 | [CVE-2026-81122](https://nvd.nist.gov/vuln/detail/CVE-2026-81122) | Medium | 6.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Spe… |
-| 2026-12-02 10:17:22 | [CVE-2026-81123](https://nvd.nist.gov/vuln/detail/CVE-2026-81123) | Medium | 6.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an External Control of File Name… |
-| 2026-12-02 10:17:23 | [CVE-2026-81124](https://nvd.nist.gov/vuln/detail/CVE-2026-81124) | Low | 3.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Out-of-bounds Write vulnerabil… |
-| 2026-12-02 10:17:23 | [CVE-2026-81125](https://nvd.nist.gov/vuln/detail/CVE-2026-81125) | Low | 3.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Out-of-bounds Write vulnerabil… |
+| 2026-12-02 11:17:35 | [CVE-2026-125666](https://nvd.nist.gov/vuln/detail/CVE-2026-125666) | High | 8.1 | Zohocorp ManageEngine ADManager Plus version below 8050 was affected by a missing authorization vulnerability in the AD… |
+| 2026-12-02 11:17:36 | [CVE-2026-125670](https://nvd.nist.gov/vuln/detail/CVE-2026-125670) | High | 8.8 | Zohocorp ManageEngine ADManager Plus version below 8050 was affected by an authorization bypass vulnerability in the Mo… |
+| 2026-12-02 11:17:36 | [CVE-2026-125682](https://nvd.nist.gov/vuln/detail/CVE-2026-125682) | High | 8.8 | Zohocorp ManageEngine ADManager Plus version below 8043 was affected by an authenticated PowerShell command injection v… |
+| 2026-12-02 11:17:36 | [CVE-2026-125684](https://nvd.nist.gov/vuln/detail/CVE-2026-125684) | High | 8.8 | Zohocorp ManageEngine ADManager Plus version below 8043 was affected by authenticated XML External Entity (XXE) injecti… |
+| 2026-12-02 11:17:36 | [CVE-2026-125692](https://nvd.nist.gov/vuln/detail/CVE-2026-125692) | High | 8.5 | Zohocorp ManageEngine ADManager Plus version below 8043 was affected by a privilege escalation vulnerability that allow… |
+| 2026-12-02 11:17:36 | [CVE-2026-125693](https://nvd.nist.gov/vuln/detail/CVE-2026-125693) | High | 8.0 | Zohocorp ManageEngine ADManager Plus version below 8050 was affected by high-privilege arbitrary code execution vulnera… |
+| 2026-12-02 11:17:36 | [CVE-2026-125737](https://nvd.nist.gov/vuln/detail/CVE-2026-125737) | High | 7.5 | Zohocorp ManageEngine ADManager Plus version below 8043 was affected by a authorization vulnerability in the Custom Fun… |
+| 2026-12-02 11:17:37 | [CVE-2026-129729](https://nvd.nist.gov/vuln/detail/CVE-2026-129729) | Medium | 6.8 | Out-of-bounds read in the scdemu.sys driver of PowerISO for Windows. The driver does not verify that the ValueLength fi… |
+| 2026-12-02 11:17:37 | [CVE-2026-129730](https://nvd.nist.gov/vuln/detail/CVE-2026-129730) | Medium | 6.8 | Heap-based buffer overflow in the scdemu.sys driver of PowerISO for Windows. When building the table of contents of a d… |
+| 2026-12-02 11:17:37 | [CVE-2026-129732](https://nvd.nist.gov/vuln/detail/CVE-2026-129732) | Medium | 6.8 | Divide-by-zero in the scdemu.sys driver of PowerISO for Windows. When mounting an image via IOCTL 0x80002000, the drive… |
+| 2026-12-02 11:17:37 | [CVE-2026-140990](https://nvd.nist.gov/vuln/detail/CVE-2026-140990) | Low | 2.3 | In Eclipse BaSyx Go Components versions up to and including 1.1.5, ABAC-enabled deployments evaluate casts and comparis… |
+| 2026-12-02 11:17:37 | [CVE-2026-141092](https://nvd.nist.gov/vuln/detail/CVE-2026-141092) | Medium | 6.0 | In Eclipse BaSyx Go Components versions up to and including 1.1.5, ABAC-enabled deployments evaluate the `$contains`, `… |
+| 2026-12-02 11:17:37 | [CVE-2026-142005](https://nvd.nist.gov/vuln/detail/CVE-2026-142005) | Critical | 9.8 | Wren:AM up to and including 15.3.0 deserializes the jato.clientSession request parameter of the legacy JATO user interf… |
+| 2026-12-02 11:17:37 | [CVE-2026-18764](https://nvd.nist.gov/vuln/detail/CVE-2026-18764) | High | 8.2 | Zohocorp ManageEngine ADManager Plus version below 8042 was affected by an authenticated command injection vulnerabilit… |
+| 2026-12-02 11:17:37 | [CVE-2026-129728](https://nvd.nist.gov/vuln/detail/CVE-2026-129728) | High | 8.5 | Missing authorization checks in the scdemu.sys driver of PowerISO for Windows. The driver accepts user-controlled Windo… |
 
 ## Data source
 
