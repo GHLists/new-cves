@@ -9,40 +9,40 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 22:18 UTC
+## Latest list — 2026-12-02 23:19 UTC
 
-New CVEs published between 2026-12-02 21:20 UTC and 2026-12-02 22:18 UTC.
+New CVEs published between 2026-12-02 22:18 UTC and 2026-12-02 23:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-02T22-18-59-582398Z.csv)
+[Full CSV](data/new-cves-2026-12-02T23-19-52-743511Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-02 22:18:29 | [CVE-2026-113367](https://nvd.nist.gov/vuln/detail/CVE-2026-113367) | High | 8.6 | Sonatype Nexus Repository 3 uses a single permission that is too broad to control the Default Role capability. A user w… |
-| 2026-12-02 22:18:30 | [CVE-2026-136858](https://nvd.nist.gov/vuln/detail/CVE-2026-136858) | Critical | 9.1 | In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeove… |
-| 2026-12-02 22:18:30 | [CVE-2026-136952](https://nvd.nist.gov/vuln/detail/CVE-2026-136952) | High | 7.1 | Sonatype Nexus Repository 3 does not check permissions for additional tags that are supplied in an OCI manifest upload… |
-| 2026-12-02 22:18:30 | [CVE-2026-136953](https://nvd.nist.gov/vuln/detail/CVE-2026-136953) | Medium | 5.1 | Sonatype Nexus Repository 3 builds some absolute URLs in REST API and repository browse responses from HTTP host header… |
-| 2026-12-02 22:18:30 | [CVE-2026-136954](https://nvd.nist.gov/vuln/detail/CVE-2026-136954) | High | 8.7 | Sonatype Nexus Repository 3 has an incomplete fix for CVE-2026-10748. An account that holds the nx-licensing-create pri… |
-| 2026-12-02 22:18:31 | [CVE-2026-136955](https://nvd.nist.gov/vuln/detail/CVE-2026-136955) | High | 7.7 | Sonatype Nexus Repository 3 CE/Pro contains an authorization vulnerability. A user who holds the nexus:tasks:start priv… |
-| 2026-12-02 22:18:31 | [CVE-2026-136956](https://nvd.nist.gov/vuln/detail/CVE-2026-136956) | Medium | 6.9 | Nexus Repository 3 CE/Pro versions 3.88.0 through 3.98.x are vulnerable to Server-Side Request Forgery (SSRF) in Terraf… |
-| 2026-12-02 22:18:31 | [CVE-2026-136957](https://nvd.nist.gov/vuln/detail/CVE-2026-136957) | High | 8.2 | Sonatype Nexus Repository 3 HuggingFace proxy repositories with XET support enabled do not verify that a download token… |
-| 2026-12-02 22:18:31 | [CVE-2026-136958](https://nvd.nist.gov/vuln/detail/CVE-2026-136958) | Medium | 6.0 | Sonatype Nexus Repository 3 CocoaPods proxy repositories follow symbolic links when they build an archive for a pod tha… |
-| 2026-12-02 22:18:31 | [CVE-2026-136959](https://nvd.nist.gov/vuln/detail/CVE-2026-136959) | High | 7.7 | Sonatype Nexus Repository 3 CE/Pro does not treat the Git submodules of a proxied CocoaPods package as untrusted. A cra… |
-| 2026-12-02 22:18:31 | [CVE-2026-136960](https://nvd.nist.gov/vuln/detail/CVE-2026-136960) | Medium | 6.0 | Sonatype Nexus Repository 3 contains an incorrect authorization vulnerability in Terraform hosted repositories. An atta… |
-| 2026-12-02 22:18:32 | [CVE-2026-136961](https://nvd.nist.gov/vuln/detail/CVE-2026-136961) | Medium | 6.3 | Sonatype Nexus Repository 3 CE/Pro CocoaPods proxy repositories do not apply the configured server-side request forgery… |
-| 2026-12-02 22:18:33 | [CVE-2026-142043](https://nvd.nist.gov/vuln/detail/CVE-2026-142043) | High | 7.5 | In JetBrains Ktor before 3.6.2, 3.5.3 information disclosure was possible via servlet web resources |
-| 2026-12-02 22:18:33 | [CVE-2026-142044](https://nvd.nist.gov/vuln/detail/CVE-2026-142044) | High | 7.4 | In JetBrains Ktor before 3.6.2, 3.5.3, 3.4.4 authentication bypass was possible in LDAP authentication |
-| 2026-12-02 22:18:33 | [CVE-2026-142045](https://nvd.nist.gov/vuln/detail/CVE-2026-142045) | Medium | 5.9 | In JetBrains Ktor before 3.6.2 responses to authorized requests could be disclosed to other users via the shared client… |
-| 2026-12-02 22:18:33 | [CVE-2026-142046](https://nvd.nist.gov/vuln/detail/CVE-2026-142046) | High | 8.1 | In JetBrains Ktor before 3.6.2 authentication bypass was possible via nested authentication blocks |
-| 2026-12-02 22:18:33 | [CVE-2026-142047](https://nvd.nist.gov/vuln/detail/CVE-2026-142047) | Medium | 5.4 | In JetBrains Ktor before 3.6.2, 3.5.3, 3.4.4 improper issuer validation in JWT authentication allowed tokens from other… |
-| 2026-12-02 22:18:34 | [CVE-2026-142048](https://nvd.nist.gov/vuln/detail/CVE-2026-142048) | Medium | 5.4 | In JetBrains Ktor before 3.6.2 authentication bypass was possible when several authentication providers were required |
-| 2026-12-02 22:18:34 | [CVE-2026-142049](https://nvd.nist.gov/vuln/detail/CVE-2026-142049) | Medium | 5.3 | In JetBrains Ktor before 3.6.2 proxy credentials could be disclosed to HTTPS origin servers in the CIO engine |
-| 2026-12-02 22:18:35 | [CVE-2026-142590](https://nvd.nist.gov/vuln/detail/CVE-2026-142590) | Medium | 4.8 | Rack is a modular Ruby web server interface. Prior to 2.2.26, 3.1.24, and 3.2.9, Rack::Multipart::Parser incompletely p… |
-| 2026-12-02 22:18:36 | [CVE-2026-142591](https://nvd.nist.gov/vuln/detail/CVE-2026-142591) | Medium | 5.3 | Rack is a modular Ruby web server interface. Prior to 2.2.26, 3.1.24, and 3.2.9, Rack::QueryParser uses the quantified… |
-| 2026-12-02 22:18:36 | [CVE-2026-142592](https://nvd.nist.gov/vuln/detail/CVE-2026-142592) | High | 7.5 | Rack is a modular Ruby web server interface. From 3.0.0 until 3.1.24 and 3.2.9, Rack::Multipart::Parser#tag_multipart_e… |
-| 2026-12-02 22:18:36 | [CVE-2026-142593](https://nvd.nist.gov/vuln/detail/CVE-2026-142593) | Medium | 5.3 | Rack is a modular Ruby web server interface. From 2.2.0 until 2.2.26, 3.1.24, and 3.2.9, Rack::Directory#get checks a p… |
-| 2026-12-02 22:18:36 | [CVE-2026-142594](https://nvd.nist.gov/vuln/detail/CVE-2026-142594) | Low | 3.7 | Rack is a modular Ruby web server interface. Prior to 2.2.26, 3.1.24, and 3.2.9, Rack::Multipart::Parser.parse_boundary… |
-| 2026-12-02 22:18:36 | [CVE-2026-142595](https://nvd.nist.gov/vuln/detail/CVE-2026-142595) | Medium | 6.5 | Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.0.0 until 6.13.13, 7… |
-| 2026-12-02 22:18:37 | [CVE-2026-142596](https://nvd.nist.gov/vuln/detail/CVE-2026-142596) | High | 7.5 | Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 8.5.0 until 8.24.10 an… |
+| 2026-12-02 23:18:32 | [CVE-2026-135251](https://nvd.nist.gov/vuln/detail/CVE-2026-135251) | Medium | 5.4 | HashiCorp Consul Community Edition and Consul Enterprise are vulnerable to an authorization bypass in the transaction A… |
+| 2026-12-02 23:18:32 | [CVE-2026-135255](https://nvd.nist.gov/vuln/detail/CVE-2026-135255) | Medium | 5.3 | HashiCorp Consul Community Edition and Consul Enterprise 1.17.0 up to 2.1.0 are vulnerable to an authorization bypass i… |
+| 2026-12-02 23:18:32 | [CVE-2026-135265](https://nvd.nist.gov/vuln/detail/CVE-2026-135265) | High | 7.5 | HashiCorp Consul Community Edition and Consul Enterprise up to 2.1.0 are vulnerable to a denial of service in the serve… |
+| 2026-12-02 23:18:39 | [CVE-2026-142471](https://nvd.nist.gov/vuln/detail/CVE-2026-142471) | Medium | 5.5 | A vulnerability was identified in faysalridoy Orphanage-Management-System. The impacted element is an unknown function… |
+| 2026-12-02 23:18:39 | [CVE-2026-142472](https://nvd.nist.gov/vuln/detail/CVE-2026-142472) | Medium | 5.5 | A vulnerability was detected in Shenzhen Hugsun Technology OTT OTA Management Platform 2026.11. This impacts an unknown… |
+| 2026-12-02 23:18:40 | [CVE-2026-142608](https://nvd.nist.gov/vuln/detail/CVE-2026-142608) | None | 0.0 | Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.3.5 until 6.13.13, M… |
+| 2026-12-02 23:18:40 | [CVE-2026-142610](https://nvd.nist.gov/vuln/detail/CVE-2026-142610) | High | 7.5 | Laravel is a web application framework. Prior to 12.74.0 and 13.44.1, The multiple_of validation rule, and the gt, gte,… |
+| 2026-12-02 23:18:40 | [CVE-2026-142611](https://nvd.nist.gov/vuln/detail/CVE-2026-142611) | Medium | 5.4 | Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, When validated input contains an array element wh… |
+| 2026-12-02 23:18:41 | [CVE-2026-142612](https://nvd.nist.gov/vuln/detail/CVE-2026-142612) | High | 7.5 | Laravel is a web application framework. Prior to 13.38.0 and 12.74.0, A specially crafted JSON request of ordinary size… |
+| 2026-12-02 23:18:41 | [CVE-2026-142622](https://nvd.nist.gov/vuln/detail/CVE-2026-142622) | Low | 3.1 | Laravel is a web application framework. Prior to 12.53.0, the Pusher and Reverb broadcasters answered the /broadcasting… |
+| 2026-12-02 23:18:41 | [CVE-2026-142623](https://nvd.nist.gov/vuln/detail/CVE-2026-142623) | Medium | 5.3 | Laravel is a web application framework. Prior to 12.73.0 and 13.43.0, Illuminate\JsonSchema\Deserializer resolved chain… |
+| 2026-12-02 23:18:41 | [CVE-2026-142624](https://nvd.nist.gov/vuln/detail/CVE-2026-142624) | Medium | 6.5 | Laravel is a web application framework. Prior to 13.43.0 and 12.72.0, When an attribute is nested or uses a wildcard (f… |
+| 2026-12-02 23:18:41 | [CVE-2026-142625](https://nvd.nist.gov/vuln/detail/CVE-2026-142625) | Medium | 5.3 | Laravel is a web application framework. Prior to 12.72.0 and 13.43.0, Applications using the default Laravel email vali… |
+| 2026-12-02 23:18:41 | [CVE-2026-142626](https://nvd.nist.gov/vuln/detail/CVE-2026-142626) | Low | 3.1 | Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, Applications that enable Markdown::withSecuredEnc… |
+| 2026-12-02 23:18:42 | [CVE-2026-142634](https://nvd.nist.gov/vuln/detail/CVE-2026-142634) | Medium | 5.3 | Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, Eloquent's $guarded protection can be bypassed wi… |
+| 2026-12-02 23:18:42 | [CVE-2026-142635](https://nvd.nist.gov/vuln/detail/CVE-2026-142635) | Medium | 6.5 | Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, On applications with no trusted proxies configure… |
+| 2026-12-02 23:18:42 | [CVE-2026-142636](https://nvd.nist.gov/vuln/detail/CVE-2026-142636) | Medium | 6.8 | Laravel is a web application framework. Prior to 12.73.0, When an authenticated user is first resolved while Eloquent i… |
+| 2026-12-02 23:18:42 | [CVE-2026-142637](https://nvd.nist.gov/vuln/detail/CVE-2026-142637) | Medium | 4.8 | Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, When Rule::exists() or Rule::unique() is scoped w… |
+| 2026-12-02 23:18:42 | [CVE-2026-142638](https://nvd.nist.gov/vuln/detail/CVE-2026-142638) | Medium | 4.2 | Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, Blade's <x-dynamic-component> did not HTML-escape… |
+| 2026-12-02 23:18:42 | [CVE-2026-142641](https://nvd.nist.gov/vuln/detail/CVE-2026-142641) | Medium | 5.3 | Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, In Laravel 13.x, Request::all() let a text input… |
+| 2026-12-02 23:18:42 | [CVE-2026-142642](https://nvd.nist.gov/vuln/detail/CVE-2026-142642) | Medium | 5.4 | Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, Blade component attribute bags did not HTML-escap… |
+| 2026-12-02 23:18:43 | [CVE-2026-142643](https://nvd.nist.gov/vuln/detail/CVE-2026-142643) | Medium | 5.3 | Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, The exists and unique validation rules passed int… |
+| 2026-12-02 23:18:43 | [CVE-2026-142644](https://nvd.nist.gov/vuln/detail/CVE-2026-142644) | Medium | 5.3 | Laravel is a web application framework. Prior to 13.43.0 and 12.73.0, The decimal validation rule counts decimal places… |
+| 2026-12-02 23:18:43 | [CVE-2026-142645](https://nvd.nist.gov/vuln/detail/CVE-2026-142645) | Medium | 4.8 | Laravel is a web application framework. Prior to 12.72.0 and 13.41.0, When PHP's max_input_vars limit causes the expire… |
+| 2026-12-02 23:18:43 | [CVE-2026-142647](https://nvd.nist.gov/vuln/detail/CVE-2026-142647) | Medium | 4.8 | Laravel is a web application framework. Prior to 12.72.0 and 13.41.0, When an application passes attacker-influenced, n… |
+| 2026-12-02 23:18:43 | [CVE-2026-1240](https://nvd.nist.gov/vuln/detail/CVE-2026-1240) | Medium | 6.4 | IBM Security Directory Integrator 7.2.0.0 through 7.2.0.15 and 10.0.0.0 through 10.0.0.6 and IBM Verify Directory Integ… |
 
 ## Data source
 
