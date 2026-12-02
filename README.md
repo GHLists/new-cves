@@ -9,17 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 06:20 UTC
+## Latest list — 2026-12-02 07:22 UTC
 
-New CVEs published between 2026-12-02 05:22 UTC and 2026-12-02 06:20 UTC.
+New CVEs published between 2026-12-02 06:20 UTC and 2026-12-02 07:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-02T06-20-33-111838Z.csv)
+[Full CSV](data/new-cves-2026-12-02T07-22-11-169368Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-02 06:17:21 | [CVE-2026-105418](https://nvd.nist.gov/vuln/detail/CVE-2026-105418) | Medium | 5.5 | The SocketCAN socket layer in subsys/net/lib/sockets/sockets_can.c dereferences a NULL device pointer when a NET_SOL_CA… |
-| 2026-12-02 06:17:24 | [CVE-2026-129346](https://nvd.nist.gov/vuln/detail/CVE-2026-129346) | Medium | 5.3 | EasyCTF Improved provided by pmakino contains a missing authorization vulnerability. The questions may be leaked before… |
-| 2026-12-02 06:17:25 | [CVE-2026-131965](https://nvd.nist.gov/vuln/detail/CVE-2026-131965) |  |  | The ActivityPub WordPress plugin before 9.4.4 does not properly validate the remote media it caches when displaying com… |
+| 2026-12-02 07:17:16 | [CVE-2026-115220](https://nvd.nist.gov/vuln/detail/CVE-2026-115220) | Medium | 4.7 | A flaw was found in insights-core. This vulnerability allows information disclosure when the collection process imprope… |
+| 2026-12-02 07:17:17 | [CVE-2026-41698](https://nvd.nist.gov/vuln/detail/CVE-2026-41698) | Low | 3.1 | Spring Vault's Key/Value accessors perform no validation or normalization of the entity identifier argument before inco… |
+| 2026-12-02 07:17:17 | [CVE-2026-59273](https://nvd.nist.gov/vuln/detail/CVE-2026-59273) | Medium | 6.6 | ELRequestMatcher evaluates a provided SpEL expression against an unrestricted evaluation context that grants full refle… |
+| 2026-12-02 07:17:17 | [CVE-2026-82966](https://nvd.nist.gov/vuln/detail/CVE-2026-82966) | Medium | 6.4 | The Categories Images plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the plugin's 'default' shor… |
 
 ## Data source
 
