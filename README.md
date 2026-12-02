@@ -9,47 +9,40 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 21:20 UTC
+## Latest list — 2026-12-02 22:18 UTC
 
-New CVEs published between 2026-12-02 20:21 UTC and 2026-12-02 21:20 UTC.
+New CVEs published between 2026-12-02 21:20 UTC and 2026-12-02 22:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-02T21-20-33-235874Z.csv)
+[Full CSV](data/new-cves-2026-12-02T22-18-59-582398Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-02 21:18:05 | [CVE-2026-136612](https://nvd.nist.gov/vuln/detail/CVE-2026-136612) | High | 8.8 | A flaw was found in Kiali. The /api/tracing/check endpoint accepts a caller-supplied tracing configuration, including t… |
-| 2026-12-02 21:18:05 | [CVE-2026-137601](https://nvd.nist.gov/vuln/detail/CVE-2026-137601) | High | 8.1 | Improper authentication in the external identity provider (Microsoft Entra ID) sign-in flow in Devolutions Server 2026.… |
-| 2026-12-02 21:18:06 | [CVE-2026-138001](https://nvd.nist.gov/vuln/detail/CVE-2026-138001) | Medium | 5.9 | Docker Sandboxes versions since 0.27.0, before 0.55.0 substituted custom-secret placeholders in arbitrary outbound requ… |
-| 2026-12-02 21:18:06 | [CVE-2026-138114](https://nvd.nist.gov/vuln/detail/CVE-2026-138114) | Critical | 9.1 | Improper authentication in the login feature in Devolutions Server 2026.3.15.0 and earlier allows an unauthenticated at… |
-| 2026-12-02 21:18:07 | [CVE-2026-140045](https://nvd.nist.gov/vuln/detail/CVE-2026-140045) | High | 8.7 | Binalyze AIR contains an endpoint that allows an unauthenticated, remote attacker to obtain an authorization token that… |
-| 2026-12-02 21:18:07 | [CVE-2026-140046](https://nvd.nist.gov/vuln/detail/CVE-2026-140046) | Medium | 6.7 | Binalyze AIR contains a CLI flag that allows for protected uninstallation without validating the token scope. A local,… |
-| 2026-12-02 21:18:07 | [CVE-2026-140047](https://nvd.nist.gov/vuln/detail/CVE-2026-140047) | High | 7.1 | Binalyze AIR inherits the permissions of the installation directory and stores active credentials in cleartext in 'conf… |
-| 2026-12-02 21:18:07 | [CVE-2026-140048](https://nvd.nist.gov/vuln/detail/CVE-2026-140048) | Medium | 6.9 | Binalyze AIR for Windows logs an organization's deployment token in cleartext in 'AIR.Log.txt' during endpoint registra… |
-| 2026-12-02 21:18:07 | [CVE-2026-140049](https://nvd.nist.gov/vuln/detail/CVE-2026-140049) | High | 8.5 | Binalyze AIR for Windows creates three log files (AIR.Log.txt, AIR.Process.Log.txt, TACTICAL-Legacy.Log.txt) with a NUL… |
-| 2026-12-02 21:18:08 | [CVE-2026-141353](https://nvd.nist.gov/vuln/detail/CVE-2026-141353) | Critical | 10.0 | NASA Trick Simulation Environment prior to version 25.1.0 enables the "variable server" function by default with no aut… |
-| 2026-12-02 21:18:08 | [CVE-2026-141441](https://nvd.nist.gov/vuln/detail/CVE-2026-141441) | Medium | 5.4 | Path traversal in the Synchronizer entry configuration in Devolutions Server 2026.3.15.0 and earlier allows an authenti… |
-| 2026-12-02 21:18:08 | [CVE-2026-141442](https://nvd.nist.gov/vuln/detail/CVE-2026-141442) | Medium | 6.5 | Insecure direct object reference in the connection entry duplication feature in Devolutions Server 2026.3.15.0 and earl… |
-| 2026-12-02 21:18:08 | [CVE-2026-141443](https://nvd.nist.gov/vuln/detail/CVE-2026-141443) |  |  | Path traversal in the backup job configuration in Devolutions Server 2026.3.15.0 and earlier allows an authenticated at… |
-| 2026-12-02 21:18:08 | [CVE-2026-141444](https://nvd.nist.gov/vuln/detail/CVE-2026-141444) | Low | 3.5 | Improper input validation in the document entry feature in Devolutions Server 2026.3.15.0 and earlier allows an authent… |
-| 2026-12-02 21:18:09 | [CVE-2026-141445](https://nvd.nist.gov/vuln/detail/CVE-2026-141445) | Medium | 5.4 | Path traversal in the session recording feature in Devolutions Server 2026.3.15.0 and earlier allows an authenticated a… |
-| 2026-12-02 21:18:09 | [CVE-2026-141446](https://nvd.nist.gov/vuln/detail/CVE-2026-141446) | Low | 2.7 | Improper removal of sensitive information before transfer in the backup job feature in Devolutions Server 2026.3.15.0 a… |
-| 2026-12-02 21:18:09 | [CVE-2026-141447](https://nvd.nist.gov/vuln/detail/CVE-2026-141447) | Medium | 5.4 | Improper access control in the vault entry management feature in Devolutions Server 2026.3.15.0 and earlier allows an a… |
-| 2026-12-02 21:18:09 | [CVE-2026-141451](https://nvd.nist.gov/vuln/detail/CVE-2026-141451) | Medium | 5.4 | Authorization bypass through a user-controlled key in the dashboard layout feature in Devolutions Server 2026.3.15.0 an… |
-| 2026-12-02 21:18:09 | [CVE-2026-141454](https://nvd.nist.gov/vuln/detail/CVE-2026-141454) |  |  | Improper access control in the Synchronizer entry template feature in Devolutions Server 2026.3.15.0 and earlier allows… |
-| 2026-12-02 21:18:09 | [CVE-2026-141456](https://nvd.nist.gov/vuln/detail/CVE-2026-141456) | Medium | 5.3 | Open redirect in the login page in Devolutions Server 2026.3.15.0 and earlier allows a remote attacker to redirect user… |
-| 2026-12-02 21:18:10 | [CVE-2026-141457](https://nvd.nist.gov/vuln/detail/CVE-2026-141457) | Medium | 6.5 | Improper access control in the password reset feature in Devolutions Server 2026.3.15.0 and earlier allows an authentic… |
-| 2026-12-02 21:18:10 | [CVE-2026-141459](https://nvd.nist.gov/vuln/detail/CVE-2026-141459) |  |  | Server-side request forgery in the PingOne groups feature in Devolutions Server 2026.3.15.0 and earlier allows an authe… |
-| 2026-12-02 21:18:10 | [CVE-2026-141460](https://nvd.nist.gov/vuln/detail/CVE-2026-141460) | Low | 3.5 | Cross-site request forgery through client-side path traversal in the generated API path parameters of the web interface… |
-| 2026-12-02 21:18:11 | [CVE-2026-141555](https://nvd.nist.gov/vuln/detail/CVE-2026-141555) | Medium | 4.7 | lxml-html-clean is an HTML cleaning library for Python. Prior to 0.4.7, Cleaner in lxml_html_clean/clean.py configured… |
-| 2026-12-02 21:18:11 | [CVE-2026-141556](https://nvd.nist.gov/vuln/detail/CVE-2026-141556) | Medium | 4.7 | lxml-html-clean is an HTML cleaning library for Python. In versions through 0.4.6, Cleaner in lxml_html_clean/clean.py… |
-| 2026-12-02 21:18:11 | [CVE-2026-141557](https://nvd.nist.gov/vuln/detail/CVE-2026-141557) | Medium | 4.3 | Potato is a portable annotation tool. From 2.4.0 until 2.14.1, deployments using the web_agent_trace or web_agent_recor… |
-| 2026-12-02 21:18:11 | [CVE-2026-142134](https://nvd.nist.gov/vuln/detail/CVE-2026-142134) | High | 8.4 | Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server (aws-healthomics-mcp-serve… |
-| 2026-12-02 21:18:16 | [CVE-2026-142549](https://nvd.nist.gov/vuln/detail/CVE-2026-142549) | Medium | 4.9 | JWTKit is a Swift library for signing and verifying JSON Web Tokens. Prior to 5.8.0, X5CVerifier.verifyJWS() in Sources… |
-| 2026-12-02 21:18:16 | [CVE-2026-142550](https://nvd.nist.gov/vuln/detail/CVE-2026-142550) | High | 7.5 | JWTKit is a Swift library for signing and verifying JSON Web Tokens. Prior to 5.8.0, JWTKeyCollection.verify() in Sourc… |
-| 2026-12-02 21:18:16 | [CVE-2026-142551](https://nvd.nist.gov/vuln/detail/CVE-2026-142551) | High | 8.1 | JWTKit is a Swift library for signing and verifying JSON Web Tokens. From 4.0.0 until 5.8.0, JWTSigner.verify() in Sour… |
-| 2026-12-02 21:18:17 | [CVE-2026-80325](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) | Critical | 9.3 | Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use poli… |
-| 2026-12-02 21:18:17 | [CVE-2026-80326](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) | Critical | 9.3 | Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level acce… |
-| 2026-12-02 21:18:17 | [CVE-2026-95800](https://nvd.nist.gov/vuln/detail/CVE-2026-95800) | High | 8.1 | A vulnerability in the HPE Networking SSE agent for Windows could allow an unauthenticated remote attacker to execute a… |
+| 2026-12-02 22:18:29 | [CVE-2026-113367](https://nvd.nist.gov/vuln/detail/CVE-2026-113367) | High | 8.6 | Sonatype Nexus Repository 3 uses a single permission that is too broad to control the Default Role capability. A user w… |
+| 2026-12-02 22:18:30 | [CVE-2026-136858](https://nvd.nist.gov/vuln/detail/CVE-2026-136858) | Critical | 9.1 | In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeove… |
+| 2026-12-02 22:18:30 | [CVE-2026-136952](https://nvd.nist.gov/vuln/detail/CVE-2026-136952) | High | 7.1 | Sonatype Nexus Repository 3 does not check permissions for additional tags that are supplied in an OCI manifest upload… |
+| 2026-12-02 22:18:30 | [CVE-2026-136953](https://nvd.nist.gov/vuln/detail/CVE-2026-136953) | Medium | 5.1 | Sonatype Nexus Repository 3 builds some absolute URLs in REST API and repository browse responses from HTTP host header… |
+| 2026-12-02 22:18:30 | [CVE-2026-136954](https://nvd.nist.gov/vuln/detail/CVE-2026-136954) | High | 8.7 | Sonatype Nexus Repository 3 has an incomplete fix for CVE-2026-10748. An account that holds the nx-licensing-create pri… |
+| 2026-12-02 22:18:31 | [CVE-2026-136955](https://nvd.nist.gov/vuln/detail/CVE-2026-136955) | High | 7.7 | Sonatype Nexus Repository 3 CE/Pro contains an authorization vulnerability. A user who holds the nexus:tasks:start priv… |
+| 2026-12-02 22:18:31 | [CVE-2026-136956](https://nvd.nist.gov/vuln/detail/CVE-2026-136956) | Medium | 6.9 | Nexus Repository 3 CE/Pro versions 3.88.0 through 3.98.x are vulnerable to Server-Side Request Forgery (SSRF) in Terraf… |
+| 2026-12-02 22:18:31 | [CVE-2026-136957](https://nvd.nist.gov/vuln/detail/CVE-2026-136957) | High | 8.2 | Sonatype Nexus Repository 3 HuggingFace proxy repositories with XET support enabled do not verify that a download token… |
+| 2026-12-02 22:18:31 | [CVE-2026-136958](https://nvd.nist.gov/vuln/detail/CVE-2026-136958) | Medium | 6.0 | Sonatype Nexus Repository 3 CocoaPods proxy repositories follow symbolic links when they build an archive for a pod tha… |
+| 2026-12-02 22:18:31 | [CVE-2026-136959](https://nvd.nist.gov/vuln/detail/CVE-2026-136959) | High | 7.7 | Sonatype Nexus Repository 3 CE/Pro does not treat the Git submodules of a proxied CocoaPods package as untrusted. A cra… |
+| 2026-12-02 22:18:31 | [CVE-2026-136960](https://nvd.nist.gov/vuln/detail/CVE-2026-136960) | Medium | 6.0 | Sonatype Nexus Repository 3 contains an incorrect authorization vulnerability in Terraform hosted repositories. An atta… |
+| 2026-12-02 22:18:32 | [CVE-2026-136961](https://nvd.nist.gov/vuln/detail/CVE-2026-136961) | Medium | 6.3 | Sonatype Nexus Repository 3 CE/Pro CocoaPods proxy repositories do not apply the configured server-side request forgery… |
+| 2026-12-02 22:18:33 | [CVE-2026-142043](https://nvd.nist.gov/vuln/detail/CVE-2026-142043) | High | 7.5 | In JetBrains Ktor before 3.6.2, 3.5.3 information disclosure was possible via servlet web resources |
+| 2026-12-02 22:18:33 | [CVE-2026-142044](https://nvd.nist.gov/vuln/detail/CVE-2026-142044) | High | 7.4 | In JetBrains Ktor before 3.6.2, 3.5.3, 3.4.4 authentication bypass was possible in LDAP authentication |
+| 2026-12-02 22:18:33 | [CVE-2026-142045](https://nvd.nist.gov/vuln/detail/CVE-2026-142045) | Medium | 5.9 | In JetBrains Ktor before 3.6.2 responses to authorized requests could be disclosed to other users via the shared client… |
+| 2026-12-02 22:18:33 | [CVE-2026-142046](https://nvd.nist.gov/vuln/detail/CVE-2026-142046) | High | 8.1 | In JetBrains Ktor before 3.6.2 authentication bypass was possible via nested authentication blocks |
+| 2026-12-02 22:18:33 | [CVE-2026-142047](https://nvd.nist.gov/vuln/detail/CVE-2026-142047) | Medium | 5.4 | In JetBrains Ktor before 3.6.2, 3.5.3, 3.4.4 improper issuer validation in JWT authentication allowed tokens from other… |
+| 2026-12-02 22:18:34 | [CVE-2026-142048](https://nvd.nist.gov/vuln/detail/CVE-2026-142048) | Medium | 5.4 | In JetBrains Ktor before 3.6.2 authentication bypass was possible when several authentication providers were required |
+| 2026-12-02 22:18:34 | [CVE-2026-142049](https://nvd.nist.gov/vuln/detail/CVE-2026-142049) | Medium | 5.3 | In JetBrains Ktor before 3.6.2 proxy credentials could be disclosed to HTTPS origin servers in the CIO engine |
+| 2026-12-02 22:18:35 | [CVE-2026-142590](https://nvd.nist.gov/vuln/detail/CVE-2026-142590) | Medium | 4.8 | Rack is a modular Ruby web server interface. Prior to 2.2.26, 3.1.24, and 3.2.9, Rack::Multipart::Parser incompletely p… |
+| 2026-12-02 22:18:36 | [CVE-2026-142591](https://nvd.nist.gov/vuln/detail/CVE-2026-142591) | Medium | 5.3 | Rack is a modular Ruby web server interface. Prior to 2.2.26, 3.1.24, and 3.2.9, Rack::QueryParser uses the quantified… |
+| 2026-12-02 22:18:36 | [CVE-2026-142592](https://nvd.nist.gov/vuln/detail/CVE-2026-142592) | High | 7.5 | Rack is a modular Ruby web server interface. From 3.0.0 until 3.1.24 and 3.2.9, Rack::Multipart::Parser#tag_multipart_e… |
+| 2026-12-02 22:18:36 | [CVE-2026-142593](https://nvd.nist.gov/vuln/detail/CVE-2026-142593) | Medium | 5.3 | Rack is a modular Ruby web server interface. From 2.2.0 until 2.2.26, 3.1.24, and 3.2.9, Rack::Directory#get checks a p… |
+| 2026-12-02 22:18:36 | [CVE-2026-142594](https://nvd.nist.gov/vuln/detail/CVE-2026-142594) | Low | 3.7 | Rack is a modular Ruby web server interface. Prior to 2.2.26, 3.1.24, and 3.2.9, Rack::Multipart::Parser.parse_boundary… |
+| 2026-12-02 22:18:36 | [CVE-2026-142595](https://nvd.nist.gov/vuln/detail/CVE-2026-142595) | Medium | 6.5 | Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.0.0 until 6.13.13, 7… |
+| 2026-12-02 22:18:37 | [CVE-2026-142596](https://nvd.nist.gov/vuln/detail/CVE-2026-142596) | High | 7.5 | Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 8.5.0 until 8.24.10 an… |
 
 ## Data source
 
