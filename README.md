@@ -9,50 +9,43 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 15:23 UTC
+## Latest list — 2026-12-03 17:20 UTC
 
-New CVEs published between 2026-12-03 14:18 UTC and 2026-12-03 15:23 UTC.
+New CVEs published between 2026-12-03 16:19 UTC and 2026-12-03 17:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-03T15-23-04-525194Z.csv)
+[Full CSV](data/new-cves-2026-12-03T17-20-46-543081Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-03 14:19:11 | [CVE-2026-143812](https://nvd.nist.gov/vuln/detail/CVE-2026-143812) | Medium | 5.2 | A vulnerability was found in NANO Security NANO Antivirus 1.0.358.510. Affected is an unknown function in the library n… |
-| 2026-12-03 14:19:11 | [CVE-2026-143813](https://nvd.nist.gov/vuln/detail/CVE-2026-143813) | Medium | 6.9 | A vulnerability was determined in vfixtechnology bagisto-stripe up to 1.0.2. Affected by this vulnerability is the func… |
-| 2026-12-03 14:19:11 | [CVE-2026-143814](https://nvd.nist.gov/vuln/detail/CVE-2026-143814) | Medium | 5.5 | A vulnerability was identified in Jinher OA 1.0. Affected by this issue is the function GetTypeNameByID of the file Lea… |
-| 2026-12-03 14:19:11 | [CVE-2026-143961](https://nvd.nist.gov/vuln/detail/CVE-2026-143961) | High | 8.7 | Foodle Add-on for Democracy Poll before 2.6.1.3 contains an sql injection vulnerability that allows unauthenticated att… |
-| 2026-12-03 14:19:12 | [CVE-2026-143962](https://nvd.nist.gov/vuln/detail/CVE-2026-143962) | Medium | 5.1 | Master Addons for Elementor before 3.2.5 contains a stored cross-site scripting vulnerability in the MA Info Box widget… |
-| 2026-12-03 14:19:12 | [CVE-2026-143963](https://nvd.nist.gov/vuln/detail/CVE-2026-143963) | High | 7.1 | Wpdevart Pricing Table before 1.5.5 contains an sql injection vulnerability that allows authenticated Contributor-level… |
-| 2026-12-03 14:19:13 | [CVE-2026-143964](https://nvd.nist.gov/vuln/detail/CVE-2026-143964) | High | 7.1 | ELEX HelpDesk & Customer Support Ticket System before 3.4.1 contains an sql injection vulnerability that allows authent… |
-| 2026-12-03 14:19:13 | [CVE-2026-143965](https://nvd.nist.gov/vuln/detail/CVE-2026-143965) | Medium | 5.3 | Track The Click before 0.4.2 contains an unauthenticated stored cross-site scripting vulnerability that allows anonymou… |
-| 2026-12-03 14:19:13 | [CVE-2026-143966](https://nvd.nist.gov/vuln/detail/CVE-2026-143966) | Critical | 9.3 | Nik Voice Ticketing AI before 1.2.5 contains an unrestricted file upload vulnerability that allows unauthenticated atta… |
-| 2026-12-03 14:19:14 | [CVE-2026-143967](https://nvd.nist.gov/vuln/detail/CVE-2026-143967) | Medium | 5.3 | Wise Chat with AI before 3.4.5 contains an unauthenticated stored cross-site scripting vulnerability that allows anonym… |
-| 2026-12-03 14:19:14 | [CVE-2026-143968](https://nvd.nist.gov/vuln/detail/CVE-2026-143968) | High | 8.7 | Retainful - WooCommerce Abandoned Cart Recovery plugin before 2.6.46 contains an authentication bypass vulnerability in… |
-| 2026-12-03 14:19:14 | [CVE-2026-143969](https://nvd.nist.gov/vuln/detail/CVE-2026-143969) | Medium | 5.3 | SparkyFitness before 1.12.0 contains a mass assignment vulnerability that allows authenticated users to modify mfaTotpE… |
-| 2026-12-03 14:19:14 | [CVE-2026-143970](https://nvd.nist.gov/vuln/detail/CVE-2026-143970) | Medium | 6.9 | Tiny Tiny RSS before commit ca8a496 contains an incorrect authorization vulnerability in Handler_Public::rss() that val… |
-| 2026-12-03 14:19:14 | [CVE-2026-143971](https://nvd.nist.gov/vuln/detail/CVE-2026-143971) | High | 7.1 | Tiny Tiny RSS before commit 321d846 contains an authorization bypass vulnerability that allows any authenticated user t… |
-| 2026-12-03 14:19:14 | [CVE-2026-143972](https://nvd.nist.gov/vuln/detail/CVE-2026-143972) | Medium | 5.3 | Redmine 4.2.0 before 6.0.13, 6.1.0 before 6.1.7, and 7.0.0 before 7.0.4 contains a missing authorization vulnerability… |
-| 2026-12-03 14:19:15 | [CVE-2026-143973](https://nvd.nist.gov/vuln/detail/CVE-2026-143973) | High | 7.1 | HireZoot before 4.2.1 contains a missing authorization vulnerability that exposes applicant resumes because resume atta… |
-| 2026-12-03 14:19:15 | [CVE-2026-143974](https://nvd.nist.gov/vuln/detail/CVE-2026-143974) | Medium | 6.9 | HireZoot before 4.2.2 contains an information disclosure vulnerability that leaves resume attachments undeleted because… |
-| 2026-12-03 14:19:15 | [CVE-2026-143975](https://nvd.nist.gov/vuln/detail/CVE-2026-143975) | Medium | 6.9 | HireZoot (formerly WP Job Openings) before 4.2.2 contains a template tag injection vulnerability in the application for… |
-| 2026-12-03 14:19:15 | [CVE-2026-143976](https://nvd.nist.gov/vuln/detail/CVE-2026-143976) | Medium | 6.3 | HireZoot (formerly WP Job Openings) 1.6 before 4.2.1 contains an information disclosure vulnerability that allows unaut… |
-| 2026-12-03 14:19:16 | [CVE-2026-143977](https://nvd.nist.gov/vuln/detail/CVE-2026-143977) | High | 8.7 | expo-jwt before 1.8.3 contains an authentication bypass vulnerability that allows remote attackers to skip signature ve… |
-| 2026-12-03 14:19:16 | [CVE-2026-143978](https://nvd.nist.gov/vuln/detail/CVE-2026-143978) | High | 8.7 | Pale Moon 34.3.0 before 35.0.3 contains an out-of-bounds write vulnerability in TypedArrayCopyWithin that allows remote… |
-| 2026-12-03 14:19:16 | [CVE-2026-144185](https://nvd.nist.gov/vuln/detail/CVE-2026-144185) | Medium | 5.1 | WEN Logo Slider before version 3.8 contains a stored cross-site scripting vulnerability that allows authenticated attac… |
-| 2026-12-03 14:19:16 | [CVE-2026-144188](https://nvd.nist.gov/vuln/detail/CVE-2026-144188) | Medium | 5.3 | Frappe CRM before 16.6.0 contains a missing authorization vulnerability (CWE-862) in the whitelisted API methods get_as… |
-| 2026-12-03 14:19:17 | [CVE-2026-5095](https://nvd.nist.gov/vuln/detail/CVE-2026-5095) | Medium | 6.4 | The Page Builder Framework theme for WordPress is vulnerable to Stored Cross-Site Scripting via the custom_width_value… |
-| 2026-12-03 15:16:51 | [CVE-2025-71477](https://nvd.nist.gov/vuln/detail/CVE-2025-71477) | Medium | 4.8 | Tonec Internet Download Manager for Windows through 6.42 Build 32 contains a Mark-of-the-Web bypass vulnerability becau… |
-| 2026-12-03 15:16:55 | [CVE-2026-119781](https://nvd.nist.gov/vuln/detail/CVE-2026-119781) |  |  | [This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to wh… |
-| 2026-12-03 15:16:55 | [CVE-2026-119782](https://nvd.nist.gov/vuln/detail/CVE-2026-119782) |  |  | [This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to wh… |
-| 2026-12-03 15:16:55 | [CVE-2026-119783](https://nvd.nist.gov/vuln/detail/CVE-2026-119783) |  |  | [This CNA information record relates to multiple CVEs; the text explains which aspects/vulnerabilities correspond to wh… |
-| 2026-12-03 15:17:13 | [CVE-2026-143820](https://nvd.nist.gov/vuln/detail/CVE-2026-143820) | Low | 2.1 | A vulnerability was detected in osTicket up to 1.17.8/1.18.4. The affected element is the function preview of the file… |
-| 2026-12-03 15:17:13 | [CVE-2026-143821](https://nvd.nist.gov/vuln/detail/CVE-2026-143821) | Low | 2.1 | A weakness has been identified in MarketplaceKit up to 1.0.4. This affects the function store of the file app/Http/Cont… |
-| 2026-12-03 15:17:14 | [CVE-2026-143822](https://nvd.nist.gov/vuln/detail/CVE-2026-143822) | Low | 2.1 | A security vulnerability has been detected in outroll Vesta Control Panel up to 10.0.0-10. This vulnerability affects u… |
-| 2026-12-03 15:17:14 | [CVE-2026-144203](https://nvd.nist.gov/vuln/detail/CVE-2026-144203) | Medium | 6.9 | SiYuan through 3.8.12 contains an information disclosure vulnerability that allows publish readers to view editor-only… |
-| 2026-12-03 15:17:14 | [CVE-2026-144204](https://nvd.nist.gov/vuln/detail/CVE-2026-144204) | Medium | 6.9 | bacnet-stack through 1.7.0 contains a missing authorization vulnerability in bvlc_bbmd_enabled_handler that allows unau… |
-| 2026-12-03 15:17:15 | [CVE-2026-144211](https://nvd.nist.gov/vuln/detail/CVE-2026-144211) | Medium | 6.9 | SiYuan through 3.8.12 contains an information disclosure vulnerability that allows publish readers to download raw .sy… |
-| 2026-12-03 15:17:15 | [CVE-2026-144215](https://nvd.nist.gov/vuln/detail/CVE-2026-144215) | Medium | 4.8 | Free Download Manager for macOS before 6.27.0.6265 contains a Gatekeeper bypass vulnerability that allows attackers to… |
-| 2026-12-03 15:17:16 | [CVE-2026-87887](https://nvd.nist.gov/vuln/detail/CVE-2026-87887) | High | 7.5 | Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plu… |
+| 2026-12-03 17:17:29 | [CVE-2026-102498](https://nvd.nist.gov/vuln/detail/CVE-2026-102498) | High | 8.1 | A flaw was found in FreeIPA. The VLV feature entry's ACI grants the proxy right to unauthenticated clients. An unauthen… |
+| 2026-12-03 17:17:31 | [CVE-2026-106473](https://nvd.nist.gov/vuln/detail/CVE-2026-106473) | High | 7.7 | A user with query access to an Azure Data Explorer data source can override its cluster URL in a query or resource requ… |
+| 2026-12-03 17:17:31 | [CVE-2026-106474](https://nvd.nist.gov/vuln/detail/CVE-2026-106474) | High | 7.1 | A user with query access to an OpenSearch data source can use its resource proxy to send requests with arbitrary method… |
+| 2026-12-03 17:17:31 | [CVE-2026-106476](https://nvd.nist.gov/vuln/detail/CVE-2026-106476) | High | 7.1 | A user with query access to an Amazon Managed Service for Prometheus data source can use its resource proxy to call arb… |
+| 2026-12-03 17:17:31 | [CVE-2026-106477](https://nvd.nist.gov/vuln/detail/CVE-2026-106477) | High | 7.1 | A user with query access to an Azure Monitor Managed Service for Prometheus data source can use its resource proxy to c… |
+| 2026-12-03 17:17:31 | [CVE-2026-106478](https://nvd.nist.gov/vuln/detail/CVE-2026-106478) | High | 7.7 | A user with query access to a Datadog data source can use its resource proxy to send GET requests to other Datadog API… |
+| 2026-12-03 17:17:31 | [CVE-2026-106479](https://nvd.nist.gov/vuln/detail/CVE-2026-106479) | Medium | 4.3 | A user with query access to a Splunk data source can make the plugin send GET requests to arbitrary Splunk REST API pat… |
+| 2026-12-03 17:17:31 | [CVE-2026-106480](https://nvd.nist.gov/vuln/detail/CVE-2026-106480) | High | 7.7 | A user with query access to a Dynatrace data source can use its resource proxy to send GET requests to any path on the… |
+| 2026-12-03 17:17:32 | [CVE-2026-106481](https://nvd.nist.gov/vuln/detail/CVE-2026-106481) | High | 7.7 | A user with query access to a Wavefront data source can use its resource proxy to send GET requests to any path on the… |
+| 2026-12-03 17:17:32 | [CVE-2026-108289](https://nvd.nist.gov/vuln/detail/CVE-2026-108289) | Medium | 4.3 | An Editor with write access to a folder synced through Git Sync can move a provisioned dashboard into a folder where th… |
+| 2026-12-03 17:17:33 | [CVE-2026-110338](https://nvd.nist.gov/vuln/detail/CVE-2026-110338) | High | 8.2 | A user with query access to a Zabbix data source can use its resource proxy to call Zabbix API methods with the data so… |
+| 2026-12-03 17:17:34 | [CVE-2026-118474](https://nvd.nist.gov/vuln/detail/CVE-2026-118474) | Medium | 4.3 | A flaw was found in 389 Directory Server. The Simple Paged Results control's result-set size estimate is computed from… |
+| 2026-12-03 17:17:35 | [CVE-2026-11574](https://nvd.nist.gov/vuln/detail/CVE-2026-11574) | Medium | 6.1 | An administrator can point a Git Sync repository at an internal address or an external host, causing Grafana to send re… |
+| 2026-12-03 17:17:36 | [CVE-2026-121847](https://nvd.nist.gov/vuln/detail/CVE-2026-121847) | High | 7.2 | A flaw was found in 389-ds-base. After a client authenticated as a replication bind DN establishes a replication sessio… |
+| 2026-12-03 17:17:40 | [CVE-2026-125286](https://nvd.nist.gov/vuln/detail/CVE-2026-125286) | Medium | 6.0 | In the Silicon Labs OpenThread SDK v3.0.2 and earlier, a packet that uses the KEK before it is initialized can result i… |
+| 2026-12-03 17:17:55 | [CVE-2026-142122](https://nvd.nist.gov/vuln/detail/CVE-2026-142122) | Medium | 6.9 | Joomla Extension - joodb.feenders.de - SQL injection in administrator table field lookup in JooDatabase extension 1.0.0… |
+| 2026-12-03 17:17:56 | [CVE-2026-142123](https://nvd.nist.gov/vuln/detail/CVE-2026-142123) | Medium | 5.9 | Joomla Extension - joodb.feenders.de - CSRF in datasource and menu item creation in JooDatabase extension 1.0.0-5.3.0 -… |
+| 2026-12-03 17:17:56 | [CVE-2026-142141](https://nvd.nist.gov/vuln/detail/CVE-2026-142141) | High | 8.7 | Joomla Extension - joodb.feenders.de - Unauthenticated SQL injection in catalog search and ordering in JooDatabase exte… |
+| 2026-12-03 17:18:06 | [CVE-2026-142651](https://nvd.nist.gov/vuln/detail/CVE-2026-142651) | High | 8.6 | WhoDB is an open source database management tool. From 0.47.0 until 0.134.0, legacy Bearer and Token cookie credentials… |
+| 2026-12-03 17:18:06 | [CVE-2026-142652](https://nvd.nist.gov/vuln/detail/CVE-2026-142652) | High | 7.7 | Agenta is an open-source LLMOps platform. Prior to 0.122.5, the full-text content filter accepted by POST /api/spans/qu… |
+| 2026-12-03 17:18:06 | [CVE-2026-142653](https://nvd.nist.gov/vuln/detail/CVE-2026-142653) | High | 7.5 | CloudBeaver is a cloud database manager. Prior to 26.1.3, the LDAP authentication provider does not safely neutralize i… |
+| 2026-12-03 17:18:07 | [CVE-2026-143827](https://nvd.nist.gov/vuln/detail/CVE-2026-143827) | Low | 2.1 | A weakness has been identified in Ignite Realtime Openfire up to 5.1.2. This impacts the function handleIQ of the file… |
+| 2026-12-03 17:18:07 | [CVE-2026-143828](https://nvd.nist.gov/vuln/detail/CVE-2026-143828) | Low | 2.1 | A security vulnerability has been detected in Ignite Realtime Openfire up to 5.1.2. Affected is the function processAut… |
+| 2026-12-03 17:18:08 | [CVE-2026-143829](https://nvd.nist.gov/vuln/detail/CVE-2026-143829) | Low | 2.1 | A vulnerability was detected in FanRuan FineDataLink 4.2.4.2. Affected by this vulnerability is the function DataDevDat… |
+| 2026-12-03 17:18:08 | [CVE-2026-143830](https://nvd.nist.gov/vuln/detail/CVE-2026-143830) | Low | 2.0 | A flaw has been found in jetlinks jetlinks-community up to 2.11. Affected by this issue is the function read of the fil… |
+| 2026-12-03 17:18:08 | [CVE-2026-143831](https://nvd.nist.gov/vuln/detail/CVE-2026-143831) | Low | 2.1 | A vulnerability was found in jetlinks jetlinks-community up to 2.11. This vulnerability affects the function Load of th… |
+| 2026-12-03 17:18:11 | [CVE-2026-144291](https://nvd.nist.gov/vuln/detail/CVE-2026-144291) | Medium | 6.3 | Glob matches files using patterns the shell uses. Prior to 14.0.6, the glob ignore option composes absolute ignore patt… |
+| 2026-12-03 17:18:11 | [CVE-2026-19551](https://nvd.nist.gov/vuln/detail/CVE-2026-19551) | Medium | 5.9 | An authenticated user who belongs to more than one organization can read and modify dashboards and annotations in anoth… |
+| 2026-12-03 17:18:15 | [CVE-2026-96433](https://nvd.nist.gov/vuln/detail/CVE-2026-96433) | High | 8.7 | A user with query access to a Snowflake data source can wrap PUT or GET commands in a SQL macro to get past the file-tr… |
 
 ## Data source
 
