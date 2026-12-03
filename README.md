@@ -9,70 +9,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 20:21 UTC
+## Latest list — 2026-12-03 21:19 UTC
 
-New CVEs published between 2026-12-03 19:21 UTC and 2026-12-03 20:21 UTC.
+New CVEs published between 2026-12-03 20:21 UTC and 2026-12-03 21:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-03T20-21-03-212559Z.csv)
+[Full CSV](data/new-cves-2026-12-03T21-19-21-419968Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-03 20:17:34 | [CVE-2026-129475](https://nvd.nist.gov/vuln/detail/CVE-2026-129475) |  |  | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') in the entity engine date filter u… |
-| 2026-12-03 20:17:35 | [CVE-2026-129793](https://nvd.nist.gov/vuln/detail/CVE-2026-129793) |  |  | Incorrect Behavior Order vulnerability in the catalog image upload screens in Apache OFBiz 24.09 before 24.09.09 on all… |
-| 2026-12-03 20:17:35 | [CVE-2026-129819](https://nvd.nist.gov/vuln/detail/CVE-2026-129819) |  |  | Authorization Bypass Through User-Controlled Key in the timesheet and time entry services of Apache OFBiz 24.09 before… |
-| 2026-12-03 20:17:35 | [CVE-2026-129828](https://nvd.nist.gov/vuln/detail/CVE-2026-129828) |  |  | Incorrect Privilege Assignment in the Order Manager return services in Apache OFBiz 24.09 before 24.09.09 on all platfo… |
-| 2026-12-03 20:17:35 | [CVE-2026-129841](https://nvd.nist.gov/vuln/detail/CVE-2026-129841) |  |  | Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection')… |
-| 2026-12-03 20:17:35 | [CVE-2026-129901](https://nvd.nist.gov/vuln/detail/CVE-2026-129901) |  |  | Use of Incorrect Operator in the WorkEffort delete permission check in Apache OFBiz 24.09 before 24.09.09 on all platfo… |
-| 2026-12-03 20:17:36 | [CVE-2026-129910](https://nvd.nist.gov/vuln/detail/CVE-2026-129910) |  |  | Direct Request ('Forced Browsing') in the payment gateway services in Apache OFBiz 24.09 before 24.09.09 on all platfor… |
-| 2026-12-03 20:17:36 | [CVE-2026-129917](https://nvd.nist.gov/vuln/detail/CVE-2026-129917) |  |  | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in the image frame feature of the Catalo… |
-| 2026-12-03 20:17:36 | [CVE-2026-129918](https://nvd.nist.gov/vuln/detail/CVE-2026-129918) |  |  | Direct Request ('Forced Browsing') in the service credit feature of the Party Manager in Apache OFBiz 24.09 before 24.0… |
-| 2026-12-03 20:17:36 | [CVE-2026-133677](https://nvd.nist.gov/vuln/detail/CVE-2026-133677) |  |  | External Control of File Name or Path in ScreenFactory in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a… |
-| 2026-12-03 20:17:37 | [CVE-2026-133679](https://nvd.nist.gov/vuln/detail/CVE-2026-133679) |  |  | External Control of File Name or Path in SurveyWrapper in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a… |
-| 2026-12-03 20:17:37 | [CVE-2026-133711](https://nvd.nist.gov/vuln/detail/CVE-2026-133711) |  |  | Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') in the Human Resources training… |
-| 2026-12-03 20:17:37 | [CVE-2026-133731](https://nvd.nist.gov/vuln/detail/CVE-2026-133731) |  |  | External Control of File Name or Path in MimeTypeHtmlTemplate in Apache OFBiz 24.09 before 24.09.09 on all platforms al… |
-| 2026-12-03 20:17:37 | [CVE-2026-133732](https://nvd.nist.gov/vuln/detail/CVE-2026-133732) |  |  | Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection')… |
-| 2026-12-03 20:17:37 | [CVE-2026-133741](https://nvd.nist.gov/vuln/detail/CVE-2026-133741) |  |  | Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all platforms allows… |
-| 2026-12-03 20:17:37 | [CVE-2026-134928](https://nvd.nist.gov/vuln/detail/CVE-2026-134928) |  |  | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') in the catalog URL filters in Apache OFB… |
-| 2026-12-03 20:17:37 | [CVE-2026-135072](https://nvd.nist.gov/vuln/detail/CVE-2026-135072) |  |  | Authorization Bypass Through User-Controlled Key in the ecommerce forum and blog content views in Apache OFBiz 24.09 be… |
-| 2026-12-03 20:17:38 | [CVE-2026-135074](https://nvd.nist.gov/vuln/detail/CVE-2026-135074) |  |  | Authorization Bypass Through User-Controlled Key in order checkout in Apache OFBiz 24.09 before 24.09.09 on all platfor… |
-| 2026-12-03 20:17:38 | [CVE-2026-135076](https://nvd.nist.gov/vuln/detail/CVE-2026-135076) |  |  | Direct Request ('Forced Browsing') in the catalog image management services in Apache OFBiz 24.09 before 24.09.09 on al… |
-| 2026-12-03 20:17:38 | [CVE-2026-135077](https://nvd.nist.gov/vuln/detail/CVE-2026-135077) |  |  | Direct Request ('Forced Browsing') in the accounting party GL account services in Apache OFBiz 24.09 before 24.09.09 on… |
-| 2026-12-03 20:17:38 | [CVE-2026-135085](https://nvd.nist.gov/vuln/detail/CVE-2026-135085) |  |  | Direct Request ('Forced Browsing') in the accounting GL account mapping services in Apache OFBiz 24.09 before 24.09.09… |
-| 2026-12-03 20:17:38 | [CVE-2026-135086](https://nvd.nist.gov/vuln/detail/CVE-2026-135086) |  |  | Direct Request ('Forced Browsing') in the accounting financial account role services in Apache OFBiz 24.09 before 24.09… |
-| 2026-12-03 20:17:38 | [CVE-2026-135093](https://nvd.nist.gov/vuln/detail/CVE-2026-135093) |  |  | Direct Request ('Forced Browsing') in the accounting financial account authorization service in Apache OFBiz 24.09 befo… |
-| 2026-12-03 20:17:38 | [CVE-2026-136802](https://nvd.nist.gov/vuln/detail/CVE-2026-136802) |  |  | Missing Authentication for Critical Function in the WorldPay payment notification handler in Apache OFBiz 24.09 before… |
-| 2026-12-03 20:17:39 | [CVE-2026-136804](https://nvd.nist.gov/vuln/detail/CVE-2026-136804) |  |  | Missing Critical Step in Authentication in the PayPal payment notification handler in Apache OFBiz 24.09 before 24.09.0… |
-| 2026-12-03 20:17:39 | [CVE-2026-136819](https://nvd.nist.gov/vuln/detail/CVE-2026-136819) |  |  | Authorization Bypass Through User-Controlled Key in the payment method address service in Apache OFBiz 24.09 before 24.… |
-| 2026-12-03 20:17:39 | [CVE-2026-136820](https://nvd.nist.gov/vuln/detail/CVE-2026-136820) |  |  | Direct Request ('Forced Browsing') in the customer request services in Apache OFBiz 24.09 before 24.09.09 on all platfo… |
-| 2026-12-03 20:17:39 | [CVE-2026-136826](https://nvd.nist.gov/vuln/detail/CVE-2026-136826) |  |  | Direct Request ('Forced Browsing') in the order requirement services in Apache OFBiz 24.09 before 24.09.09 on all platf… |
-| 2026-12-03 20:17:39 | [CVE-2026-136827](https://nvd.nist.gov/vuln/detail/CVE-2026-136827) |  |  | Direct Request ('Forced Browsing') in the manufacturing production run services in Apache OFBiz 24.09 before 24.09.09 o… |
-| 2026-12-03 20:17:39 | [CVE-2026-136828](https://nvd.nist.gov/vuln/detail/CVE-2026-136828) |  |  | Authorization Bypass Through User-Controlled Key in the work effort association services in Apache OFBiz 24.09 before 2… |
-| 2026-12-03 20:17:39 | [CVE-2026-136829](https://nvd.nist.gov/vuln/detail/CVE-2026-136829) |  |  | Use of Non-Canonical URL Paths for Authorization Decisions in the password-reset session check in Apache OFBiz 24.09 be… |
-| 2026-12-03 20:17:40 | [CVE-2026-137325](https://nvd.nist.gov/vuln/detail/CVE-2026-137325) |  |  | Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. This candidate is a reservation duplicate of an unpubli… |
-| 2026-12-03 20:17:40 | [CVE-2026-137442](https://nvd.nist.gov/vuln/detail/CVE-2026-137442) |  |  | Direct Request ('Forced Browsing') in the order manager confirmation email request in Apache OFBiz 24.09 before 24.09.0… |
-| 2026-12-03 20:17:44 | [CVE-2026-143869](https://nvd.nist.gov/vuln/detail/CVE-2026-143869) | Medium | 5.5 | A weakness has been identified in OpenBMB Internet of Agents up to 9d78e88e47160eb42ee1ee8538c05e1c2c47877a. Impacted i… |
-| 2026-12-03 20:17:44 | [CVE-2026-143870](https://nvd.nist.gov/vuln/detail/CVE-2026-143870) | Medium | 5.5 | A security vulnerability has been detected in OpenBMB Internet of Agents up to 9d78e88e47160eb42ee1ee8538c05e1c2c47877a… |
-| 2026-12-03 20:17:45 | [CVE-2026-143882](https://nvd.nist.gov/vuln/detail/CVE-2026-143882) | High | 7.7 | A weakness has been identified in Edimax BR-6208AC 1.03. This issue affects some unknown processing of the file /bin/we… |
-| 2026-12-03 20:17:45 | [CVE-2026-143883](https://nvd.nist.gov/vuln/detail/CVE-2026-143883) | High | 8.5 | A flaw has been found in Edimax BR-6208AC 1.03. The impacted element is the function formAccept of the file /goform/for… |
-| 2026-12-03 20:17:45 | [CVE-2026-143960](https://nvd.nist.gov/vuln/detail/CVE-2026-143960) |  |  | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') in the URL parameter check of the… |
-| 2026-12-03 20:17:46 | [CVE-2026-144389](https://nvd.nist.gov/vuln/detail/CVE-2026-144389) | Low | 2.5 | filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access t… |
-| 2026-12-03 20:17:46 | [CVE-2026-144391](https://nvd.nist.gov/vuln/detail/CVE-2026-144391) | Low | 3.6 | filelock is a platform-independent file lock for Python. Prior to 4.3.0, on POSIX, a new StrictSoftFileLock sentinel ca… |
-| 2026-12-03 20:17:46 | [CVE-2026-144392](https://nvd.nist.gov/vuln/detail/CVE-2026-144392) | Low | 3.3 | filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a local account with read access t… |
-| 2026-12-03 20:17:46 | [CVE-2026-144393](https://nvd.nist.gov/vuln/detail/CVE-2026-144393) | Low | 2.5 | filelock is a platform-independent file lock for Python. Prior to 4.3.0, on POSIX, SoftReadWriteLock can accept a proto… |
-| 2026-12-03 20:17:46 | [CVE-2026-144394](https://nvd.nist.gov/vuln/detail/CVE-2026-144394) | Low | 2.2 | filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Linux, two processes can both hold a SoftRe… |
-| 2026-12-03 20:17:46 | [CVE-2026-144395](https://nvd.nist.gov/vuln/detail/CVE-2026-144395) | Medium | 4.4 | filelock is a platform-independent file lock for Python. Prior to 4.3.0, on POSIX, another account with rename access i… |
-| 2026-12-03 20:17:47 | [CVE-2026-144403](https://nvd.nist.gov/vuln/detail/CVE-2026-144403) | Low | 2.5 | filelock is a platform-independent file lock for Python. Prior to 4.3.0, on POSIX, a StrictSoftFileLock holder and a so… |
-| 2026-12-03 20:17:47 | [CVE-2026-144404](https://nvd.nist.gov/vuln/detail/CVE-2026-144404) | Low | 3.3 | filelock is a platform-independent file lock for Python. Prior to 4.3.0, on Windows, a process with read access to stri… |
-| 2026-12-03 20:17:47 | [CVE-2026-144405](https://nvd.nist.gov/vuln/detail/CVE-2026-144405) | Low | 2.5 | filelock is a platform-independent file lock for Python. From 3.13.2 until 4.2.12, on Unix, FileLock locks a regular fi… |
-| 2026-12-03 20:17:47 | [CVE-2026-144406](https://nvd.nist.gov/vuln/detail/CVE-2026-144406) | Medium | 5.4 | Vue I18n is the internationalization plugin for Vue.js. In versions 9.14.5 and 10.0.8, and from 11.1.10 until 11.4.22 a… |
-| 2026-12-03 20:17:47 | [CVE-2026-144407](https://nvd.nist.gov/vuln/detail/CVE-2026-144407) | High | 7.2 | Vue I18n is the internationalization plugin for Vue.js. In versions 9.14.5 and 10.0.8, and from 11.1.10 until 11.4.19 a… |
-| 2026-12-03 20:17:48 | [CVE-2026-144408](https://nvd.nist.gov/vuln/detail/CVE-2026-144408) | High | 7.2 | Vue I18n is the internationalization plugin for Vue.js. In versions 9.14.5 and 10.0.8, and from 11.1.10 until 11.4.19 a… |
-| 2026-12-03 20:17:48 | [CVE-2026-144409](https://nvd.nist.gov/vuln/detail/CVE-2026-144409) | High | 7.3 | Vue I18n is the internationalization plugin for Vue.js. From 7.0.0 until 11.4.14 and from 12.0.0-alpha.1 until 12.0.0-a… |
-| 2026-12-03 20:17:48 | [CVE-2026-18155](https://nvd.nist.gov/vuln/detail/CVE-2026-18155) | Critical | 9.6 | IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.… |
-| 2026-12-03 20:17:48 | [CVE-2026-18158](https://nvd.nist.gov/vuln/detail/CVE-2026-18158) | Critical | 9.6 | IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.… |
-| 2026-12-03 20:17:49 | [CVE-2026-18160](https://nvd.nist.gov/vuln/detail/CVE-2026-18160) | Critical | 9.6 | IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.… |
-| 2026-12-03 20:17:49 | [CVE-2026-18168](https://nvd.nist.gov/vuln/detail/CVE-2026-18168) | Critical | 9.8 | IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.… |
-| 2026-12-03 20:17:51 | [CVE-2026-86092](https://nvd.nist.gov/vuln/detail/CVE-2026-86092) | High | 7.0 | The user-mode verifier for the I2S configure system call, z_vrfy_i2s_configure() in drivers/i2s/i2s_handlers.c, validat… |
+| 2026-12-03 21:17:52 | [CVE-2026-108183](https://nvd.nist.gov/vuln/detail/CVE-2026-108183) | Critical | 9.8 | IBM i 7.3, 7.4, 7.5, and 7.6 could allow an unauthenticated remote attacker to execute arbitrary commands in Advanced J… |
+| 2026-12-03 21:17:53 | [CVE-2026-111268](https://nvd.nist.gov/vuln/detail/CVE-2026-111268) | Medium | 5.3 | Insufficient validation of Z-Wave SUC Node ID notifications in Silicon Labs Z-Wave SDK VERSION 8.1.1 and earlier may al… |
+| 2026-12-03 21:17:53 | [CVE-2026-112767](https://nvd.nist.gov/vuln/detail/CVE-2026-112767) | High | 7.0 | A privileged executable search-path vulnerability in the UpdateParam.bat script included with Silicon Labs CP210x Unive… |
+| 2026-12-03 21:18:00 | [CVE-2026-141356](https://nvd.nist.gov/vuln/detail/CVE-2026-141356) | High | 8.2 | apko versions before 1.5.6 and melange versions before 0.66.1 can expose HTTP Basic Authentication credentials embedded… |
+| 2026-12-03 21:18:04 | [CVE-2026-143935](https://nvd.nist.gov/vuln/detail/CVE-2026-143935) | High | 8.5 | A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlbasic of the file /goform/form… |
+| 2026-12-03 21:18:06 | [CVE-2026-144226](https://nvd.nist.gov/vuln/detail/CVE-2026-144226) | Medium | 6.8 | Incorrect default permissions in the local data stores in Kiro Crew before 0.9.0 on macOS and Linux might allow a local… |
+| 2026-12-03 21:18:08 | [CVE-2026-144272](https://nvd.nist.gov/vuln/detail/CVE-2026-144272) | Medium | 6.1 | osTicket before 1.17.9 and 1.18.x before 1.18.5 contains an incorrect authorization vulnerability in Ticket::manageMerg… |
+| 2026-12-03 21:18:12 | [CVE-2026-144425](https://nvd.nist.gov/vuln/detail/CVE-2026-144425) | High | 8.2 | In melange versions 0.46.0 through 0.66.0, melange initramfs can log credentials embedded in APK repository and keyring… |
+| 2026-12-03 21:18:12 | [CVE-2026-144437](https://nvd.nist.gov/vuln/detail/CVE-2026-144437) | High | 8.7 | PAPPL through 1.4.13 contains a divide-by-zero vulnerability in papplJobFilterImage() in pappl/job-filter.c that allows… |
+| 2026-12-03 21:18:13 | [CVE-2026-144438](https://nvd.nist.gov/vuln/detail/CVE-2026-144438) | High | 8.7 | PAPPL 1.2.0 through 1.4.13 contains an integer overflow vulnerability in papplJobFilterImage() in pappl/job-filter.c wh… |
+| 2026-12-03 21:18:13 | [CVE-2026-144440](https://nvd.nist.gov/vuln/detail/CVE-2026-144440) | Medium | 6.9 | Medusa 2.0.0 before 2.22.5 contains a prototype pollution vulnerability in remoteQueryObjectFromString() in packages/co… |
+| 2026-12-03 21:18:13 | [CVE-2026-144441](https://nvd.nist.gov/vuln/detail/CVE-2026-144441) | High | 8.7 | Medusa 2.0.0 before 2.18.0 contains a prototype pollution vulnerability in buildOrder() in packages/core/utils/src/comm… |
+| 2026-12-03 21:18:14 | [CVE-2026-84216](https://nvd.nist.gov/vuln/detail/CVE-2026-84216) | Medium | 4.3 | IBM Guardium Data Protection 12.1 and 12.2 could allow a remote authenticated attacker to cause a denial of service due… |
+| 2026-12-03 21:18:14 | [CVE-2026-91207](https://nvd.nist.gov/vuln/detail/CVE-2026-91207) | Medium | 6.1 | IBM i 7.3, 7.4, 7.5, and 7.6 is vulnerable to an authenticated attacker gaining elevated privileges on the system due t… |
 
 ## Data source
 
