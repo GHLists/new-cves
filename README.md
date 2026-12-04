@@ -9,41 +9,74 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 22:20 UTC
+## Latest list — 2026-12-04 23:18 UTC
 
-New CVEs published between 2026-12-04 21:19 UTC and 2026-12-04 22:20 UTC.
+New CVEs published between 2026-12-04 22:20 UTC and 2026-12-04 23:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-04T22-20-06-542595Z.csv)
+[Full CSV](data/new-cves-2026-12-04T23-18-39-409292Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-04 22:18:12 | [CVE-2026-135758](https://nvd.nist.gov/vuln/detail/CVE-2026-135758) | Medium | 6.9 | A heap-based buffer overflow in the license file parser of Revenera FlexNet Publisher lmadmin versions 11.19.10 and pri… |
-| 2026-12-04 22:18:12 | [CVE-2026-135759](https://nvd.nist.gov/vuln/detail/CVE-2026-135759) | High | 7.0 | A directory traversal vulnerability in the importLicense function of Revenera FlexNet Publisher lmadmin versions 11.19.… |
-| 2026-12-04 22:18:12 | [CVE-2026-135760](https://nvd.nist.gov/vuln/detail/CVE-2026-135760) | High | 8.6 | External control of a file path in Revenera FlexNet Publisher lmadmin versions 11.19.10 and prior allows a remote authe… |
-| 2026-12-04 22:18:14 | [CVE-2026-144887](https://nvd.nist.gov/vuln/detail/CVE-2026-144887) | Medium | 5.3 | A weakness has been identified in JeecgBoot up to 3.9.5. This impacts the function queryTableDataForLinkRecord of the f… |
-| 2026-12-04 22:18:14 | [CVE-2026-144888](https://nvd.nist.gov/vuln/detail/CVE-2026-144888) | Medium | 5.3 | A security vulnerability has been detected in vgmstream up to r2117. Affected is the function fopen_win of the file src… |
-| 2026-12-04 22:18:14 | [CVE-2026-144889](https://nvd.nist.gov/vuln/detail/CVE-2026-144889) | Medium | 5.3 | A vulnerability was detected in vgmstream r2117. Affected by this vulnerability is the function vgmstream_tags_reset of… |
-| 2026-12-04 22:18:15 | [CVE-2026-144890](https://nvd.nist.gov/vuln/detail/CVE-2026-144890) | Medium | 5.3 | A flaw has been found in vgmstream up to r2117. Affected by this issue is the function unpack_frame of the file src/cod… |
-| 2026-12-04 22:18:15 | [CVE-2026-145347](https://nvd.nist.gov/vuln/detail/CVE-2026-145347) | Medium | 5.9 | repmgr 4.0.0 through 5.5.1 is affected by an OS command injection vulnerability (CWE-78) in the pg_basebackup and pg_re… |
-| 2026-12-04 22:18:15 | [CVE-2026-145348](https://nvd.nist.gov/vuln/detail/CVE-2026-145348) | Medium | 5.9 | repmgr 4.0.0 through 5.5.1 is affected by an OS command injection vulnerability (CWE-78) in the commands it runs on oth… |
-| 2026-12-04 22:18:15 | [CVE-2026-145353](https://nvd.nist.gov/vuln/detail/CVE-2026-145353) | Medium | 5.8 | Avahi through 0.9-rc5 contains an origin validation error in libavahi-client that allows unprivileged local users to de… |
-| 2026-12-04 22:18:16 | [CVE-2026-145354](https://nvd.nist.gov/vuln/detail/CVE-2026-145354) | Medium | 6.8 | Avahi through 0.9-rc5 contains an uncontrolled resource allocation vulnerability that allows local users to bypass the… |
-| 2026-12-04 22:18:16 | [CVE-2026-145355](https://nvd.nist.gov/vuln/detail/CVE-2026-145355) | Medium | 6.9 | Turso AgentFS 0.4.0 through 0.6.4 contains a path traversal vulnerability that allows NFS clients to escape the overlay… |
-| 2026-12-04 22:18:16 | [CVE-2026-145356](https://nvd.nist.gov/vuln/detail/CVE-2026-145356) | Medium | 5.7 | open-multi-agent 1.5.0 before 1.27.0 contains a sandbox escape vulnerability in resolvePathWithinCwd that allows attack… |
-| 2026-12-04 22:18:16 | [CVE-2026-145357](https://nvd.nist.gov/vuln/detail/CVE-2026-145357) | Medium | 6.3 | Metorial Platform through commit 1b5ff9b contains an egress policy bypass vulnerability in the MCP runtime OAuth client… |
-| 2026-12-04 22:18:16 | [CVE-2026-145358](https://nvd.nist.gov/vuln/detail/CVE-2026-145358) | High | 7.1 | markdownify-mcp before 2.0.0 contains an uncontrolled resource consumption vulnerability that allows attackers to exhau… |
-| 2026-12-04 22:18:17 | [CVE-2026-145359](https://nvd.nist.gov/vuln/detail/CVE-2026-145359) | Critical | 9.2 | MCPJungle 0.1.11 through 0.4.7 contains a missing authentication vulnerability in the POST /init endpoint that allows u… |
-| 2026-12-04 22:18:17 | [CVE-2026-145360](https://nvd.nist.gov/vuln/detail/CVE-2026-145360) | Critical | 9.1 | bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke… |
-| 2026-12-04 22:18:17 | [CVE-2026-145361](https://nvd.nist.gov/vuln/detail/CVE-2026-145361) | Medium | 5.7 | libid3tag through 0.16.4 contains an integer overflow vulnerability in id3_parse_latin1() in src/parse.c that lets atta… |
-| 2026-12-04 22:18:17 | [CVE-2026-145364](https://nvd.nist.gov/vuln/detail/CVE-2026-145364) | High | 8.2 | Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.8 and 1.31.4, an operato… |
-| 2026-12-04 22:18:18 | [CVE-2026-145366](https://nvd.nist.gov/vuln/detail/CVE-2026-145366) | High | 8.2 | Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, E… |
-| 2026-12-04 22:18:18 | [CVE-2026-145367](https://nvd.nist.gov/vuln/detail/CVE-2026-145367) | High | 7.7 | Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, i… |
-| 2026-12-04 22:18:18 | [CVE-2026-145368](https://nvd.nist.gov/vuln/detail/CVE-2026-145368) | High | 7.7 | Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, a… |
-| 2026-12-04 22:18:18 | [CVE-2026-145369](https://nvd.nist.gov/vuln/detail/CVE-2026-145369) | Medium | 6.4 | Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, t… |
-| 2026-12-04 22:18:18 | [CVE-2026-145370](https://nvd.nist.gov/vuln/detail/CVE-2026-145370) | High | 7.7 | Istio is an open platform to connect, manage, and secure microservices. Prior to 1.30.9, 1.31.5, and 1.32.1, getRemoteC… |
-| 2026-12-04 22:18:18 | [CVE-2026-145365](https://nvd.nist.gov/vuln/detail/CVE-2026-145365) | Medium | 6.5 | Istio Ztunnel provides an implementation of the ztunnel component of ambient mesh. From 1.30.0 until 1.30.8 and 1.31.4,… |
-| 2026-12-04 22:18:19 | [CVE-2026-145371](https://nvd.nist.gov/vuln/detail/CVE-2026-145371) | High | 7.7 | Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, i… |
-| 2026-12-04 22:18:19 | [CVE-2026-145372](https://nvd.nist.gov/vuln/detail/CVE-2026-145372) | High | 7.7 | Istio is an open platform to connect, manage, and secure microservices. From 1.30.0 until 1.30.9, 1.31.5, and 1.32.1, w… |
+| 2026-12-04 23:16:47 | [CVE-2026-108367](https://nvd.nist.gov/vuln/detail/CVE-2026-108367) | High | 8.5 | Potential local privilege escalation vulnerabilities have been identified in the Fortemedia APO Control Service include… |
+| 2026-12-04 23:16:49 | [CVE-2026-115940](https://nvd.nist.gov/vuln/detail/CVE-2026-115940) | Medium | 4.8 | Potential local privilege escalation vulnerabilities have been identified in the Fortemedia APO Control Service include… |
+| 2026-12-04 23:16:49 | [CVE-2026-118323](https://nvd.nist.gov/vuln/detail/CVE-2026-118323) | Critical | 9.3 | Improper neutralization of special elements used in an OS command in language-management endpoint in ZKTeco BioTime Pro… |
+| 2026-12-04 23:16:49 | [CVE-2026-118324](https://nvd.nist.gov/vuln/detail/CVE-2026-118324) | High | 8.7 | Generation of predictable numbers or identifiers in Django secret key generation in ZKTeco BioTime versions before 2.0.… |
+| 2026-12-04 23:16:49 | [CVE-2026-118325](https://nvd.nist.gov/vuln/detail/CVE-2026-118325) | Critical | 9.3 | Hard-coded cryptographic key and initialization vector in password reset token validation in ZKTeco BioTime Pro version… |
+| 2026-12-04 23:16:50 | [CVE-2026-118326](https://nvd.nist.gov/vuln/detail/CVE-2026-118326) | High | 8.3 | Improper limitation of a pathname to a restricted directory in attendance photo upload workflow in ZKTeco BioTime Pro v… |
+| 2026-12-04 23:16:50 | [CVE-2026-133516](https://nvd.nist.gov/vuln/detail/CVE-2026-133516) | Medium | 6.3 | A flaw was found in the OpenShift oc client. When using oc rsync to copy files from a pod to a local directory, the tar… |
+| 2026-12-04 23:16:50 | [CVE-2026-135761](https://nvd.nist.gov/vuln/detail/CVE-2026-135761) | High | 8.6 | A relative path traversal vulnerability in Revenera FlexNet Publisher lmadmin versions 11.19.10 and prior allows a remo… |
+| 2026-12-04 23:16:50 | [CVE-2026-141506](https://nvd.nist.gov/vuln/detail/CVE-2026-141506) | Medium | 4.6 | ColdFusion is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged at… |
+| 2026-12-04 23:16:50 | [CVE-2026-141507](https://nvd.nist.gov/vuln/detail/CVE-2026-141507) | Medium | 5.3 | ColdFusion is affected by an Improper Neutralization of CRLF Sequences in HTTP Headers ('HTTP Response Splitting') vuln… |
+| 2026-12-04 23:16:51 | [CVE-2026-142163](https://nvd.nist.gov/vuln/detail/CVE-2026-142163) |  |  | Improper Restriction of Excessive Authentication Attempts vulnerability in Drupal E-mail OTP Login allows Brute Force.… |
+| 2026-12-04 23:16:51 | [CVE-2026-142395](https://nvd.nist.gov/vuln/detail/CVE-2026-142395) |  |  | Deserialization of Untrusted Data vulnerability in Drupal Mail Safety allows Object Injection. This issue affects Mail… |
+| 2026-12-04 23:16:51 | [CVE-2026-142396](https://nvd.nist.gov/vuln/detail/CVE-2026-142396) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal Mail Safet… |
+| 2026-12-04 23:16:51 | [CVE-2026-142397](https://nvd.nist.gov/vuln/detail/CVE-2026-142397) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal Mail Safet… |
+| 2026-12-04 23:16:51 | [CVE-2026-142398](https://nvd.nist.gov/vuln/detail/CVE-2026-142398) |  |  | Improper Verification of Cryptographic Signature vulnerability in Drupal Stripe API allows Signature Spoof. This issue… |
+| 2026-12-04 23:16:51 | [CVE-2026-142399](https://nvd.nist.gov/vuln/detail/CVE-2026-142399) |  |  | Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal OpenID Connect / OAuth client allows A… |
+| 2026-12-04 23:16:51 | [CVE-2026-142400](https://nvd.nist.gov/vuln/detail/CVE-2026-142400) |  |  | Improper Handling of Case Sensitivity vulnerability in Drupal OpenID Connect / OAuth client allows Privilege Escalation… |
+| 2026-12-04 23:16:51 | [CVE-2026-142401](https://nvd.nist.gov/vuln/detail/CVE-2026-142401) |  |  | Improper Handling of Case Sensitivity vulnerability in Drupal SAML Authentication allows Privilege Escalation. This iss… |
+| 2026-12-04 23:16:52 | [CVE-2026-142402](https://nvd.nist.gov/vuln/detail/CVE-2026-142402) |  |  | Cross-Site Request Forgery (CSRF) vulnerability in Drupal Media Directories allows Cross Site Request Forgery. This iss… |
+| 2026-12-04 23:16:52 | [CVE-2026-142403](https://nvd.nist.gov/vuln/detail/CVE-2026-142403) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal Media Dire… |
+| 2026-12-04 23:16:52 | [CVE-2026-142404](https://nvd.nist.gov/vuln/detail/CVE-2026-142404) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal Media Dire… |
+| 2026-12-04 23:16:52 | [CVE-2026-142405](https://nvd.nist.gov/vuln/detail/CVE-2026-142405) |  |  | Incorrect Authorization vulnerability in Drupal Media Directories allows Resource Injection. This issue affects Media D… |
+| 2026-12-04 23:16:52 | [CVE-2026-142406](https://nvd.nist.gov/vuln/detail/CVE-2026-142406) |  |  | Cross-Site Request Forgery (CSRF) vulnerability in Drupal CKEditor 5 Premium Features allows Cross Site Request Forgery… |
+| 2026-12-04 23:16:52 | [CVE-2026-142407](https://nvd.nist.gov/vuln/detail/CVE-2026-142407) |  |  | Cross-Site Request Forgery (CSRF) vulnerability in Drupal CKEditor 5 Premium Features allows Cross Site Request Forgery… |
+| 2026-12-04 23:16:52 | [CVE-2026-142408](https://nvd.nist.gov/vuln/detail/CVE-2026-142408) |  |  | Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal CAS allows Authentication Bypass. This… |
+| 2026-12-04 23:16:52 | [CVE-2026-142409](https://nvd.nist.gov/vuln/detail/CVE-2026-142409) |  |  | Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal CAS allows Functionality Bypass. This… |
+| 2026-12-04 23:16:52 | [CVE-2026-142410](https://nvd.nist.gov/vuln/detail/CVE-2026-142410) |  |  | Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal CAS allows Authentication Bypass. This… |
+| 2026-12-04 23:16:53 | [CVE-2026-142411](https://nvd.nist.gov/vuln/detail/CVE-2026-142411) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal Coffee all… |
+| 2026-12-04 23:16:53 | [CVE-2026-142412](https://nvd.nist.gov/vuln/detail/CVE-2026-142412) |  |  | Cross-Site Request Forgery (CSRF) vulnerability in Drupal CSV Importer allows Cross Site Request Forgery. This issue af… |
+| 2026-12-04 23:16:53 | [CVE-2026-142413](https://nvd.nist.gov/vuln/detail/CVE-2026-142413) |  |  | Incorrect Permission Assignment for Critical Resource vulnerability in Drupal Database Export UI allows Exploiting Inco… |
+| 2026-12-04 23:16:53 | [CVE-2026-142414](https://nvd.nist.gov/vuln/detail/CVE-2026-142414) |  |  | Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal DiBa Integration allows Authentication… |
+| 2026-12-04 23:16:53 | [CVE-2026-142415](https://nvd.nist.gov/vuln/detail/CVE-2026-142415) |  |  | Incorrect Authorization vulnerability in Drupal Entity Access by Role Field allows Forceful Browsing. This issue affect… |
+| 2026-12-04 23:16:53 | [CVE-2026-142416](https://nvd.nist.gov/vuln/detail/CVE-2026-142416) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal File Downl… |
+| 2026-12-04 23:16:53 | [CVE-2026-142417](https://nvd.nist.gov/vuln/detail/CVE-2026-142417) |  |  | Improper Handling of Case Sensitivity vulnerability in Drupal ID4me allows Privilege Escalation. This issue affects ID4… |
+| 2026-12-04 23:16:53 | [CVE-2026-142418](https://nvd.nist.gov/vuln/detail/CVE-2026-142418) |  |  | Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal Two Factor Authentication - TFA / Pass… |
+| 2026-12-04 23:16:53 | [CVE-2026-142419](https://nvd.nist.gov/vuln/detail/CVE-2026-142419) |  |  | Missing Authentication for Critical Function vulnerability in Drupal Monitoring Endpoint allows Exploiting Incorrectly… |
+| 2026-12-04 23:16:54 | [CVE-2026-142420](https://nvd.nist.gov/vuln/detail/CVE-2026-142420) |  |  | Authentication Bypass Using an Alternate Path or Channel vulnerability in Drupal OpenID Connect Client allows Authentic… |
+| 2026-12-04 23:16:54 | [CVE-2026-142421](https://nvd.nist.gov/vuln/detail/CVE-2026-142421) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal Search and… |
+| 2026-12-04 23:16:54 | [CVE-2026-142422](https://nvd.nist.gov/vuln/detail/CVE-2026-142422) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal Section Li… |
+| 2026-12-04 23:16:54 | [CVE-2026-142423](https://nvd.nist.gov/vuln/detail/CVE-2026-142423) |  |  | Missing Authorization vulnerability in Drupal Translation Management Tool allows Forceful Browsing. This issue affects… |
+| 2026-12-04 23:16:54 | [CVE-2026-142424](https://nvd.nist.gov/vuln/detail/CVE-2026-142424) |  |  | Observable Timing Discrepancy vulnerability in Drupal Webhook Receiver allows Brute Force. This issue affects Webhook R… |
+| 2026-12-04 23:16:54 | [CVE-2026-142425](https://nvd.nist.gov/vuln/detail/CVE-2026-142425) |  |  | Vulnerability in Drupal Commerce KBC Paypage. This issue affects Commerce KBC Paypage versions: 7.x. |
+| 2026-12-04 23:16:54 | [CVE-2026-142426](https://nvd.nist.gov/vuln/detail/CVE-2026-142426) |  |  | Incorrect Authorization vulnerability in Drupal Allowed Formats allows Forceful Browsing. This issue affects Allowed Fo… |
+| 2026-12-04 23:16:54 | [CVE-2026-142427](https://nvd.nist.gov/vuln/detail/CVE-2026-142427) |  |  | Improper Validation of Specified Quantity in Input vulnerability in Drupal Direct Checkout by URL allows Manipulating U… |
+| 2026-12-04 23:16:54 | [CVE-2026-142428](https://nvd.nist.gov/vuln/detail/CVE-2026-142428) |  |  | Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection')… |
+| 2026-12-04 23:16:55 | [CVE-2026-142429](https://nvd.nist.gov/vuln/detail/CVE-2026-142429) |  |  | Improper Verification of Cryptographic Signature vulnerability in Drupal Protected Download allows Signature Spoof. Thi… |
+| 2026-12-04 23:16:55 | [CVE-2026-142430](https://nvd.nist.gov/vuln/detail/CVE-2026-142430) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal Redirect B… |
+| 2026-12-04 23:16:55 | [CVE-2026-142431](https://nvd.nist.gov/vuln/detail/CVE-2026-142431) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal Single dir… |
+| 2026-12-04 23:16:55 | [CVE-2026-142432](https://nvd.nist.gov/vuln/detail/CVE-2026-142432) |  |  | Improper Verification of Cryptographic Signature vulnerability in Drupal Skribble Digital Signatur Integration allows S… |
+| 2026-12-04 23:16:55 | [CVE-2026-142433](https://nvd.nist.gov/vuln/detail/CVE-2026-142433) |  |  | Incorrect Authorization vulnerability in Drupal Access Filter allows Forceful Browsing. This issue affects Access Filte… |
+| 2026-12-04 23:16:55 | [CVE-2026-142434](https://nvd.nist.gov/vuln/detail/CVE-2026-142434) |  |  | Incorrect Authorization vulnerability in Drupal Simple password policy allows Forceful Browsing. This issue affects Sim… |
+| 2026-12-04 23:16:55 | [CVE-2026-142435](https://nvd.nist.gov/vuln/detail/CVE-2026-142435) |  |  | Improper Neutralization of Input During Web Page Generation ("Cross-site Scripting") vulnerability in Drupal Geofield M… |
+| 2026-12-04 23:16:55 | [CVE-2026-142436](https://nvd.nist.gov/vuln/detail/CVE-2026-142436) |  |  | Improper Verification of Cryptographic Signature vulnerability in Drupal Commerce Checkout URL allows Signature Spoof.… |
+| 2026-12-04 23:16:56 | [CVE-2026-142517](https://nvd.nist.gov/vuln/detail/CVE-2026-142517) |  |  | Incorrect Authorization vulnerability in Drupal AI Content Translator allows Forceful Browsing. This issue affects AI C… |
+| 2026-12-04 23:16:56 | [CVE-2026-142519](https://nvd.nist.gov/vuln/detail/CVE-2026-142519) |  |  | Incorrect Authorization vulnerability in Drupal Login History allows Forceful Browsing. This issue affects Login Histor… |
+| 2026-12-04 23:16:57 | [CVE-2026-144891](https://nvd.nist.gov/vuln/detail/CVE-2026-144891) | Medium | 5.3 | A vulnerability has been found in vgmstream up to r2117. This affects the function acb_cat of the file src/meta/acb.c.… |
+| 2026-12-04 23:16:57 | [CVE-2026-144892](https://nvd.nist.gov/vuln/detail/CVE-2026-144892) | Medium | 5.3 | A vulnerability was found in vgmstream up to r2117. This vulnerability affects the function v_strcat of the file src/me… |
+| 2026-12-04 23:16:57 | [CVE-2026-144893](https://nvd.nist.gov/vuln/detail/CVE-2026-144893) | Medium | 5.3 | A vulnerability was determined in vgmstream up to r2117. This issue affects the function get_falcom_looping of the file… |
+| 2026-12-04 23:16:57 | [CVE-2026-16509](https://nvd.nist.gov/vuln/detail/CVE-2026-16509) |  |  | Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. |
+| 2026-12-04 23:16:59 | [CVE-2026-87066](https://nvd.nist.gov/vuln/detail/CVE-2026-87066) | Medium | 6.8 | Potential local privilege escalation vulnerabilities have been identified in the Fortemedia APO Control Service include… |
 
 ## Data source
 
