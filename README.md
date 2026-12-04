@@ -9,24 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 10:18 UTC
+## Latest list — 2026-12-04 11:18 UTC
 
-New CVEs published between 2026-12-04 09:19 UTC and 2026-12-04 10:18 UTC.
+New CVEs published between 2026-12-04 10:18 UTC and 2026-12-04 11:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-04T10-18-34-520949Z.csv)
+[Full CSV](data/new-cves-2026-12-04T11-18-55-428108Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-04 10:17:04 | [CVE-2026-81137](https://nvd.nist.gov/vuln/detail/CVE-2026-81137) | High | 8.4 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Server-Side Request Forgery (SS… |
-| 2026-12-04 10:17:05 | [CVE-2026-81138](https://nvd.nist.gov/vuln/detail/CVE-2026-81138) | High | 7.8 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Spe… |
-| 2026-12-04 10:17:05 | [CVE-2026-81139](https://nvd.nist.gov/vuln/detail/CVE-2026-81139) | High | 7.1 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Limitation of a Pathn… |
-| 2026-12-04 10:17:05 | [CVE-2026-81140](https://nvd.nist.gov/vuln/detail/CVE-2026-81140) | Low | 3.3 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Buffer Over-read vulnerability.… |
-| 2026-12-04 10:17:05 | [CVE-2026-81141](https://nvd.nist.gov/vuln/detail/CVE-2026-81141) | Medium | 6.1 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Neutralization of Spe… |
-| 2026-12-04 10:17:05 | [CVE-2026-81142](https://nvd.nist.gov/vuln/detail/CVE-2026-81142) | Medium | 5.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Cryptographic… |
-| 2026-12-04 10:17:06 | [CVE-2026-81143](https://nvd.nist.gov/vuln/detail/CVE-2026-81143) | High | 7.1 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Missing Authentication for Crit… |
-| 2026-12-04 10:17:06 | [CVE-2026-81144](https://nvd.nist.gov/vuln/detail/CVE-2026-81144) | Low | 2.2 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Encoding or Escaping… |
-| 2026-12-04 10:17:06 | [CVE-2026-81145](https://nvd.nist.gov/vuln/detail/CVE-2026-81145) | Medium | 5.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Cryptographic… |
-| 2026-12-04 10:17:06 | [CVE-2026-81146](https://nvd.nist.gov/vuln/detail/CVE-2026-81146) | Medium | 5.5 | Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Informa… |
+| 2026-12-04 11:17:15 | [CVE-2026-113585](https://nvd.nist.gov/vuln/detail/CVE-2026-113585) | Medium | 4.6 | proCertum SmartSign for Windows leaks NTLM credentials because it automatically dereferences untrusted external referen… |
+| 2026-12-04 11:17:17 | [CVE-2026-140849](https://nvd.nist.gov/vuln/detail/CVE-2026-140849) |  |  | Multiple malformed-packet handling vulnerabilities exist in a number of Nokia SR OS control-plane protocols (BGP-LS, BG… |
+| 2026-12-04 11:17:18 | [CVE-2026-141072](https://nvd.nist.gov/vuln/detail/CVE-2026-141072) |  |  | Rejected reason: Not a valid vulnerability. |
+| 2026-12-04 11:17:18 | [CVE-2026-141073](https://nvd.nist.gov/vuln/detail/CVE-2026-141073) |  |  | Rejected reason: Not a valid vulnerability. |
+| 2026-12-04 11:17:18 | [CVE-2026-144466](https://nvd.nist.gov/vuln/detail/CVE-2026-144466) | Medium | 5.3 | Dolibarr ERP CRM 21.0.0 before 24.0.0 contains an incorrect authorization vulnerability in Form::selectForFormsList() i… |
+| 2026-12-04 11:17:18 | [CVE-2026-144467](https://nvd.nist.gov/vuln/detail/CVE-2026-144467) | High | 8.6 | Dolibarr ERP CRM 6.0.0 before 24.0.0 contains an insecure direct object reference vulnerability in htdocs/user/bank.php… |
+| 2026-12-04 11:17:18 | [CVE-2026-144498](https://nvd.nist.gov/vuln/detail/CVE-2026-144498) | Low | 2.3 | Dolibarr ERP CRM 11.0.0 before 24.0.0 contains a stored cross-site scripting vulnerability in showDirectPublicLink() in… |
 
 ## Data source
 
