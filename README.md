@@ -9,18 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 07:21 UTC
+## Latest list — 2026-12-05 08:21 UTC
 
-New CVEs published between 2026-12-05 06:19 UTC and 2026-12-05 07:21 UTC.
+New CVEs published between 2026-12-05 07:21 UTC and 2026-12-05 08:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-05T07-21-44-90949Z.csv)
+[Full CSV](data/new-cves-2026-12-05T08-21-23-19889Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-05 07:17:30 | [CVE-2026-144910](https://nvd.nist.gov/vuln/detail/CVE-2026-144910) | Medium | 5.1 | A weakness has been identified in AIPentest CyberStrikeAI up to 1.8.2. Affected by this issue is the function DecideJev… |
-| 2026-12-05 07:17:31 | [CVE-2026-144911](https://nvd.nist.gov/vuln/detail/CVE-2026-144911) | Low | 2.1 | A security vulnerability has been detected in Bytedance DeerFlow 2.1.0/2.2.0. This affects the function safe_app_config… |
-| 2026-12-05 07:17:32 | [CVE-2026-144912](https://nvd.nist.gov/vuln/detail/CVE-2026-144912) | Medium | 5.5 | A vulnerability was detected in SourceCodester Online Clothing Store 1.0. This vulnerability affects unknown code of th… |
-| 2026-12-05 07:17:32 | [CVE-2026-144913](https://nvd.nist.gov/vuln/detail/CVE-2026-144913) | Low | 2.1 | A flaw has been found in Youzan ZanProxy 5.0/5.1.0. This issue affects the function init of the file src/core/manager/c… |
+| 2026-12-05 08:16:49 | [CVE-2026-137271](https://nvd.nist.gov/vuln/detail/CVE-2026-137271) | Medium | 6.5 | The NEX-Forms – Ultimate WordPress Form Builder plugin for WordPress is vulnerable to SQL Injection via the 'search_par… |
+| 2026-12-05 08:16:49 | [CVE-2026-144035](https://nvd.nist.gov/vuln/detail/CVE-2026-144035) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in A.H.C. Waasdorp S… |
 
 ## Data source
 
