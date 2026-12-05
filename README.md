@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 17:20 UTC
+## Latest list — 2026-12-05 18:19 UTC
 
-New CVEs published between 2026-12-05 16:19 UTC and 2026-12-05 17:20 UTC.
+New CVEs published between 2026-12-05 17:20 UTC and 2026-12-05 18:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-05T17-20-28-127361Z.csv)
+[Full CSV](data/new-cves-2026-12-05T18-19-01-106614Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-05 17:17:25 | [CVE-2026-144991](https://nvd.nist.gov/vuln/detail/CVE-2026-144991) | High | 8.6 | A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in… |
-| 2026-12-05 17:17:25 | [CVE-2026-144993](https://nvd.nist.gov/vuln/detail/CVE-2026-144993) | High | 8.6 | A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the functi… |
+| 2026-12-05 18:17:13 | [CVE-2026-144994](https://nvd.nist.gov/vuln/detail/CVE-2026-144994) | Critical | 9.3 | A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown… |
+| 2026-12-05 18:17:14 | [CVE-2026-145098](https://nvd.nist.gov/vuln/detail/CVE-2026-145098) | Low | 2.1 | A vulnerability was detected in itsourcecode Restaurant Management System 1.0. This issue affects some unknown processi… |
 
 ## Data source
 
