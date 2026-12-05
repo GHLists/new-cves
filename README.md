@@ -9,16 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 18:19 UTC
+## Latest list — 2026-12-05 23:19 UTC
 
-New CVEs published between 2026-12-05 17:20 UTC and 2026-12-05 18:19 UTC.
+New CVEs published between 2026-12-05 22:19 UTC and 2026-12-05 23:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-05T18-19-01-106614Z.csv)
+[Full CSV](data/new-cves-2026-12-05T23-19-26-954926Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-05 18:17:13 | [CVE-2026-144994](https://nvd.nist.gov/vuln/detail/CVE-2026-144994) | Critical | 9.3 | A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown… |
-| 2026-12-05 18:17:14 | [CVE-2026-145098](https://nvd.nist.gov/vuln/detail/CVE-2026-145098) | Low | 2.1 | A vulnerability was detected in itsourcecode Restaurant Management System 1.0. This issue affects some unknown processi… |
+| 2026-12-05 23:18:27 | [CVE-2026-107442](https://nvd.nist.gov/vuln/detail/CVE-2026-107442) |  |  | Crypt::OpenPGP versions before 1.22 for Perl allow memory exhaustion via unbounded inflation of compressed data packets… |
+| 2026-12-05 23:18:30 | [CVE-2026-125429](https://nvd.nist.gov/vuln/detail/CVE-2026-125429) |  |  | Crypt::OpenPGP versions before 1.22 for Perl accept any signature type as a document signature in verify. The signature… |
+| 2026-12-05 23:18:32 | [CVE-2026-134622](https://nvd.nist.gov/vuln/detail/CVE-2026-134622) |  |  | Crypt::OpenPGP versions before 1.22 for Perl let a key with a colliding short key ID stand in for the intended key in e… |
+| 2026-12-05 23:18:32 | [CVE-2026-134727](https://nvd.nist.gov/vuln/detail/CVE-2026-134727) |  |  | Crypt::OpenPGP versions before 1.22 for Perl decrypt messages that carry no modification detection code, so changes an… |
+| 2026-12-05 23:18:32 | [CVE-2026-134728](https://nvd.nist.gov/vuln/detail/CVE-2026-134728) |  |  | Crypt::OpenPGP versions before 1.22 for Perl use a subkey without checking its binding signature, so a signature by a s… |
 
 ## Data source
 
