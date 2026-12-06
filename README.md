@@ -9,22 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 06:21 UTC
+## Latest list — 2026-12-06 09:19 UTC
 
-New CVEs published between 2026-12-06 05:22 UTC and 2026-12-06 06:21 UTC.
+New CVEs published between 2026-12-06 08:20 UTC and 2026-12-06 09:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-06T06-21-27-658331Z.csv)
+[Full CSV](data/new-cves-2026-12-06T09-19-30-448902Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-06 06:17:13 | [CVE-2026-104640](https://nvd.nist.gov/vuln/detail/CVE-2026-104640) |  |  | The Gutenberg Block Editor Toolkit WordPress plugin through 1.40.6 does not validate a user-supplied URL before using i… |
-| 2026-12-06 06:17:14 | [CVE-2026-111968](https://nvd.nist.gov/vuln/detail/CVE-2026-111968) |  |  | The Mail Subscribe List WordPress plugin through 2.1.10 does not perform CSRF checks when updating its widget configura… |
-| 2026-12-06 06:17:14 | [CVE-2026-118419](https://nvd.nist.gov/vuln/detail/CVE-2026-118419) |  |  | The WP Directory Kit WordPress plugin before 1.6.5 does not restrict the URL scheme of its Elementor button widgets' li… |
-| 2026-12-06 06:17:15 | [CVE-2026-119041](https://nvd.nist.gov/vuln/detail/CVE-2026-119041) |  |  | The WP Crowdfunding WordPress plugin through 2.2.2 does not verify that a requested user profile is intended to be publ… |
-| 2026-12-06 06:17:15 | [CVE-2026-128903](https://nvd.nist.gov/vuln/detail/CVE-2026-128903) |  |  | The Social News Center WordPress plugin through 0.0.8 does not have authorisation and CSRF checks when saving its Insta… |
-| 2026-12-06 06:17:15 | [CVE-2026-132060](https://nvd.nist.gov/vuln/detail/CVE-2026-132060) |  |  | The Webcomic WordPress plugin through 5.0.8 does not restrict the post statuses that can be requested through one of it… |
-| 2026-12-06 06:17:15 | [CVE-2026-132067](https://nvd.nist.gov/vuln/detail/CVE-2026-132067) |  |  | The Amazon Product in a Post Plugin WordPress plugin through 5.2.2 does not check authorisation or a nonce before delet… |
-| 2026-12-06 06:17:15 | [CVE-2026-13141](https://nvd.nist.gov/vuln/detail/CVE-2026-13141) |  |  | The Hostinger Tools WordPress plugin before 3.0.70 does not exclude a cloud authentication configuration file from its… |
+| 2026-12-06 09:18:36 | [CVE-2026-136104](https://nvd.nist.gov/vuln/detail/CVE-2026-136104) | High | 8.8 | Deserialization of Untrusted Data vulnerability in ServMask, Inc All-in-One WP Migration all-in-one-wp-migration allows… |
+| 2026-12-06 09:18:37 | [CVE-2026-145738](https://nvd.nist.gov/vuln/detail/CVE-2026-145738) | Medium | 5.2 | The cweagans composer-patches (aka Composer Patches) plugin 2.0.0 for Composer allows local users to gain privileges by… |
+| 2026-12-06 09:18:37 | [CVE-2026-145754](https://nvd.nist.gov/vuln/detail/CVE-2026-145754) | Medium | 5.3 | less before 713 mishandles escape sequences. less -R is intended to filter escape sequences so that only safe or allow-… |
+| 2026-12-06 09:18:37 | [CVE-2026-145755](https://nvd.nist.gov/vuln/detail/CVE-2026-145755) | Critical | 9.1 | The OpenSAML C++ library before 3.3.2, as used by the Shibboleth Service Provider (e.g., before 3.6.1 on Windows), comb… |
 
 ## Data source
 
