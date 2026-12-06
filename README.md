@@ -9,19 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 23:19 UTC
+## Latest list — 2026-12-06 00:22 UTC
 
-New CVEs published between 2026-12-05 22:19 UTC and 2026-12-05 23:19 UTC.
+New CVEs published between 2026-12-05 23:19 UTC and 2026-12-06 00:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-05T23-19-26-954926Z.csv)
+[Full CSV](data/new-cves-2026-12-06T00-22-22-517229Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-05 23:18:27 | [CVE-2026-107442](https://nvd.nist.gov/vuln/detail/CVE-2026-107442) |  |  | Crypt::OpenPGP versions before 1.22 for Perl allow memory exhaustion via unbounded inflation of compressed data packets… |
-| 2026-12-05 23:18:30 | [CVE-2026-125429](https://nvd.nist.gov/vuln/detail/CVE-2026-125429) |  |  | Crypt::OpenPGP versions before 1.22 for Perl accept any signature type as a document signature in verify. The signature… |
-| 2026-12-05 23:18:32 | [CVE-2026-134622](https://nvd.nist.gov/vuln/detail/CVE-2026-134622) |  |  | Crypt::OpenPGP versions before 1.22 for Perl let a key with a colliding short key ID stand in for the intended key in e… |
-| 2026-12-05 23:18:32 | [CVE-2026-134727](https://nvd.nist.gov/vuln/detail/CVE-2026-134727) |  |  | Crypt::OpenPGP versions before 1.22 for Perl decrypt messages that carry no modification detection code, so changes an… |
-| 2026-12-05 23:18:32 | [CVE-2026-134728](https://nvd.nist.gov/vuln/detail/CVE-2026-134728) |  |  | Crypt::OpenPGP versions before 1.22 for Perl use a subkey without checking its binding signature, so a signature by a s… |
+| 2026-12-06 00:17:23 | [CVE-2026-134725](https://nvd.nist.gov/vuln/detail/CVE-2026-134725) |  |  | Crypt::OpenPGP versions before 1.22 for Perl die on malformed messages in verify and decrypt instead of returning an er… |
+| 2026-12-06 00:17:24 | [CVE-2026-134729](https://nvd.nist.gov/vuln/detail/CVE-2026-134729) |  |  | Crypt::OpenPGP versions before 1.22 for Perl accept a signature over text to which trailing whitespace has been added,… |
+| 2026-12-06 00:17:24 | [CVE-2026-134760](https://nvd.nist.gov/vuln/detail/CVE-2026-134760) |  |  | Crypt::OpenPGP versions before 1.22 for Perl report a valid signature for data the signer did not sign when the input t… |
+| 2026-12-06 00:17:24 | [CVE-2026-134869](https://nvd.nist.gov/vuln/detail/CVE-2026-134869) |  |  | Crypt::OpenPGP versions before 1.22 for Perl exit pgplet --decrypt with status 0 and no warning when the signature on a… |
+| 2026-12-06 00:17:24 | [CVE-2026-137701](https://nvd.nist.gov/vuln/detail/CVE-2026-137701) |  |  | Crypt::OpenPGP versions before 1.22 for Perl report a user ID as the signer without checking its self-certification, so… |
 
 ## Data source
 
