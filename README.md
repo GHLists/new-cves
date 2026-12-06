@@ -9,28 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 15:20 UTC
+## Latest list — 2026-12-06 16:22 UTC
 
-New CVEs published between 2026-12-06 14:20 UTC and 2026-12-06 15:20 UTC.
+New CVEs published between 2026-12-06 15:20 UTC and 2026-12-06 16:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-06T15-20-21-677072Z.csv)
+[Full CSV](data/new-cves-2026-12-06T16-22-02-993862Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-06 15:16:42 | [CVE-2026-145604](https://nvd.nist.gov/vuln/detail/CVE-2026-145604) | High | 7.1 | Builderz Labs Mission Control 2.1.0 before 2.4.0 contains an authorization bypass vulnerability that allows agent API k… |
-| 2026-12-06 15:16:42 | [CVE-2026-145649](https://nvd.nist.gov/vuln/detail/CVE-2026-145649) | Critical | 9.1 | JeecgBoot before 3.9.6 fails to limit verification attempts for the 6-digit SMS code in the anonymous password-reset fl… |
-| 2026-12-06 15:16:43 | [CVE-2026-145669](https://nvd.nist.gov/vuln/detail/CVE-2026-145669) | High | 8.6 | JeecgBoot before 3.9.6 contains a missing authorization vulnerability in OnlineBaseExtAPIController that allows low-pri… |
-| 2026-12-06 15:16:43 | [CVE-2026-145670](https://nvd.nist.gov/vuln/detail/CVE-2026-145670) | Medium | 5.1 | MediaMTX 0.23.0 before 1.21.4 contains a credential disclosure vulnerability that allows callers with Control API acces… |
-| 2026-12-06 15:16:44 | [CVE-2026-145677](https://nvd.nist.gov/vuln/detail/CVE-2026-145677) | Medium | 5.3 | CodeIgniter4 4.0.0 through 4.7.6 contains a cross-site scripting vulnerability in anchor(), anchor_popup() and mailto()… |
-| 2026-12-06 15:16:44 | [CVE-2026-145796](https://nvd.nist.gov/vuln/detail/CVE-2026-145796) | High | 8.5 | Lcapy through 1.26 contains a code injection vulnerability that allows attackers to execute Python code by supplying cr… |
-| 2026-12-06 15:16:44 | [CVE-2026-145797](https://nvd.nist.gov/vuln/detail/CVE-2026-145797) | High | 8.6 | Pi-hole FTL 6.8 with Pi-hole Core before 6.6 contains an SQL injection vulnerability that allows authenticated admins t… |
-| 2026-12-06 15:16:44 | [CVE-2026-145798](https://nvd.nist.gov/vuln/detail/CVE-2026-145798) | Medium | 6.8 | DjVuLibre through 3.5.30.1 contains an uncontrolled recursion vulnerability in DjVuDocument::process_threqs() that allo… |
-| 2026-12-06 15:16:45 | [CVE-2026-145799](https://nvd.nist.gov/vuln/detail/CVE-2026-145799) | Medium | 6.8 | DjVuLibre through 3.5.30.1 contains an infinite loop vulnerability in DjVuMessageLite::InsertArg() that allows attacker… |
-| 2026-12-06 15:16:45 | [CVE-2026-145800](https://nvd.nist.gov/vuln/detail/CVE-2026-145800) | High | 8.2 | gensio 2.8.15 and 3.0.0 through 3.0.4 contain a heap buffer overflow vulnerability in the msgdelim filter in lib/gensio… |
-| 2026-12-06 15:16:45 | [CVE-2026-145801](https://nvd.nist.gov/vuln/detail/CVE-2026-145801) | High | 8.8 | gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 contains an integer underflow vulnerability in lib/gensio_mux.c that… |
-| 2026-12-06 15:16:45 | [CVE-2026-145802](https://nvd.nist.gov/vuln/detail/CVE-2026-145802) | Low | 2.3 | Repowise 0.57.0 through 0.63.0 contains a missing object-level authorization check in get_page() that allows repository… |
-| 2026-12-06 15:16:45 | [CVE-2026-145803](https://nvd.nist.gov/vuln/detail/CVE-2026-145803) | High | 7.6 | ACF Frontend Admin 3.30.2 before 3.30.6 contains a missing authorization vulnerability in the add_user branch of main/f… |
-| 2026-12-06 15:16:46 | [CVE-2026-145804](https://nvd.nist.gov/vuln/detail/CVE-2026-145804) | Medium | 5.3 | Itthinx Affiliates WordPress plugin before 7.2.0 contains a cross-site request forgery vulnerability in Affiliates_Tota… |
+| 2026-12-06 16:17:53 | [CVE-2026-107467](https://nvd.nist.gov/vuln/detail/CVE-2026-107467) | Medium | 6.3 | The Bluetooth Mesh Firmware Distribution Server handles Receivers Get in handle_receivers_get() (subsys/bluetooth/mesh/… |
+| 2026-12-06 16:17:53 | [CVE-2026-107468](https://nvd.nist.gov/vuln/detail/CVE-2026-107468) | Medium | 4.8 | The RFC 6528 initial sequence number (ISN) generator in the Zephyr TCP stack (subsys/net/ip/tcp.c, tcpv4_init_isn() / t… |
+| 2026-12-06 16:17:53 | [CVE-2026-107469](https://nvd.nist.gov/vuln/detail/CVE-2026-107469) | High | 7.2 | The LwM2M client in subsys/net/lib/lwm2m enforces authorization in handle_request() only against the path in the CoAP r… |
+| 2026-12-06 16:17:53 | [CVE-2026-107470](https://nvd.nist.gov/vuln/detail/CVE-2026-107470) | Medium | 6.5 | The WINC1500 Wi-Fi offload driver (drivers/wifi/winc1500/wifi_winc1500.c) keeps per-socket state in w1500_data.socket_d… |
+| 2026-12-06 16:17:55 | [CVE-2026-93466](https://nvd.nist.gov/vuln/detail/CVE-2026-93466) | High | 7.8 | The BBRAM system call verifiers z_vrfy_bbram_read() and z_vrfy_bbram_write() in drivers/bbram/bbram_handlers.c validate… |
 
 ## Data source
 
