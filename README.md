@@ -9,15 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 23:19 UTC
+## Latest list — 2026-12-07 00:20 UTC
 
-New CVEs published between 2026-12-06 22:19 UTC and 2026-12-06 23:19 UTC.
+New CVEs published between 2026-12-06 23:19 UTC and 2026-12-07 00:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-06T23-19-02-082621Z.csv)
+[Full CSV](data/new-cves-2026-12-07T00-20-21-937492Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-06 23:17:02 | [CVE-2026-145762](https://nvd.nist.gov/vuln/detail/CVE-2026-145762) | Medium | 6.9 | A vulnerability was found in Brainstorm Force SureMembers Plugin up to 1.4.1 on WordPress. Affected by this issue is th… |
+| 2026-12-07 00:18:33 | [CVE-2026-144700](https://nvd.nist.gov/vuln/detail/CVE-2026-144700) | High | 8.3 | In affected versions of Octopus Server, insufficient validation of login usernames when Active Directory authentication… |
+| 2026-12-07 00:18:33 | [CVE-2026-145763](https://nvd.nist.gov/vuln/detail/CVE-2026-145763) | Low | 2.1 | A vulnerability was determined in osTicket up to 1.17.8/1.18.4. This affects the function CsvExporter::escape of the fi… |
+| 2026-12-07 00:18:34 | [CVE-2026-145766](https://nvd.nist.gov/vuln/detail/CVE-2026-145766) | Low | 2.1 | A flaw has been found in jobic10 student-management-using-django up to 066dcaeffc52fe52e9279d93e2a00c15909544ae. This i… |
+| 2026-12-07 00:18:34 | [CVE-2026-145767](https://nvd.nist.gov/vuln/detail/CVE-2026-145767) | Critical | 9.3 | A vulnerability has been found in Edimax BR-6288ACL 1.12. Impacted is the function formAccept of the file /goform/formA… |
+| 2026-12-07 00:18:34 | [CVE-2026-145768](https://nvd.nist.gov/vuln/detail/CVE-2026-145768) | Critical | 9.3 | A vulnerability was found in Edimax BR-6288ACL 1.12. The affected element is an unknown function of the file /goform/fo… |
 
 ## Data source
 
