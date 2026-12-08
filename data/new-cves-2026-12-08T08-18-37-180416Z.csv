@@ -1,0 +1,2 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-08T08:16:54.71Z,CVE-2026-144145,MEDIUM,5.3,Deferred,CWE-862,1,Missing Authorization vulnerability in Castos Seriously Simple Podcasting seriously-simple-podcasting allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Seriously Simple Podcasting: from n/a before 3.18.0.
