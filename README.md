@@ -9,62 +9,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 06:20 UTC
+## Latest list — 2026-12-08 07:18 UTC
 
-New CVEs published between 2026-12-08 05:20 UTC and 2026-12-08 06:20 UTC.
+New CVEs published between 2026-12-08 06:20 UTC and 2026-12-08 07:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-08T06-20-51-001303Z.csv)
+[Full CSV](data/new-cves-2026-12-08T07-18-32-985882Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-08 06:17:39 | [CVE-2026-106636](https://nvd.nist.gov/vuln/detail/CVE-2026-106636) | High | 8.1 | Heap-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Server Version 10: from 10-00 before 10-12-… |
-| 2026-12-08 06:17:40 | [CVE-2026-106637](https://nvd.nist.gov/vuln/detail/CVE-2026-106637) | High | 8.1 | Stack-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Server Version 10: from 10-00 before 10-12… |
-| 2026-12-08 06:17:40 | [CVE-2026-106638](https://nvd.nist.gov/vuln/detail/CVE-2026-106638) | High | 8.1 | Heap-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Server Version 10: from 10-00 before 10-12-… |
-| 2026-12-08 06:17:40 | [CVE-2026-107473](https://nvd.nist.gov/vuln/detail/CVE-2026-107473) | Critical | 9.9 | Server-Side Request Forgery Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integrated Management 2 - Ma… |
-| 2026-12-08 06:17:40 | [CVE-2026-107475](https://nvd.nist.gov/vuln/detail/CVE-2026-107475) | Critical | 9.6 | URL Redirection to Untrusted Site Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integrated Management… |
-| 2026-12-08 06:17:40 | [CVE-2026-109865](https://nvd.nist.gov/vuln/detail/CVE-2026-109865) | Critical | 9.3 | Cross-Site Request Forgery Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integrated Management 2 - Man… |
-| 2026-12-08 06:17:41 | [CVE-2026-115310](https://nvd.nist.gov/vuln/detail/CVE-2026-115310) | High | 7.8 | Heap-based Buffer Overflow Vulnerability in JP1/Base. This issue affects JP1/Base: from 11-00 before 12-50-71. |
-| 2026-12-08 06:17:41 | [CVE-2026-115311](https://nvd.nist.gov/vuln/detail/CVE-2026-115311) | High | 7.8 | Out-of-bounds Write Vulnerability in JP1 Products. This issue affects JP1/Integrated Management 3 - Manager: from 13-00… |
-| 2026-12-08 06:17:41 | [CVE-2026-115312](https://nvd.nist.gov/vuln/detail/CVE-2026-115312) | High | 7.8 | Improper Restriction of Communication Channel to Intended Endpoints Vulnerability in JP1 Products. This issue affects J… |
-| 2026-12-08 06:17:41 | [CVE-2026-115313](https://nvd.nist.gov/vuln/detail/CVE-2026-115313) | High | 7.3 | Incorrect Permission Assignment for Critical Resource Vulnerability in JP1 Products. This issue affects JP1/Integrated… |
-| 2026-12-08 06:17:41 | [CVE-2026-115659](https://nvd.nist.gov/vuln/detail/CVE-2026-115659) | Critical | 9.4 | Stack-based Buffer Overflow Vulnerability in JP1/Automatic Job Management System 3. This issue affects JP1/Automatic Jo… |
-| 2026-12-08 06:17:42 | [CVE-2026-129565](https://nvd.nist.gov/vuln/detail/CVE-2026-129565) | Critical | 9.8 | Out-of-bounds Write Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Mana… |
-| 2026-12-08 06:17:42 | [CVE-2026-129572](https://nvd.nist.gov/vuln/detail/CVE-2026-129572) | Critical | 9.8 | SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: f… |
-| 2026-12-08 06:17:42 | [CVE-2026-129573](https://nvd.nist.gov/vuln/detail/CVE-2026-129573) | Critical | 9.1 | SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: f… |
-| 2026-12-08 06:17:42 | [CVE-2026-129574](https://nvd.nist.gov/vuln/detail/CVE-2026-129574) | High | 8.8 | Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management… |
-| 2026-12-08 06:17:42 | [CVE-2026-129575](https://nvd.nist.gov/vuln/detail/CVE-2026-129575) | High | 8.8 | Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management… |
-| 2026-12-08 06:17:42 | [CVE-2026-129576](https://nvd.nist.gov/vuln/detail/CVE-2026-129576) | High | 8.8 | Integer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager… |
-| 2026-12-08 06:17:43 | [CVE-2026-129577](https://nvd.nist.gov/vuln/detail/CVE-2026-129577) | High | 8.8 | Path Traversal Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… |
-| 2026-12-08 06:17:43 | [CVE-2026-129578](https://nvd.nist.gov/vuln/detail/CVE-2026-129578) | High | 8.8 | Path Traversal Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… |
-| 2026-12-08 06:17:43 | [CVE-2026-129579](https://nvd.nist.gov/vuln/detail/CVE-2026-129579) | High | 8.8 | Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - M… |
-| 2026-12-08 06:17:43 | [CVE-2026-129580](https://nvd.nist.gov/vuln/detail/CVE-2026-129580) | High | 8.8 | Out-of-bounds Write Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Mana… |
-| 2026-12-08 06:17:43 | [CVE-2026-129581](https://nvd.nist.gov/vuln/detail/CVE-2026-129581) | High | 8.8 | Out-of-bounds Write Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Mana… |
-| 2026-12-08 06:17:43 | [CVE-2026-129582](https://nvd.nist.gov/vuln/detail/CVE-2026-129582) | High | 8.6 | SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: f… |
-| 2026-12-08 06:17:43 | [CVE-2026-129583](https://nvd.nist.gov/vuln/detail/CVE-2026-129583) | High | 8.2 | Path Traversal Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… |
-| 2026-12-08 06:17:44 | [CVE-2026-129584](https://nvd.nist.gov/vuln/detail/CVE-2026-129584) | High | 8.2 | SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: f… |
-| 2026-12-08 06:17:44 | [CVE-2026-129585](https://nvd.nist.gov/vuln/detail/CVE-2026-129585) | High | 8.1 | Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management… |
-| 2026-12-08 06:17:44 | [CVE-2026-129586](https://nvd.nist.gov/vuln/detail/CVE-2026-129586) | High | 8.1 | Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management… |
-| 2026-12-08 06:17:44 | [CVE-2026-129587](https://nvd.nist.gov/vuln/detail/CVE-2026-129587) | High | 8.1 | Heap-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2… |
-| 2026-12-08 06:17:44 | [CVE-2026-129588](https://nvd.nist.gov/vuln/detail/CVE-2026-129588) | High | 8.1 | Path Traversal Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… |
-| 2026-12-08 06:17:44 | [CVE-2026-129589](https://nvd.nist.gov/vuln/detail/CVE-2026-129589) | High | 8.1 | Path Traversal Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… |
-| 2026-12-08 06:17:45 | [CVE-2026-129590](https://nvd.nist.gov/vuln/detail/CVE-2026-129590) | High | 8.1 | Path Traversal Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… |
-| 2026-12-08 06:17:45 | [CVE-2026-129591](https://nvd.nist.gov/vuln/detail/CVE-2026-129591) | High | 8.1 | Path Traversal Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… |
-| 2026-12-08 06:17:45 | [CVE-2026-129592](https://nvd.nist.gov/vuln/detail/CVE-2026-129592) | High | 8.1 | Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - M… |
-| 2026-12-08 06:17:45 | [CVE-2026-129594](https://nvd.nist.gov/vuln/detail/CVE-2026-129594) | High | 8.1 | External Control of File Name or Path Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop M… |
-| 2026-12-08 06:17:45 | [CVE-2026-129596](https://nvd.nist.gov/vuln/detail/CVE-2026-129596) | High | 8.1 | SQL Injection Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager: f… |
-| 2026-12-08 06:17:45 | [CVE-2026-129597](https://nvd.nist.gov/vuln/detail/CVE-2026-129597) | High | 7.8 | Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - M… |
-| 2026-12-08 06:17:45 | [CVE-2026-129598](https://nvd.nist.gov/vuln/detail/CVE-2026-129598) | High | 7.7 | Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… |
-| 2026-12-08 06:17:46 | [CVE-2026-129599](https://nvd.nist.gov/vuln/detail/CVE-2026-129599) | High | 7.7 | Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management… |
-| 2026-12-08 06:17:46 | [CVE-2026-129600](https://nvd.nist.gov/vuln/detail/CVE-2026-129600) | High | 7.7 | Out-of-bounds Write Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Mana… |
-| 2026-12-08 06:17:46 | [CVE-2026-129601](https://nvd.nist.gov/vuln/detail/CVE-2026-129601) | High | 7.5 | Stack-based Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management… |
-| 2026-12-08 06:17:46 | [CVE-2026-129602](https://nvd.nist.gov/vuln/detail/CVE-2026-129602) | High | 7.5 | Path Traversal Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… |
-| 2026-12-08 06:17:46 | [CVE-2026-129603](https://nvd.nist.gov/vuln/detail/CVE-2026-129603) | High | 7.5 | Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - M… |
-| 2026-12-08 06:17:46 | [CVE-2026-129604](https://nvd.nist.gov/vuln/detail/CVE-2026-129604) | High | 7.5 | External Control of File Name or Path Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop M… |
-| 2026-12-08 06:17:47 | [CVE-2026-129605](https://nvd.nist.gov/vuln/detail/CVE-2026-129605) | High | 7.2 | Buffer Overflow Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - Manager:… |
-| 2026-12-08 06:17:47 | [CVE-2026-8277](https://nvd.nist.gov/vuln/detail/CVE-2026-8277) | Medium | 6.4 | The wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts (Premium) plugin for WordPress is vulnerable to… |
-| 2026-12-08 06:17:47 | [CVE-2026-8294](https://nvd.nist.gov/vuln/detail/CVE-2026-8294) | Medium | 5.3 | The wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts (Premium) plugin for WordPress is vulnerable to… |
-| 2026-12-08 06:17:47 | [CVE-2026-8322](https://nvd.nist.gov/vuln/detail/CVE-2026-8322) | High | 7.5 | The wpDataTables – WordPress Data Table, Dynamic Tables & Table Charts (Premium) plugin for WordPress is vulnerable to… |
-| 2026-12-08 06:17:47 | [CVE-2026-91182](https://nvd.nist.gov/vuln/detail/CVE-2026-91182) | Low | 3.3 | A flaw was found in open-cluster-management. An agent communicating via the gRPC broker can bypass authorization by man… |
+| 2026-12-08 07:17:32 | [CVE-2026-106639](https://nvd.nist.gov/vuln/detail/CVE-2026-106639) | High | 8.1 | Heap-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Developer's Suite Version 10: from 10-00 be… |
+| 2026-12-08 07:17:32 | [CVE-2026-106640](https://nvd.nist.gov/vuln/detail/CVE-2026-106640) | High | 8.1 | Stack-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Developer's Suite Version 10: from 10-00 b… |
+| 2026-12-08 07:17:33 | [CVE-2026-106641](https://nvd.nist.gov/vuln/detail/CVE-2026-106641) | High | 7.3 | Heap-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Server Version 10: from 10-00 before 10-12-… |
+| 2026-12-08 07:17:33 | [CVE-2026-106642](https://nvd.nist.gov/vuln/detail/CVE-2026-106642) | High | 7.3 | Stack-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Server Version 10: from 10-00 before 10-12… |
+| 2026-12-08 07:17:33 | [CVE-2026-106643](https://nvd.nist.gov/vuln/detail/CVE-2026-106643) | High | 8.8 | OS Command Injection Vulnerability in HiRDB. This issue affects HiRDB Server Version 10: from 10-00 before 10-12-01; Hi… |
+| 2026-12-08 07:17:34 | [CVE-2026-106644](https://nvd.nist.gov/vuln/detail/CVE-2026-106644) | High | 8.8 | Stack-based Buffer Overflow Vulnerability in HiRDB. This issue affects HiRDB Server Version 10: from 10-00 before 10-12… |
+| 2026-12-08 07:17:34 | [CVE-2026-107106](https://nvd.nist.gov/vuln/detail/CVE-2026-107106) | High | 7.3 | Incorrect Permission Assignment for Critical Resource Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integ… |
+| 2026-12-08 07:17:34 | [CVE-2026-107438](https://nvd.nist.gov/vuln/detail/CVE-2026-107438) | Critical | 9.8 | OS Command Injection Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and… |
+| 2026-12-08 07:17:35 | [CVE-2026-107439](https://nvd.nist.gov/vuln/detail/CVE-2026-107439) | Critical | 9.8 | Path Traversal Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and JP1/In… |
+| 2026-12-08 07:17:35 | [CVE-2026-107440](https://nvd.nist.gov/vuln/detail/CVE-2026-107440) | Critical | 9.1 | Path Traversal Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and JP1/In… |
+| 2026-12-08 07:17:35 | [CVE-2026-107476](https://nvd.nist.gov/vuln/detail/CVE-2026-107476) | High | 8.1 | SQL Injection Vulnerability in JP1/Integrated Management 3 - Manager. This issue affects JP1/Integrated Management 3 -… |
+| 2026-12-08 07:17:36 | [CVE-2026-107480](https://nvd.nist.gov/vuln/detail/CVE-2026-107480) | High | 8.8 | OS Command Injection Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integrated Management 2 - Manager.… |
+| 2026-12-08 07:17:36 | [CVE-2026-107481](https://nvd.nist.gov/vuln/detail/CVE-2026-107481) | High | 8.8 | Missing Authorization Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integrated Management 2 - Manager.… |
+| 2026-12-08 07:17:36 | [CVE-2026-107482](https://nvd.nist.gov/vuln/detail/CVE-2026-107482) | High | 7.5 | Authentication Bypass by Spoofing Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integrated Management… |
+| 2026-12-08 07:17:36 | [CVE-2026-107483](https://nvd.nist.gov/vuln/detail/CVE-2026-107483) | High | 8.8 | Incorrect Authorization Vulnerability in JP1/Integrated Management 3 - Manager and JP1/Integrated Management 2 - Manage… |
+| 2026-12-08 07:17:37 | [CVE-2026-110386](https://nvd.nist.gov/vuln/detail/CVE-2026-110386) | Critical | 9.8 | Heap-based Buffer Overflow Vulnerability in JP1/SNMP System Observer - Agent for Process. This issue affects JP1/SNMP S… |
+| 2026-12-08 07:17:37 | [CVE-2026-110387](https://nvd.nist.gov/vuln/detail/CVE-2026-110387) | Critical | 9.8 | Improper Validation of Specified Quantity in Input Vulnerability in JP1/File Transmission Server/FTP. This issue affect… |
+| 2026-12-08 07:17:37 | [CVE-2026-110388](https://nvd.nist.gov/vuln/detail/CVE-2026-110388) | Critical | 9.8 | Path Traversal Vulnerability in JP1/File Transmission Server/FTP. This issue affects JP1/File Transmission Server/FTP:… |
+| 2026-12-08 07:17:38 | [CVE-2026-110389](https://nvd.nist.gov/vuln/detail/CVE-2026-110389) | Critical | 9.8 | Stack-based Buffer Overflow Vulnerability in JP1/SNMP System Observer. This issue affects JP1/SNMP System Observer: fro… |
+| 2026-12-08 07:17:38 | [CVE-2026-120164](https://nvd.nist.gov/vuln/detail/CVE-2026-120164) | Critical | 10.0 | SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An una… |
+| 2026-12-08 07:17:38 | [CVE-2026-120973](https://nvd.nist.gov/vuln/detail/CVE-2026-120973) | Low | 3.2 | Potential application crash through a NULL pointer dereference vulnerability in the QNdefRecord class of the Qt NFC mod… |
+| 2026-12-08 07:17:39 | [CVE-2026-121788](https://nvd.nist.gov/vuln/detail/CVE-2026-121788) | High | 8.2 | OS Command Injection Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and… |
+| 2026-12-08 07:17:39 | [CVE-2026-121789](https://nvd.nist.gov/vuln/detail/CVE-2026-121789) | High | 7.6 | Missing Authorization Vulnerability in JP1/Integrated Management 3 - Manager, JP1/Integrated Management 2 - Manager and… |
+| 2026-12-08 07:17:39 | [CVE-2026-129608](https://nvd.nist.gov/vuln/detail/CVE-2026-129608) | Critical | 9.8 | Missing Authentication Vulnerability in JP1/IT Desktop Management 2. This issue affects JP1/IT Desktop Management 2 - M… |
 
 ## Data source
 
