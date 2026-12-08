@@ -1,0 +1,83 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-08T18:18:37.227Z,CVE-2026-102681,HIGH,7.5,Received,CWE-125; CWE-190,9,"eProsima Fast DDS is a C++ implementation of the DDS (Data Distribution Service) standard of the OMG (Object Management Group). In versions 3.6.2 and earlier, the advisory reports that the bounds check in QosPoliciesSerializer<PartitionQosPolicy>::read_content_from_cdr_message adds an attacker-cont…"
+2026-12-08T18:18:37.6Z,CVE-2026-103566,HIGH,8.2,Awaiting Analysis,CWE-121,1,Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:38.21Z,CVE-2026-105550,MEDIUM,4.7,Awaiting Analysis,CWE-416; CWE-822,1,Use after free in Windows Maps allows an authorized attacker to disclose information locally.
+2026-12-08T18:18:38.433Z,CVE-2026-105555,HIGH,7.0,Awaiting Analysis,CWE-125; CWE-191,1,Integer underflow (wrap or wraparound) in Windows Maps allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:38.68Z,CVE-2026-105576,MEDIUM,4.7,Awaiting Analysis,CWE-362,1,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows CNG Key Isolation Service allows an authorized attacker to disclose information locally.
+2026-12-08T18:18:38.923Z,CVE-2026-105730,HIGH,7.0,Awaiting Analysis,CWE-416,1,Use after free in Windows Subsystem for Linux allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:38Z,CVE-2026-105019,MEDIUM,6.5,Awaiting Analysis,CWE-822,1,Untrusted pointer dereference in Microsoft Windows Codecs Library allows an unauthorized attacker to disclose information over a network.
+2026-12-08T18:18:39.123Z,CVE-2026-109458,HIGH,7.0,Awaiting Analysis,CWE-125,1,Out-of-bounds read in Windows Parental Controls allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:39.327Z,CVE-2026-109470,CRITICAL,9.6,Awaiting Analysis,CWE-501,1,Trust boundary violation in Remote Desktop Client allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:18:39.513Z,CVE-2026-110173,MEDIUM,5.2,Awaiting Analysis,CWE-125,3,The EC host command framework's verify_rx() in subsys/mgmt/ec_host_cmd/ec_host_cmd_handler.c computed the expected request size rx_header->data_len + RX_HEADER_SIZE into a uint16_t. A host-supplied data_len of 0xFFF8-0xFFFF makes the size wrap to 0-7 bytes. The length check against rx->len then pas…
+2026-12-08T18:18:47.383Z,CVE-2026-116709,HIGH,7.5,Awaiting Analysis,CWE-416,1,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:47.62Z,CVE-2026-116711,HIGH,8.2,Awaiting Analysis,CWE-416,1,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:47.85Z,CVE-2026-116713,HIGH,7.2,Awaiting Analysis,CWE-476,1,Null pointer dereference in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:48.097Z,CVE-2026-118121,HIGH,7.5,Awaiting Analysis,CWE-416,1,Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:48.35Z,CVE-2026-118155,HIGH,8.8,Awaiting Analysis,CWE-863,1,Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.
+2026-12-08T18:18:48.563Z,CVE-2026-118158,CRITICAL,9.8,Awaiting Analysis,CWE-416,1,Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:18:48.77Z,CVE-2026-118281,HIGH,8.2,Awaiting Analysis,CWE-130,1,Improper handling of length parameter inconsistency in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:49.04Z,CVE-2026-118284,HIGH,7.5,Awaiting Analysis,CWE-416,1,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:50.413Z,CVE-2026-118738,MEDIUM,4.7,Awaiting Analysis,CWE-73,1,External control of file name or path in .NET Core allows an unauthorized attacker to perform spoofing locally.
+2026-12-08T18:18:50.783Z,CVE-2026-119915,MEDIUM,5.5,Awaiting Analysis,CWE-125,1,Out-of-bounds read in Windows Input System allows an authorized attacker to disclose information locally.
+2026-12-08T18:18:51.49Z,CVE-2026-119926,MEDIUM,6.5,Awaiting Analysis,CWE-125,1,Out-of-bounds read in Windows Kerberos allows an authorized attacker to deny service over a network.
+2026-12-08T18:18:51.687Z,CVE-2026-119973,HIGH,8.2,Awaiting Analysis,CWE-416,1,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:51.94Z,CVE-2026-120506,,,Received,,4,"Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in Formatter::end_array; in versions 3.12.0 and 3.13.0 it is in CompactFormatter::array_close. Affected versions include orjson 3.10.6 through 3.13.0 on all platforms, together with certain 3.8.…"
+2026-12-08T18:18:52.067Z,CVE-2026-120781,MEDIUM,6.5,Awaiting Analysis,CWE-522,1,Insufficiently protected credentials in Azure CycleCloud allows an authorized attacker to disclose information over a network.
+2026-12-08T18:18:52.457Z,CVE-2026-121666,HIGH,8.1,Awaiting Analysis,CWE-306,1,Missing authentication for critical function in Azure CycleCloud allows an unauthorized attacker to elevate privileges over a network.
+2026-12-08T18:18:52.663Z,CVE-2026-122185,HIGH,7.4,Awaiting Analysis,CWE-297,1,Improper validation of certificate with host mismatch in Microsoft QUIC allows an unauthorized attacker to perform spoofing over a network.
+2026-12-08T18:18:52.85Z,CVE-2026-122187,HIGH,7.4,Awaiting Analysis,CWE-295,1,Improper certificate validation in Microsoft QUIC allows an unauthorized attacker to perform spoofing over a network.
+2026-12-08T18:18:53.033Z,CVE-2026-122195,HIGH,7.2,Awaiting Analysis,CWE-843,1,Access of resource using incompatible type ('type confusion') in Microsoft Dynamics 365 (on-premises) allows an authorized attacker to execute code over a network.
+2026-12-08T18:18:53.227Z,CVE-2026-122199,HIGH,8.1,Awaiting Analysis,CWE-416,1,Remote Code Execution in Windows Routing and Remote Access Service (RRAS) allows attacker to gain an unauthorized access to victim's machine
+2026-12-08T18:18:53.48Z,CVE-2026-122200,HIGH,7.5,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:53.727Z,CVE-2026-122201,HIGH,7.8,Awaiting Analysis,CWE-416,1,Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:53.947Z,CVE-2026-122202,HIGH,7.5,Awaiting Analysis,CWE-416,1,Use after free in Windows Local Security Authority (LSA) allows an authorized attacker to execute code over a network.
+2026-12-08T18:18:54.183Z,CVE-2026-122203,HIGH,7.5,Awaiting Analysis,CWE-416,1,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:54.59Z,CVE-2026-122205,HIGH,8.8,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Microsoft Windows Codecs Library allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:18:54.843Z,CVE-2026-122206,HIGH,8.1,Awaiting Analysis,CWE-416,1,Use after free in Windows DNS allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:18:55.047Z,CVE-2026-122207,HIGH,8.1,Awaiting Analysis,CWE-416,1,Use after free in Windows DNS allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:18:55.243Z,CVE-2026-122208,HIGH,8.8,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Windows Remote Desktop allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:18:55.433Z,CVE-2026-122209,HIGH,7.5,Awaiting Analysis,CWE-763,1,Release of invalid pointer or reference in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:55.663Z,CVE-2026-122212,HIGH,7.5,Awaiting Analysis,CWE-416,1,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:55.933Z,CVE-2026-122213,HIGH,7.5,Awaiting Analysis,CWE-416,1,Use after free in Windows Remote Desktop allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:18:56.193Z,CVE-2026-122214,HIGH,7.5,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:56.44Z,CVE-2026-122215,HIGH,8.2,Awaiting Analysis,CWE-415,1,Double free in Windows Cryptographic Services allows an authorized attacker to execute code locally.
+2026-12-08T18:18:56.677Z,CVE-2026-122216,HIGH,7.5,Awaiting Analysis,CWE-362,1,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:56.87Z,CVE-2026-122217,HIGH,8.1,Awaiting Analysis,CWE-908,1,Improper authentication in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.
+2026-12-08T18:18:57.11Z,CVE-2026-122218,HIGH,7.5,Awaiting Analysis,CWE-416,1,Use after free in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:57.34Z,CVE-2026-122219,HIGH,7.5,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Windows GDI+ allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:18:57.627Z,CVE-2026-122272,HIGH,7.0,Awaiting Analysis,CWE-362; CWE-416,1,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Hyper-V allows an authorized attacker to execute code locally.
+2026-12-08T18:18:57.847Z,CVE-2026-122273,HIGH,7.5,Awaiting Analysis,CWE-416,1,Use after free in Windows Remote Desktop allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:18:58.11Z,CVE-2026-122275,HIGH,8.1,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Windows Hyper-V allows an unauthorized attacker to elevate privileges over a network.
+2026-12-08T18:18:58.337Z,CVE-2026-122277,HIGH,8.1,Awaiting Analysis,CWE-416,1,Use after free in Windows Hyper-V allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:18:58.573Z,CVE-2026-122278,HIGH,7.5,Awaiting Analysis,CWE-121,1,Stack-based buffer overflow in Windows Hyper-V allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:58.78Z,CVE-2026-122280,HIGH,7.8,Awaiting Analysis,CWE-415,1,Double free in Windows Encrypting File System (EFS) allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:59.013Z,CVE-2026-122281,MEDIUM,4.3,Awaiting Analysis,CWE-125,1,Out-of-bounds read in Windows USB Driver allows an authorized attacker to disclose information with a physical attack.
+2026-12-08T18:18:59.257Z,CVE-2026-122283,HIGH,8.1,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Windows DNS allows an unauthorized attacker to elevate privileges over a network.
+2026-12-08T18:18:59.48Z,CVE-2026-122284,HIGH,7.8,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Windows Update Stack allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:18:59.77Z,CVE-2026-122285,MEDIUM,6.8,Awaiting Analysis,CWE-125,1,Out-of-bounds read in Windows USB Driver allows an unauthorized attacker to elevate privileges with a physical attack.
+2026-12-08T18:19:00.053Z,CVE-2026-122287,MEDIUM,5.3,Awaiting Analysis,CWE-476,1,Null pointer dereference in Windows IKE Extension allows an unauthorized attacker to deny service over an adjacent network.
+2026-12-08T18:19:00.277Z,CVE-2026-122289,MEDIUM,5.9,Awaiting Analysis,CWE-522,1,Insufficiently protected credentials in Windows IKE Extension allows an unauthorized attacker to disclose information over a network.
+2026-12-08T18:19:00.513Z,CVE-2026-122293,MEDIUM,5.3,Awaiting Analysis,CWE-770,1,Allocation of resources without limits or throttling in Windows TCP/IP allows an unauthorized attacker to deny service over an adjacent network.
+2026-12-08T18:19:00.733Z,CVE-2026-122294,HIGH,7.0,Awaiting Analysis,CWE-415,1,Double free in Windows Encrypting File System (EFS) allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:00.973Z,CVE-2026-122295,HIGH,7.8,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Windows Management Instrumentation allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:01.213Z,CVE-2026-122478,HIGH,7.0,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:01.457Z,CVE-2026-122479,HIGH,7.0,Awaiting Analysis,CWE-362; CWE-416,1,Use after free in Windows Push Notification Core allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:01.667Z,CVE-2026-122480,MEDIUM,5.5,Awaiting Analysis,CWE-1390,1,Weak authentication in Windows Connected Devices Platform Service allows an authorized attacker to disclose information locally.
+2026-12-08T18:19:01.897Z,CVE-2026-122481,HIGH,8.8,Awaiting Analysis,CWE-122,1,Heap-based buffer overflow in Microsoft Trace Data Helper allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:19:02.117Z,CVE-2026-122487,HIGH,7.0,Awaiting Analysis,CWE-362; CWE-416,1,Use after free in Windows CD-ROM Driver allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:02.34Z,CVE-2026-122488,MEDIUM,5.5,Awaiting Analysis,CWE-497,1,Exposure of sensitive system information to an unauthorized control sphere in Microsoft Graphics Component allows an authorized attacker to disclose information locally.
+2026-12-08T18:19:02.577Z,CVE-2026-122490,HIGH,7.0,Awaiting Analysis,CWE-362; CWE-416,1,Use after free in Windows Filtering Platform (WFP) allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:02.827Z,CVE-2026-122492,HIGH,7.5,Awaiting Analysis,CWE-416,1,Use after free in Microsoft Graphics Component allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:19:03.08Z,CVE-2026-122497,HIGH,7.0,Awaiting Analysis,CWE-822,1,Untrusted pointer dereference in Microsoft Bluetooth Driver allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:03.29Z,CVE-2026-122499,HIGH,7.0,Awaiting Analysis,CWE-416,1,Use after free in Windows Bluetooth Port Driver allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:03.503Z,CVE-2026-122505,HIGH,8.8,Awaiting Analysis,CWE-415,1,Double free in Windows EAP-TTLS allows an unauthorized attacker to execute code over a network.
+2026-12-08T18:19:03.78Z,CVE-2026-122506,HIGH,7.0,Awaiting Analysis,CWE-416,1,Use after free in Windows Mobile Device Management allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:04.017Z,CVE-2026-122507,MEDIUM,5.9,Awaiting Analysis,CWE-789,1,Memory allocation with excessive size value in Windows HTTP.sys allows an unauthorized attacker to deny service over a network.
+2026-12-08T18:19:04.22Z,CVE-2026-122508,MEDIUM,5.5,Awaiting Analysis,CWE-862,1,Missing authorization in Windows Security Center allows an authorized attacker to perform tampering locally.
+2026-12-08T18:19:04.423Z,CVE-2026-122510,HIGH,7.0,Awaiting Analysis,CWE-362,1,Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:04.637Z,CVE-2026-122511,HIGH,7.8,Awaiting Analysis,CWE-424,1,Protection mechanism failure in Windows Defender Application Control (WDAC) allows an authorized attacker to bypass a security feature locally.
+2026-12-08T18:19:04.847Z,CVE-2026-122512,MEDIUM,5.5,Awaiting Analysis,CWE-908,1,Use of uninitialized resource in Windows Client for NFS allows an authorized attacker to disclose information locally.
+2026-12-08T18:19:05.08Z,CVE-2026-122513,MEDIUM,5.5,Awaiting Analysis,CWE-476,1,Null pointer dereference in Windows Local Security Authority (LSA) allows an authorized attacker to deny service locally.
+2026-12-08T18:19:05.323Z,CVE-2026-122514,HIGH,7.8,Awaiting Analysis,CWE-822,1,Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:05.56Z,CVE-2026-122516,HIGH,7.0,Awaiting Analysis,CWE-121,1,Stack-based buffer overflow in Windows DNS allows an authorized attacker to elevate privileges locally.
+2026-12-08T18:19:05.807Z,CVE-2026-122517,HIGH,7.8,Awaiting Analysis,CWE-125,1,Out-of-bounds read in Microsoft Graphics Component allows an authorized attacker to elevate privileges locally.
