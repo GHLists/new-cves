@@ -9,50 +9,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 10:18 UTC
+## Latest list — 2026-12-08 11:22 UTC
 
-New CVEs published between 2026-12-08 09:20 UTC and 2026-12-08 10:18 UTC.
+New CVEs published between 2026-12-08 10:18 UTC and 2026-12-08 11:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-08T10-18-41-809325Z.csv)
+[Full CSV](data/new-cves-2026-12-08T11-22-13-707561Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-08 10:17:02 | [CVE-2026-141676](https://nvd.nist.gov/vuln/detail/CVE-2026-141676) | High | 8.7 | JMA Standard Receipt Software WebORCA On-Premises Edition provided by ORCA Management Organization Co., Ltd. contains a… |
-| 2026-12-08 10:17:02 | [CVE-2026-144462](https://nvd.nist.gov/vuln/detail/CVE-2026-144462) | Medium | 5.3 | Hasura v3 Engine v2024.11.05 before v2026.07.15 contains an improper authorization vulnerability in the query planner's… |
-| 2026-12-08 10:17:03 | [CVE-2026-144469](https://nvd.nist.gov/vuln/detail/CVE-2026-144469) | High | 7.2 | ESP-IDF 5.5 before 5.5.4 contains a nonce reuse vulnerability in the ESP-TEE secure storage AEAD service, where generat… |
-| 2026-12-08 10:17:03 | [CVE-2026-144470](https://nvd.nist.gov/vuln/detail/CVE-2026-144470) | High | 7.1 | ESP-IDF 3.2 before 5.1.7, 5.2 before 5.2.7, 5.3 before 5.3.5, 5.4 before 5.4.4, and 5.5 before 5.5.3 contains a NULL po… |
-| 2026-12-08 10:17:03 | [CVE-2026-144483](https://nvd.nist.gov/vuln/detail/CVE-2026-144483) | High | 7.1 | GLPI 10.0.0 before 11.0.12 contains an authorization bypass vulnerability in the update branch of front/ticket.form.php… |
-| 2026-12-08 10:17:03 | [CVE-2026-144484](https://nvd.nist.gov/vuln/detail/CVE-2026-144484) | High | 7.0 | NocoDB 0.252.0 before 2026.10.1 contains a missing authorization vulnerability in SourcesService.baseCreate() in packag… |
-| 2026-12-08 10:17:03 | [CVE-2026-144485](https://nvd.nist.gov/vuln/detail/CVE-2026-144485) | Medium | 6.9 | NocoDB before 2026.11.0 contains an information exposure vulnerability in the public shared-view relation endpoints pub… |
-| 2026-12-08 10:17:04 | [CVE-2026-144486](https://nvd.nist.gov/vuln/detail/CVE-2026-144486) | Medium | 5.1 | Vendure before 3.6.5 contains an improper authorization vulnerability in the update() methods of PaymentMethodService,… |
-| 2026-12-08 10:17:04 | [CVE-2026-144487](https://nvd.nist.gov/vuln/detail/CVE-2026-144487) | High | 8.6 | Vendure before 3.7.3 contains an information exposure vulnerability in RequestContext.serialize() in packages/core/src/… |
-| 2026-12-08 10:17:04 | [CVE-2026-146995](https://nvd.nist.gov/vuln/detail/CVE-2026-146995) | Medium | 4.3 | Missing authorization in ChatController.CreateChat and SearchController in CervantesSec Cervantes version v1.3-beta cou… |
-| 2026-12-08 10:17:04 | [CVE-2026-146996](https://nvd.nist.gov/vuln/detail/CVE-2026-146996) | Critical | 9.4 | MISP contains a SQL injection vulnerability affecting several endpoints that accept JSON-encoded lists of identifiers.… |
-| 2026-12-08 10:17:05 | [CVE-2026-146997](https://nvd.nist.gov/vuln/detail/CVE-2026-146997) | Medium | 5.1 | MISP contains a server-side request forgery weakness in how it handles administrator-supplied outbound request destinat… |
-| 2026-12-08 10:17:05 | [CVE-2026-146998](https://nvd.nist.gov/vuln/detail/CVE-2026-146998) | Critical | 10.0 | MISP delegates JSON encoding to the simdjson_plus PHP extension (version 1.0.0) when it is installed. That extension's… |
-| 2026-12-08 10:17:05 | [CVE-2026-146999](https://nvd.nist.gov/vuln/detail/CVE-2026-146999) | Medium | 5.3 | MISP contained an authorization bypass in its tag attachment mechanism for attributes. When tags were attached to attri… |
-| 2026-12-08 10:17:05 | [CVE-2026-147000](https://nvd.nist.gov/vuln/detail/CVE-2026-147000) | Medium | 5.3 | MISP is an open-source threat intelligence platform. A vulnerability exists where a read-only API key is not restricted… |
-| 2026-12-08 10:17:05 | [CVE-2026-147001](https://nvd.nist.gov/vuln/detail/CVE-2026-147001) | Medium | 5.3 | MISP contains an authorization weakness in the check applied when an existing sharing group is updated. The check verif… |
-| 2026-12-08 10:17:06 | [CVE-2026-147003](https://nvd.nist.gov/vuln/detail/CVE-2026-147003) | Medium | 5.3 | MISP contains an authorization vulnerability in its sharing group access control. When a sharing group identifier is su… |
-| 2026-12-08 10:17:06 | [CVE-2026-147005](https://nvd.nist.gov/vuln/detail/CVE-2026-147005) | Medium | 5.3 | MISP's processing of module results data failed to validate that object identifiers supplied by the client or an enrich… |
-| 2026-12-08 10:17:06 | [CVE-2026-147006](https://nvd.nist.gov/vuln/detail/CVE-2026-147006) | Medium | 6.9 | The servers/cspReport endpoint in MISP accepts Content Security Policy violation reports from unauthenticated clients.… |
-| 2026-12-08 10:17:06 | [CVE-2026-147007](https://nvd.nist.gov/vuln/detail/CVE-2026-147007) | Medium | 5.3 | MISP contained a vulnerability where form security (CSRF protection) and current-password confirmation were waived base… |
-| 2026-12-08 10:17:07 | [CVE-2026-147008](https://nvd.nist.gov/vuln/detail/CVE-2026-147008) | Medium | 5.1 | MISP contains a stored cross-site scripting vulnerability in the galaxy cluster fork form. When a user forks a galaxy c… |
-| 2026-12-08 10:17:07 | [CVE-2026-147009](https://nvd.nist.gov/vuln/detail/CVE-2026-147009) | Medium | 5.3 | MISP does not consistently apply the requesting user's access control to the cluster that a galaxy cluster relation poi… |
-| 2026-12-08 10:17:07 | [CVE-2026-147010](https://nvd.nist.gov/vuln/detail/CVE-2026-147010) | Medium | 6.9 | MISP marks certain events as protected and signs them with PGP to provide integrity and authenticity. The legacy signat… |
-| 2026-12-08 10:17:07 | [CVE-2026-147011](https://nvd.nist.gov/vuln/detail/CVE-2026-147011) | High | 7.1 | MISP uses OpenPGP signatures to authenticate protected events and verify the identity of the submitting party. The unde… |
-| 2026-12-08 10:17:08 | [CVE-2026-147013](https://nvd.nist.gov/vuln/detail/CVE-2026-147013) | Medium | 5.3 | MISP contains an authorization flaw in the object grouping workflow that allows an authenticated user with permission t… |
-| 2026-12-08 10:17:08 | [CVE-2026-147014](https://nvd.nist.gov/vuln/detail/CVE-2026-147014) | Medium | 5.3 | The attributes/removeTag endpoint in MISP contains an authorization bypass that allows an authenticated user with tagge… |
-| 2026-12-08 10:17:08 | [CVE-2026-147015](https://nvd.nist.gov/vuln/detail/CVE-2026-147015) | Medium | 5.3 | MISP's bulk galaxy element deletion functionality improperly enforces authorization when processing user-supplied selec… |
-| 2026-12-08 10:17:08 | [CVE-2026-147012](https://nvd.nist.gov/vuln/detail/CVE-2026-147012) | High | 7.1 | MISP contains an authorization weakness in its audit log and legacy log viewing functionality that allows organisation… |
-| 2026-12-08 10:17:09 | [CVE-2026-147016](https://nvd.nist.gov/vuln/detail/CVE-2026-147016) | Medium | 5.1 | MISP's event view filter builder copies query-string filter parameters into the page, including their array keys. When… |
-| 2026-12-08 10:17:09 | [CVE-2026-147017](https://nvd.nist.gov/vuln/detail/CVE-2026-147017) | Critical | 9.2 | MISP feed event fetching trusted the protection flag supplied by the incoming feed copy rather than the state of the lo… |
-| 2026-12-08 10:17:09 | [CVE-2026-147018](https://nvd.nist.gov/vuln/detail/CVE-2026-147018) | High | 8.6 | MISP's REST API event editing endpoint performs authorization checks against the event identified in the URL path but u… |
-| 2026-12-08 10:17:09 | [CVE-2026-147019](https://nvd.nist.gov/vuln/detail/CVE-2026-147019) | Medium | 5.3 | MISP's galaxy cluster and galaxy edit endpoints authorized the record identified in the request URL but then saved the… |
-| 2026-12-08 10:17:10 | [CVE-2026-147020](https://nvd.nist.gov/vuln/detail/CVE-2026-147020) | Medium | 4.8 | MISP contains a reflected cross-site scripting vulnerability in the object row retrieval endpoint. A user-supplied rout… |
-| 2026-12-08 10:17:10 | [CVE-2026-147021](https://nvd.nist.gov/vuln/detail/CVE-2026-147021) | Medium | 5.3 | MISP is an open source platform for sharing threat intelligence. In affected versions the access-control configuration… |
-| 2026-12-08 10:17:10 | [CVE-2026-147022](https://nvd.nist.gov/vuln/detail/CVE-2026-147022) | High | 8.2 | MISP's bundled galaxy update mechanism identified target galaxies by type rather than by UUID. When a user with galaxy… |
-| 2026-12-08 10:17:10 | [CVE-2026-147023](https://nvd.nist.gov/vuln/detail/CVE-2026-147023) | Medium | 5.3 | MISP exposed several state-changing operations as HTTP GET endpoints, leaving them vulnerable to Cross-Site Request For… |
+| 2026-12-08 11:17:32 | [CVE-2026-113473](https://nvd.nist.gov/vuln/detail/CVE-2026-113473) | Critical | 9.3 | An SQL injection in the session-token validation of the websocket control back ends allows an unauthenticated remote at… |
+| 2026-12-08 11:17:32 | [CVE-2026-113474](https://nvd.nist.gov/vuln/detail/CVE-2026-113474) | Medium | 5.3 | The API uses an unsalted MD5 hash of the user's password as authentication credential instead of the password itself. A… |
+| 2026-12-08 11:17:33 | [CVE-2026-113475](https://nvd.nist.gov/vuln/detail/CVE-2026-113475) | Medium | 5.3 | The API transmits the authentication credential in the query string of HTTP GET requests, which is recorded in the web… |
+| 2026-12-08 11:17:33 | [CVE-2026-113476](https://nvd.nist.gov/vuln/detail/CVE-2026-113476) | Critical | 9.1 | The API accepts unencrypted HTTP connections and does not enforce HTTPS by default. An unauthenticated remote attacker… |
+| 2026-12-08 11:17:33 | [CVE-2026-113477](https://nvd.nist.gov/vuln/detail/CVE-2026-113477) | High | 8.7 | The device database stores user passwords in a recoverable format encrypted with AES-128-ECB in addition to an unsalted… |
+| 2026-12-08 11:17:33 | [CVE-2026-113478](https://nvd.nist.gov/vuln/detail/CVE-2026-113478) | Medium | 6.3 | The API generates authentication TAN values with mt_rand(), a non-cryptographic pseudo-random number generator, with a… |
+| 2026-12-08 11:17:33 | [CVE-2026-113479](https://nvd.nist.gov/vuln/detail/CVE-2026-113479) | Critical | 9.2 | The API compares an authentication hash using the loose equality operator instead of a strict, constant-time comparison… |
+| 2026-12-08 11:17:35 | [CVE-2026-133166](https://nvd.nist.gov/vuln/detail/CVE-2026-133166) | Medium | 6.1 | A flaw was found in mod_auth_mellon. An unauthenticated remote attacker can exploit an open redirect vulnerability to r… |
+| 2026-12-08 11:17:35 | [CVE-2026-133354](https://nvd.nist.gov/vuln/detail/CVE-2026-133354) | Critical | 9.9 | A privilege escalation flaw was found in OpenShift Operator Lifecycle Manager (OLMv0). When a ClusterServiceVersion lis… |
+| 2026-12-08 11:17:35 | [CVE-2026-144689](https://nvd.nist.gov/vuln/detail/CVE-2026-144689) | High | 7.5 | A heap-based buffer overflow exists in the DSA signature verification of RNP when it is built with the OpenSSL backend… |
+| 2026-12-08 11:17:36 | [CVE-2026-144690](https://nvd.nist.gov/vuln/detail/CVE-2026-144690) | High | 7.5 | When RNP decrypts a message whose session key is encrypted to a public key (a version 3 PKESK packet) and whose data us… |
+| 2026-12-08 11:17:36 | [CVE-2026-144691](https://nvd.nist.gov/vuln/detail/CVE-2026-144691) | Medium | 5.3 | RNP derives the validity of a key, of its user IDs and of its subkeys from the signatures stored on the key (`src/lib/k… |
+| 2026-12-08 11:17:36 | [CVE-2026-144692](https://nvd.nist.gov/vuln/detail/CVE-2026-144692) | Medium | 5.3 | In `encrypted_try_key()` in `src/librepgp/stream-parse.cpp`, RNP uses the session key decrypted from a Public-Key Encry… |
+| 2026-12-08 11:17:36 | [CVE-2026-144693](https://nvd.nist.gov/vuln/detail/CVE-2026-144693) | Medium | 5.3 | In development versions of RNP after 0.18.1, `encrypted_src_read_aead_part()` in `src/librepgp/stream-parse.cpp` sizes… |
+| 2026-12-08 11:17:36 | [CVE-2026-144694](https://nvd.nist.gov/vuln/detail/CVE-2026-144694) | Medium | 5.3 | The OpenPGP signature parser of RNP does not limit the nesting depth of EmbeddedSignature subpackets (subpacket type 32… |
+| 2026-12-08 11:17:37 | [CVE-2026-144695](https://nvd.nist.gov/vuln/detail/CVE-2026-144695) | Low | 2.5 | RNP frees heap buffers that hold cleartext secret key material without wiping them. The packet body type `pgp_packet_bo… |
+| 2026-12-08 11:17:37 | [CVE-2026-144696](https://nvd.nist.gov/vuln/detail/CVE-2026-144696) | Low | 2.5 | Three further paths in RNP free heap buffers that hold cleartext secret key material without wiping them, besides the o… |
+| 2026-12-08 11:17:37 | [CVE-2026-144697](https://nvd.nist.gov/vuln/detail/CVE-2026-144697) | High | 7.5 | The streaming decompressor `compressed_src_read()` in `src/librepgp/stream-parse.cpp` inflates Compressed Data packets… |
+| 2026-12-08 11:17:37 | [CVE-2026-144698](https://nvd.nist.gov/vuln/detail/CVE-2026-144698) | Medium | 5.3 | The function `base64_read_padding()` in `src/librepgp/stream-armor.cpp` skips the whitespace that follows the Base64 pa… |
+| 2026-12-08 11:17:37 | [CVE-2026-144702](https://nvd.nist.gov/vuln/detail/CVE-2026-144702) | Medium | 5.3 | RNP decides whether the binding signature of a subkey must carry a primary-key binding (back-)signature by reading the… |
+| 2026-12-08 11:17:38 | [CVE-2026-144704](https://nvd.nist.gov/vuln/detail/CVE-2026-144704) | Low | 3.7 | The function `rnp::parse_photo_attribute()` in `src/lib/userid.cpp` walks the subpackets of a User Attribute and bounds… |
+| 2026-12-08 11:17:38 | [CVE-2026-144705](https://nvd.nist.gov/vuln/detail/CVE-2026-144705) | Low | 3.7 | The function `signature_validate()` in `src/lib/crypto/signatures.cpp` checks the result of parsing the signature mater… |
+| 2026-12-08 11:17:38 | [CVE-2026-144706](https://nvd.nist.gov/vuln/detail/CVE-2026-144706) | Medium | 5.3 | When RNP processes the body of a cleartext signed message, `cleartext_process_line()` in `src/librepgp/stream-parse.cpp… |
+| 2026-12-08 11:17:38 | [CVE-2026-145535](https://nvd.nist.gov/vuln/detail/CVE-2026-145535) | Medium | 5.3 | A heap-based buffer overflow exists in the ElGamal encryption of RNP when it is built with the OpenSSL backend. The fun… |
+| 2026-12-08 11:17:38 | [CVE-2026-146401](https://nvd.nist.gov/vuln/detail/CVE-2026-146401) | Medium | 5.3 | In `pgp::ecdh::unpad_pkcs7()` (`src/lib/crypto/ecdh_utils.cpp`), RNP takes the PKCS#7 padding length from the last octe… |
+| 2026-12-08 11:17:38 | [CVE-2026-144703](https://nvd.nist.gov/vuln/detail/CVE-2026-144703) | Low | 2.5 | The OpenSSL backend of RNP releases buffers that hold secret key material to the heap without clearing them: decrypted… |
+| 2026-12-08 11:17:39 | [CVE-2026-146938](https://nvd.nist.gov/vuln/detail/CVE-2026-146938) | Medium | 6.5 | A missing authorization check was found in Katello when publishing a content view with environment_ids. That publish pa… |
+| 2026-12-08 11:17:39 | [CVE-2026-147156](https://nvd.nist.gov/vuln/detail/CVE-2026-147156) | High | 8.7 | XWiki Platform is a generic wiki platform. Impact It's possible for anyone, including guest users, to access users' pas… |
+| 2026-12-08 11:17:39 | [CVE-2026-147168](https://nvd.nist.gov/vuln/detail/CVE-2026-147168) | Medium | 5.3 | MISP contains an authorization bypass in the handling of galaxy cluster relations that allows an authenticated user wit… |
+| 2026-12-08 11:17:39 | [CVE-2026-147170](https://nvd.nist.gov/vuln/detail/CVE-2026-147170) | Critical | 9.4 | MISP decodes JSON request bodies using the simdjson PHP extension whenever a simdjson decoder function is present. The… |
+| 2026-12-08 11:17:39 | [CVE-2026-67167](https://nvd.nist.gov/vuln/detail/CVE-2026-67167) | Medium | 5.3 | HCL BigFix UI is affected by a security misconfiguration vulnerability where the config.json file of the frontend appli… |
+| 2026-12-08 11:17:39 | [CVE-2026-146573](https://nvd.nist.gov/vuln/detail/CVE-2026-146573) | Medium | 6.2 | In Eclipse BaSyx AAS Web UI versions from v2-250305 up to but excluding v2-261208, the Download File action can open an… |
+| 2026-12-08 11:17:41 | [CVE-2026-86558](https://nvd.nist.gov/vuln/detail/CVE-2026-86558) | Critical | 9.0 | ZTE SCP1.0 contains an improper interface access control vulnerability, which may result in device token leakage and le… |
 
 ## Data source
 
