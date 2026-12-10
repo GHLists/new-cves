@@ -9,23 +9,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 01:18 UTC
+## Latest list — 2026-12-10 02:18 UTC
 
-New CVEs published between 2026-12-10 00:19 UTC and 2026-12-10 01:18 UTC.
+New CVEs published between 2026-12-10 01:18 UTC and 2026-12-10 02:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-10T01-18-35-480961Z.csv)
+[Full CSV](data/new-cves-2026-12-10T02-18-35-767013Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-10 01:17:36 | [CVE-2026-138608](https://nvd.nist.gov/vuln/detail/CVE-2026-138608) | High | 8.6 | Missing authorization in the RemoteUserService.getReadOnlyPluginConfig method in openEQUELLA allows any authenticated n… |
-| 2026-12-10 01:17:36 | [CVE-2026-138609](https://nvd.nist.gov/vuln/detail/CVE-2026-138609) | High | 8.7 | Missing authorization in the RemoteTLEUserService.searchUsers method in openEQUELLA before 2026.1 allows any authentica… |
-| 2026-12-10 01:17:36 | [CVE-2026-138612](https://nvd.nist.gov/vuln/detail/CVE-2026-138612) | High | 7.1 | A path traversal vulnerability in the IMS/SCORM package processing of openEQUELLA before 2026.1.1 allows authenticated… |
-| 2026-12-10 01:17:36 | [CVE-2026-138613](https://nvd.nist.gov/vuln/detail/CVE-2026-138613) | High | 8.7 | Improper authorization in the REST entity-list API in openEQUELLA allows authenticated users to bypass entity-level acc… |
-| 2026-12-10 01:17:37 | [CVE-2026-142369](https://nvd.nist.gov/vuln/detail/CVE-2026-142369) | Critical | 9.2 | Deserialization of Untrusted Data vulnerability in ChromicPDF.Plug in bitcrowd chromic_pdf allows an unauthenticated re… |
-| 2026-12-10 01:17:37 | [CVE-2026-148954](https://nvd.nist.gov/vuln/detail/CVE-2026-148954) | High | 8.5 | A vulnerability was identified in D-Link DIR-816 1.01CNB04. The impacted element is the function check of the file /cgi… |
-| 2026-12-10 01:17:37 | [CVE-2026-148955](https://nvd.nist.gov/vuln/detail/CVE-2026-148955) | Critical | 9.3 | A security flaw has been discovered in D-Link DIR-2150 1.06B01. This affects the function wfaStaCliCommand of the file… |
-| 2026-12-10 01:17:37 | [CVE-2026-149043](https://nvd.nist.gov/vuln/detail/CVE-2026-149043) | Low | 1.9 | A vulnerability was determined in maoxiaoke mcp-media-processor up to 1.0.8. Affected is an unknown function of the fil… |
-| 2026-12-10 01:17:38 | [CVE-2026-149044](https://nvd.nist.gov/vuln/detail/CVE-2026-149044) | Low | 1.9 | A security flaw has been discovered in ckvv mcp-server-music up to 0.0.2. Affected by this issue is the function osascr… |
+| 2026-12-10 02:17:30 | [CVE-2026-147812](https://nvd.nist.gov/vuln/detail/CVE-2026-147812) | High | 8.7 | OpenJPEG through 2.5.4 contains an infinite loop vulnerability in the OpenJPIP server's receive_stream() function in sr… |
+| 2026-12-10 02:17:31 | [CVE-2026-149045](https://nvd.nist.gov/vuln/detail/CVE-2026-149045) | Medium | 4.8 | A weakness has been identified in bifteki-crew GodotPlay up to 0.1.1. This affects the function godot_launch of the fil… |
+| 2026-12-10 02:17:31 | [CVE-2026-149046](https://nvd.nist.gov/vuln/detail/CVE-2026-149046) | Low | 1.9 | A vulnerability was found in DAFoam dafoam_mcp_server up to 9b807a7e8e00addd3220556befcf0ac2046ec6ae. The impacted elem… |
+| 2026-12-10 02:17:31 | [CVE-2026-149047](https://nvd.nist.gov/vuln/detail/CVE-2026-149047) | Low | 2.1 | A vulnerability was determined in omec-project amf up to 3.3.2. This affects the function Decode of the file nas/nas_se… |
+| 2026-12-10 02:17:31 | [CVE-2026-149201](https://nvd.nist.gov/vuln/detail/CVE-2026-149201) | High | 8.6 | nopCommerce before 5.00.2 contains an incorrect authorization vulnerability in the CustomerController Edit and RemoveBi… |
+| 2026-12-10 02:17:32 | [CVE-2026-149202](https://nvd.nist.gov/vuln/detail/CVE-2026-149202) | Medium | 5.3 | nopCommerce 4.70.0 before 5.00.2 contains a stored cross-site scripting vulnerability in the admin order list renderCol… |
+| 2026-12-10 02:17:32 | [CVE-2026-149203](https://nvd.nist.gov/vuln/detail/CVE-2026-149203) | High | 8.7 | Vendure 3.6.0 before 3.7.4 contains a missing authorization vulnerability in the rotateApiKey Admin API mutation that a… |
+| 2026-12-10 02:17:32 | [CVE-2026-149204](https://nvd.nist.gov/vuln/detail/CVE-2026-149204) | High | 8.7 | LaraPaper before 0.46.0 contains a server-side template injection vulnerability that allows authenticated users to exec… |
+| 2026-12-10 02:17:32 | [CVE-2026-149205](https://nvd.nist.gov/vuln/detail/CVE-2026-149205) | High | 8.7 | numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, and 0.17.0 before 0.17.1 contains a deserialization of untrusted d… |
+| 2026-12-10 02:17:32 | [CVE-2026-149206](https://nvd.nist.gov/vuln/detail/CVE-2026-149206) | Medium | 5.3 | Ever Gauzy before 111.44.4 contains a server-side request forgery vulnerability in the ai-chat plugin that allows authe… |
+| 2026-12-10 02:17:33 | [CVE-2026-149207](https://nvd.nist.gov/vuln/detail/CVE-2026-149207) | High | 8.6 | @platformatic/mcp 1.1.0 before 2.5.3 contains an open redirect vulnerability in its OAuth routes that allows unauthenti… |
+| 2026-12-10 02:17:33 | [CVE-2026-149208](https://nvd.nist.gov/vuln/detail/CVE-2026-149208) | Medium | 5.1 | Openship 0.6.6 before 0.7.1 contains a server-side request forgery vulnerability in verifyDockerRegistry that allows or… |
+| 2026-12-10 02:17:33 | [CVE-2026-149209](https://nvd.nist.gov/vuln/detail/CVE-2026-149209) | High | 8.7 | KiwiFS 0.3.0 before 0.19.65 and 0.20.0 contains a missing authentication vulnerability because Server.setupRoutes appli… |
+| 2026-12-10 02:17:33 | [CVE-2026-149210](https://nvd.nist.gov/vuln/detail/CVE-2026-149210) | High | 7.1 | Corteza before 2026.9.0 contains a missing authorization vulnerability in the Compose attachment Read and Delete handle… |
+| 2026-12-10 02:17:33 | [CVE-2026-149211](https://nvd.nist.gov/vuln/detail/CVE-2026-149211) | High | 8.7 | chatery_whatsapp before 2.1.0 contains a missing authentication vulnerability in its Socket.IO server and WebSocket sta… |
+| 2026-12-10 02:17:34 | [CVE-2026-149212](https://nvd.nist.gov/vuln/detail/CVE-2026-149212) | High | 8.6 | Taskview Community before 1.57.0 contains a permissive CORS vulnerability in api/src/middlewares/cors.ts that accepts t… |
+| 2026-12-10 02:17:34 | [CVE-2026-149213](https://nvd.nist.gov/vuln/detail/CVE-2026-149213) | Critical | 9.2 | Webmin before 2.680 and Usermin before 2.580 contain a CRLF injection vulnerability in validate_external_user in minise… |
+| 2026-12-10 02:17:34 | [CVE-2026-149214](https://nvd.nist.gov/vuln/detail/CVE-2026-149214) | Medium | 4.8 | ZipGenius X Console through 10.0.2.201 on Windows contains a protection mechanism failure that fails to propagate the Z… |
+| 2026-12-10 02:17:34 | [CVE-2026-149215](https://nvd.nist.gov/vuln/detail/CVE-2026-149215) | High | 8.7 | ReportLab before 5.1.3 contains an excessive memory allocation vulnerability in the rl_safe_eval sandbox that leaves sh… |
+| 2026-12-10 02:17:34 | [CVE-2026-149218](https://nvd.nist.gov/vuln/detail/CVE-2026-149218) | High | 8.2 | ReportLab before 5.1.3 contains an inadequate encryption strength vulnerability because the encryptionStrength setting… |
 
 ## Data source
 
