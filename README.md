@@ -9,52 +9,67 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 12:21 UTC
+## Latest list — 2026-12-10 13:18 UTC
 
-New CVEs published between 2026-12-10 11:21 UTC and 2026-12-10 12:21 UTC.
+New CVEs published between 2026-12-10 12:21 UTC and 2026-12-10 13:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-10T12-21-40-929051Z.csv)
+[Full CSV](data/new-cves-2026-12-10T13-18-38-23295Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-10 12:18:23 | [CVE-2026-104685](https://nvd.nist.gov/vuln/detail/CVE-2026-104685) | High | 8.4 | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in TÜBİTAK BİLGEM Yazılım… |
-| 2026-12-10 12:18:23 | [CVE-2026-109192](https://nvd.nist.gov/vuln/detail/CVE-2026-109192) | High | 7.2 | The Ninja Forms Views – Display & Edit Ninja Forms Submissions on your site frontend plugin for WordPress is vulnerable… |
-| 2026-12-10 12:18:25 | [CVE-2026-116510](https://nvd.nist.gov/vuln/detail/CVE-2026-116510) | Medium | 5.4 | The Sucuri Security – Auditing, Malware Scanner and Security Hardening plugin for WordPress is vulnerable to Stored Cro… |
-| 2026-12-10 12:18:25 | [CVE-2026-116560](https://nvd.nist.gov/vuln/detail/CVE-2026-116560) | Medium | 6.4 | The LuckyWP Table of Contents plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'display_name'… |
-| 2026-12-10 12:18:25 | [CVE-2026-116611](https://nvd.nist.gov/vuln/detail/CVE-2026-116611) | Medium | 5.4 | A flaw was found in the VMnc video decoder (vmncdec) in GStreamer's gst-plugins-bad package. When a specially crafted V… |
-| 2026-12-10 12:18:26 | [CVE-2026-117689](https://nvd.nist.gov/vuln/detail/CVE-2026-117689) | High | 7.5 | The Autopay plugin for WordPress is vulnerable to Insecure Direct Object Reference in all versions up to, and including… |
-| 2026-12-10 12:18:26 | [CVE-2026-118195](https://nvd.nist.gov/vuln/detail/CVE-2026-118195) | Medium | 6.4 | The Post Pay Counter plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'display_name' parameter… |
-| 2026-12-10 12:18:26 | [CVE-2026-120041](https://nvd.nist.gov/vuln/detail/CVE-2026-120041) | High | 7.5 | The Tiered Pricing Table for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up… |
-| 2026-12-10 12:18:26 | [CVE-2026-120352](https://nvd.nist.gov/vuln/detail/CVE-2026-120352) |  |  | In the Apache Airflow FAB provider (apache-airflow-providers-fab), the FAB auth manager's API token endpoint (POST /aut… |
-| 2026-12-10 12:18:26 | [CVE-2026-120680](https://nvd.nist.gov/vuln/detail/CVE-2026-120680) | High | 7.2 | The WP Travel – Ultimate Travel Booking System, Tour Management Engine plugin for WordPress is vulnerable to Stored Cro… |
-| 2026-12-10 12:18:27 | [CVE-2026-121791](https://nvd.nist.gov/vuln/detail/CVE-2026-121791) | High | 7.2 | The Range Slider Addon for Gravity Forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'inp… |
-| 2026-12-10 12:18:27 | [CVE-2026-121807](https://nvd.nist.gov/vuln/detail/CVE-2026-121807) | High | 8.7 | Allocation of Resources Without Limits or Throttling vulnerability in the socket transports of phoenixframework phoenix… |
-| 2026-12-10 12:18:28 | [CVE-2026-132646](https://nvd.nist.gov/vuln/detail/CVE-2026-132646) | Medium | 4.7 | The WP Customer Reviews plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wpcr3_ftext' paramet… |
-| 2026-12-10 12:18:28 | [CVE-2026-133366](https://nvd.nist.gov/vuln/detail/CVE-2026-133366) | High | 7.2 | The Custom Payment Gateways for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '… |
-| 2026-12-10 12:18:29 | [CVE-2026-136480](https://nvd.nist.gov/vuln/detail/CVE-2026-136480) | High | 7.2 | The Vertical News Scroller plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' paramete… |
-| 2026-12-10 12:18:29 | [CVE-2026-136527](https://nvd.nist.gov/vuln/detail/CVE-2026-136527) | High | 7.2 | The Full Width Slider – Responsive Hero, Banner & Image Slider plugin for WordPress is vulnerable to Stored Cross-Site… |
-| 2026-12-10 12:18:29 | [CVE-2026-136533](https://nvd.nist.gov/vuln/detail/CVE-2026-136533) | Medium | 5.4 | The AEH Speed Optimization: Browser Cache, Optimized Minify, Lazy Loading & Image Optimization plugin for WordPress is… |
-| 2026-12-10 12:18:29 | [CVE-2026-136879](https://nvd.nist.gov/vuln/detail/CVE-2026-136879) | High | 7.2 | The POS Entegratör – Gurmehub Ödeme Eklentisi plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the… |
-| 2026-12-10 12:18:29 | [CVE-2026-136886](https://nvd.nist.gov/vuln/detail/CVE-2026-136886) | High | 7.2 | The PayPal Brasil para WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wc-bcdc-b… |
-| 2026-12-10 12:18:30 | [CVE-2026-139941](https://nvd.nist.gov/vuln/detail/CVE-2026-139941) | High | 7.2 | The WebP Express plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'alt_text' parameter in all… |
-| 2026-12-10 12:18:30 | [CVE-2026-140280](https://nvd.nist.gov/vuln/detail/CVE-2026-140280) |  |  | In the Apache Airflow FAB auth manager (apache-airflow-providers-fab), changing or resetting a user's password did not… |
-| 2026-12-10 12:18:30 | [CVE-2026-141125](https://nvd.nist.gov/vuln/detail/CVE-2026-141125) |  |  | In the Apache Airflow Hugging Face provider (apache-airflow-providers-huggingface), when a Dag uses StreamDatasetOperat… |
-| 2026-12-10 12:18:30 | [CVE-2026-141357](https://nvd.nist.gov/vuln/detail/CVE-2026-141357) |  |  | With the Apache Airflow FAB auth manager and an Airflow 2 style plugin mounted at /pluginsv2, sessions opened at /plugi… |
-| 2026-12-10 12:18:30 | [CVE-2026-141403](https://nvd.nist.gov/vuln/detail/CVE-2026-141403) |  |  | In the Apache Airflow FAB provider (apache-airflow-providers-fab), the FAB auth manager returned every asset as readabl… |
-| 2026-12-10 12:18:30 | [CVE-2026-144399](https://nvd.nist.gov/vuln/detail/CVE-2026-144399) | Medium | 6.4 | The Elemailer Lite – Elementor email template & campaign builder plugin for WordPress is vulnerable to Stored Cross-Sit… |
-| 2026-12-10 12:18:31 | [CVE-2026-147821](https://nvd.nist.gov/vuln/detail/CVE-2026-147821) | Medium | 6.4 | The GeoDirectory – WP Business Directory Plugin and Classified Listings Directory plugin for WordPress is vulnerable to… |
-| 2026-12-10 12:18:31 | [CVE-2026-148664](https://nvd.nist.gov/vuln/detail/CVE-2026-148664) | Medium | 5.3 | Insertion of Sensitive Information Into Sent Data vulnerability in Epsiloncool WP Fast Total Search fulltext-search all… |
-| 2026-12-10 12:18:31 | [CVE-2026-148724](https://nvd.nist.gov/vuln/detail/CVE-2026-148724) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in thehowarde Custom Post C… |
-| 2026-12-10 12:18:31 | [CVE-2026-148729](https://nvd.nist.gov/vuln/detail/CVE-2026-148729) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Codepeople CP Mul… |
-| 2026-12-10 12:18:32 | [CVE-2026-148731](https://nvd.nist.gov/vuln/detail/CVE-2026-148731) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Codepeople Appoin… |
-| 2026-12-10 12:18:32 | [CVE-2026-148732](https://nvd.nist.gov/vuln/detail/CVE-2026-148732) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in YOP YOP Poll yop-poll al… |
-| 2026-12-10 12:18:32 | [CVE-2026-148841](https://nvd.nist.gov/vuln/detail/CVE-2026-148841) | Medium | 6.4 | The Salon Booking System - Free Version plugin for WordPress is vulnerable to Stored Cross-Site Scripting in versions u… |
-| 2026-12-10 12:18:32 | [CVE-2026-148996](https://nvd.nist.gov/vuln/detail/CVE-2026-148996) | Medium | 6.4 | The Newsletter – Send awesome emails from WordPress plugin for WordPress is vulnerable to Stored Cross-Site Scripting v… |
-| 2026-12-10 12:18:32 | [CVE-2026-149363](https://nvd.nist.gov/vuln/detail/CVE-2026-149363) | High | 8.6 | The Privileged Access Management System developed by Dimerco Data System has a Remote Code Execution vulnerability. Whe… |
-| 2026-12-10 12:18:33 | [CVE-2026-149364](https://nvd.nist.gov/vuln/detail/CVE-2026-149364) | High | 8.7 | The Privileged Access Management System developed by Dimerco Data System has a Use of Hard-coded Cryptographic Key vuln… |
-| 2026-12-10 12:18:33 | [CVE-2026-15347](https://nvd.nist.gov/vuln/detail/CVE-2026-15347) | High | 7.5 | The Easy Upload Files During Checkout plugin for WordPress is vulnerable to generic SQL Injection via the 'eufdc' param… |
-| 2026-12-10 12:18:33 | [CVE-2026-1052](https://nvd.nist.gov/vuln/detail/CVE-2026-1052) | Medium | 5.3 | The Ultimate Appointment Booking & Scheduling plugin for WordPress is vulnerable to Missing Authorization in versions u… |
-| 2026-12-10 12:18:33 | [CVE-2026-92250](https://nvd.nist.gov/vuln/detail/CVE-2026-92250) | High | 7.2 | The WPtouch – Make your WordPress Website Mobile-Friendly plugin for WordPress is vulnerable to Stored Cross-Site Scrip… |
+| 2026-12-10 13:17:40 | [CVE-2026-106165](https://nvd.nist.gov/vuln/detail/CVE-2026-106165) |  |  | Race condition in mod_ssl in Apache HTTP Server 2.4.23 through 2.4.71 allows an unauthenticated client to bypass a per-… |
+| 2026-12-10 13:17:41 | [CVE-2026-111182](https://nvd.nist.gov/vuln/detail/CVE-2026-111182) |  |  | Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning… |
+| 2026-12-10 13:17:41 | [CVE-2026-111186](https://nvd.nist.gov/vuln/detail/CVE-2026-111186) |  |  | Affects orjson 3.12.0 and 3.13.0. The default compact serializer reserves output space for a Python list or tuple befor… |
+| 2026-12-10 13:17:42 | [CVE-2026-111189](https://nvd.nist.gov/vuln/detail/CVE-2026-111189) |  |  | Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview… |
+| 2026-12-10 13:17:42 | [CVE-2026-112831](https://nvd.nist.gov/vuln/detail/CVE-2026-112831) | Medium | 5.3 | Authentication Bypass by Primary Weakness vulnerability in WebFactory Ltd. Login Lockdown login-lockdown allows Authent… |
+| 2026-12-10 13:17:44 | [CVE-2026-121991](https://nvd.nist.gov/vuln/detail/CVE-2026-121991) |  |  | Use after free in mod_ssl in Apache HTTP Server 2.4.26 through 2.4.71 allows a remote unauthenticated attacker to crash… |
+| 2026-12-10 13:17:44 | [CVE-2026-128881](https://nvd.nist.gov/vuln/detail/CVE-2026-128881) |  |  | A race condition in the socache retrieval path of mod_authn_socache in Apache HTTP Server 2.4.x through 2.4.71 on all p… |
+| 2026-12-10 13:17:44 | [CVE-2026-130807](https://nvd.nist.gov/vuln/detail/CVE-2026-130807) |  |  | Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allow… |
+| 2026-12-10 13:17:44 | [CVE-2026-130902](https://nvd.nist.gov/vuln/detail/CVE-2026-130902) |  |  | Race condition enabling link following in htcacheclean in Apache HTTP Server 2.4.71 and earlier on Unix platforms allow… |
+| 2026-12-10 13:17:45 | [CVE-2026-133856](https://nvd.nist.gov/vuln/detail/CVE-2026-133856) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPVibes Elementor… |
+| 2026-12-10 13:17:45 | [CVE-2026-135118](https://nvd.nist.gov/vuln/detail/CVE-2026-135118) |  |  | Incorrect authorization vulnerability in Apache HTTP Server's mod_authnz_ldap with both of "AuthLDAPCompareDNOnServer O… |
+| 2026-12-10 13:17:45 | [CVE-2026-136000](https://nvd.nist.gov/vuln/detail/CVE-2026-136000) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in MetaSlider Respon… |
+| 2026-12-10 13:17:45 | [CVE-2026-136088](https://nvd.nist.gov/vuln/detail/CVE-2026-136088) | High | 7.5 | Missing Authorization vulnerability in ThemeGrill User Registration user-registration allows Exploiting Incorrectly Con… |
+| 2026-12-10 13:17:46 | [CVE-2026-136097](https://nvd.nist.gov/vuln/detail/CVE-2026-136097) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ThemeGrill User R… |
+| 2026-12-10 13:17:46 | [CVE-2026-136280](https://nvd.nist.gov/vuln/detail/CVE-2026-136280) |  |  | Race condition in the event MPM of Apache Software Foundation Apache HTTP Server 2.4.28 through 2.4.71 allows an unauth… |
+| 2026-12-10 13:17:46 | [CVE-2026-137827](https://nvd.nist.gov/vuln/detail/CVE-2026-137827) |  |  | Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt he… |
+| 2026-12-10 13:17:46 | [CVE-2026-137884](https://nvd.nist.gov/vuln/detail/CVE-2026-137884) |  |  | Use after free (race condition on shared apr_mmap_t state) in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 on… |
+| 2026-12-10 13:17:46 | [CVE-2026-137986](https://nvd.nist.gov/vuln/detail/CVE-2026-137986) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Extend Themes Col… |
+| 2026-12-10 13:17:46 | [CVE-2026-138141](https://nvd.nist.gov/vuln/detail/CVE-2026-138141) | High | 7.5 | Incorrect Privilege Assignment vulnerability in WPMU DEV Defender Security defender-security allows Privilege Escalatio… |
+| 2026-12-10 13:17:46 | [CVE-2026-138322](https://nvd.nist.gov/vuln/detail/CVE-2026-138322) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. B… |
+| 2026-12-10 13:17:47 | [CVE-2026-138464](https://nvd.nist.gov/vuln/detail/CVE-2026-138464) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CVP Content Views… |
+| 2026-12-10 13:17:47 | [CVE-2026-138782](https://nvd.nist.gov/vuln/detail/CVE-2026-138782) |  |  | NULL pointer dereference in mod_http2 in Apache HTTP Server 2.4.47 through 2.4.71 allows an unauthenticated client to c… |
+| 2026-12-10 13:17:47 | [CVE-2026-138785](https://nvd.nist.gov/vuln/detail/CVE-2026-138785) |  |  | Race condition in the mod_http2 worker pool in Apache HTTP Server 2.4.55 through 2.4.71 allows a remote client to cause… |
+| 2026-12-10 13:17:47 | [CVE-2026-140065](https://nvd.nist.gov/vuln/detail/CVE-2026-140065) |  |  | Improper certificate validation in mod_ssl in Apache HTTP Server 2.4.20 through 2.4.71 allows a client holding a certif… |
+| 2026-12-10 13:17:47 | [CVE-2026-141024](https://nvd.nist.gov/vuln/detail/CVE-2026-141024) | Medium | 5.3 | Authentication Bypass Using an Alternate Path or Channel vulnerability in WebFactory Ltd. Advanced Google reCAPTCHA adv… |
+| 2026-12-10 13:17:47 | [CVE-2026-141026](https://nvd.nist.gov/vuln/detail/CVE-2026-141026) | Medium | 5.3 | Authentication Bypass by Spoofing vulnerability in WebFactory Ltd. Advanced Google reCAPTCHA advanced-google-recaptcha… |
+| 2026-12-10 13:17:48 | [CVE-2026-141404](https://nvd.nist.gov/vuln/detail/CVE-2026-141404) |  |  | Reachable assertion in mod_http2 in Apache HTTP Server 2.4.55 through 2.4.71 allows an unauthenticated client to cause… |
+| 2026-12-10 13:17:48 | [CVE-2026-144006](https://nvd.nist.gov/vuln/detail/CVE-2026-144006) | High | 7.3 | Authentication Bypass Using an Alternate Path or Channel vulnerability in EventPrime EventPrime eventprime-event-calend… |
+| 2026-12-10 13:17:48 | [CVE-2026-144011](https://nvd.nist.gov/vuln/detail/CVE-2026-144011) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Liquid Web / Stel… |
+| 2026-12-10 13:17:48 | [CVE-2026-144017](https://nvd.nist.gov/vuln/detail/CVE-2026-144017) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in YayCommerce YayEx… |
+| 2026-12-10 13:17:49 | [CVE-2026-144049](https://nvd.nist.gov/vuln/detail/CVE-2026-144049) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in AdvancedCoding wp… |
+| 2026-12-10 13:17:49 | [CVE-2026-144053](https://nvd.nist.gov/vuln/detail/CVE-2026-144053) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Pixelite Events M… |
+| 2026-12-10 13:17:49 | [CVE-2026-144054](https://nvd.nist.gov/vuln/detail/CVE-2026-144054) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in WebAppick CTX Feed webappick-product-feed-for-woocommerce allows Cro… |
+| 2026-12-10 13:17:49 | [CVE-2026-144070](https://nvd.nist.gov/vuln/detail/CVE-2026-144070) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in POSIMYTH Innovati… |
+| 2026-12-10 13:17:49 | [CVE-2026-144077](https://nvd.nist.gov/vuln/detail/CVE-2026-144077) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CusRev Customer R… |
+| 2026-12-10 13:17:49 | [CVE-2026-144081](https://nvd.nist.gov/vuln/detail/CVE-2026-144081) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Elementor Ally po… |
+| 2026-12-10 13:17:50 | [CVE-2026-144086](https://nvd.nist.gov/vuln/detail/CVE-2026-144086) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in moomooagency Prod… |
+| 2026-12-10 13:17:50 | [CVE-2026-144110](https://nvd.nist.gov/vuln/detail/CVE-2026-144110) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Va… |
+| 2026-12-10 13:17:50 | [CVE-2026-144132](https://nvd.nist.gov/vuln/detail/CVE-2026-144132) | High | 7.5 | Allocation of Resources Without Limits or Throttling vulnerability in PrecisionWP BackupEase backupease allows HTTP DoS… |
+| 2026-12-10 13:17:50 | [CVE-2026-144140](https://nvd.nist.gov/vuln/detail/CVE-2026-144140) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. B… |
+| 2026-12-10 13:17:50 | [CVE-2026-144159](https://nvd.nist.gov/vuln/detail/CVE-2026-144159) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Dango Web Block U… |
+| 2026-12-10 13:17:51 | [CVE-2026-144160](https://nvd.nist.gov/vuln/detail/CVE-2026-144160) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Dango Web Block U… |
+| 2026-12-10 13:17:51 | [CVE-2026-144162](https://nvd.nist.gov/vuln/detail/CVE-2026-144162) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in mra13 / Team Tips… |
+| 2026-12-10 13:17:51 | [CVE-2026-144167](https://nvd.nist.gov/vuln/detail/CVE-2026-144167) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Kaliforms Kali Forms kali-forms allows Cross Site Request Forgery.Th… |
+| 2026-12-10 13:17:51 | [CVE-2026-144750](https://nvd.nist.gov/vuln/detail/CVE-2026-144750) | Medium | 5.1 | A Session fixation vulnerability in Pointsharp GmbH Cryptshare Server exists. This issue affects Cryptshare Server: fro… |
+| 2026-12-10 13:17:51 | [CVE-2026-144878](https://nvd.nist.gov/vuln/detail/CVE-2026-144878) | Critical | 9.1 | An authenticated Remote Code Execution (RCE) vulnerability was identified in Administration Console. A user with access… |
+| 2026-12-10 13:17:52 | [CVE-2026-144879](https://nvd.nist.gov/vuln/detail/CVE-2026-144879) | Critical | 9.6 | A critical Remote Code Execution (RCE) vulnerability was identified in the server-side template rendering mechanism use… |
+| 2026-12-10 13:17:55 | [CVE-2026-148752](https://nvd.nist.gov/vuln/detail/CVE-2026-148752) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cool Plugins Cryp… |
+| 2026-12-10 13:17:55 | [CVE-2026-148753](https://nvd.nist.gov/vuln/detail/CVE-2026-148753) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cozmoslabs Paid Member S… |
+| 2026-12-10 13:17:56 | [CVE-2026-149291](https://nvd.nist.gov/vuln/detail/CVE-2026-149291) | Low | 1.9 | A vulnerability was determined in Nova-Hunting nova-proximity 1.2.0. This impacts the function _scan_scripts_directory… |
+| 2026-12-10 13:17:56 | [CVE-2026-25666](https://nvd.nist.gov/vuln/detail/CVE-2026-25666) | High | 7.0 | Ericsson PCG (versions prior to 1.33) and PCC (versions prior to 1.42) contains a vulnerability in the Timer Wheel comp… |
+| 2026-12-10 13:17:56 | [CVE-2026-58577](https://nvd.nist.gov/vuln/detail/CVE-2026-58577) |  |  | Incomplete cleanup in mod_http2 in Apache HTTP Server 2.4.58 through 2.4.71 leaves a stale reference to an HTTP/2 strea… |
+| 2026-12-10 13:17:57 | [CVE-2026-80468](https://nvd.nist.gov/vuln/detail/CVE-2026-80468) | High | 7.5 | Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılı… |
 
 ## Data source
 
