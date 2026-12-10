@@ -9,22 +9,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 08:21 UTC
+## Latest list — 2026-12-10 09:21 UTC
 
-New CVEs published between 2026-12-10 07:19 UTC and 2026-12-10 08:21 UTC.
+New CVEs published between 2026-12-10 08:21 UTC and 2026-12-10 09:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-10T08-21-03-32975Z.csv)
+[Full CSV](data/new-cves-2026-12-10T09-21-44-695391Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-10 08:18:46 | [CVE-2026-119100](https://nvd.nist.gov/vuln/detail/CVE-2026-119100) | High | 7.2 | The Custom WooCommerce Checkout Fields Editor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the… |
-| 2026-12-10 08:18:46 | [CVE-2026-128114](https://nvd.nist.gov/vuln/detail/CVE-2026-128114) | High | 7.2 | The Media Cloud for Bunny CDN, Amazon S3, Cloudflare R2, Google Cloud Storage, DigitalOcean and more plugin for WordPre… |
-| 2026-12-10 08:18:47 | [CVE-2026-131691](https://nvd.nist.gov/vuln/detail/CVE-2026-131691) | High | 7.2 | The Email Encoder – Protect Email Addresses and Phone Numbers plugin for WordPress is vulnerable to Stored Cross-Site S… |
-| 2026-12-10 08:18:47 | [CVE-2026-143952](https://nvd.nist.gov/vuln/detail/CVE-2026-143952) | Medium | 5.5 | A flaw was found in dbus-daemon. When a system service makes a method call on a D-Bus system bus implemented by dbus-da… |
-| 2026-12-10 08:18:47 | [CVE-2026-144136](https://nvd.nist.gov/vuln/detail/CVE-2026-144136) | Medium | 6.5 | Missing Authorization vulnerability in boldthemes AIKO – AI Developer Lite aiko-developer-lite allows Exploiting Incorr… |
-| 2026-12-10 08:18:48 | [CVE-2026-147572](https://nvd.nist.gov/vuln/detail/CVE-2026-147572) | Low | 2.7 | The Booking calendar, Appointment Booking System plugin for WordPress is vulnerable to authorization bypass in all vers… |
-| 2026-12-10 08:18:48 | [CVE-2026-148639](https://nvd.nist.gov/vuln/detail/CVE-2026-148639) | Medium | 6.4 | Server-Side Request Forgery (SSRF) vulnerability in WPFunnels Team Product Feed Manager best-woocommerce-feed allows Se… |
-| 2026-12-10 08:18:48 | [CVE-2026-149061](https://nvd.nist.gov/vuln/detail/CVE-2026-149061) | High | 7.5 | The BuddyPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 14.5.2… |
+| 2026-12-10 09:17:33 | [CVE-2026-101291](https://nvd.nist.gov/vuln/detail/CVE-2026-101291) | Medium | 5.9 | A flaw was found in QEMU's WebSocket server implementation. The qio_channel_websock_set_watch method checks that the en… |
+| 2026-12-10 09:17:34 | [CVE-2026-116470](https://nvd.nist.gov/vuln/detail/CVE-2026-116470) | Medium | 4.4 | A flaw was found in the SCIM user listing endpoint of Keycloak, an open-source identity and access management solution.… |
+| 2026-12-10 09:17:34 | [CVE-2026-129476](https://nvd.nist.gov/vuln/detail/CVE-2026-129476) | Medium | 6.8 | An authentication bypass vulnerability in Avaya Aura® Device Services may enable unauthorized issuance of a token for a… |
+| 2026-12-10 09:17:34 | [CVE-2026-129842](https://nvd.nist.gov/vuln/detail/CVE-2026-129842) | Critical | 9.8 | Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Signum Teknoloji… |
+| 2026-12-10 09:17:35 | [CVE-2026-141195](https://nvd.nist.gov/vuln/detail/CVE-2026-141195) | High | 7.5 | The viewer inserts the file name from server file-transfer packets into a local path without any check. A hostile or co… |
+| 2026-12-10 09:17:35 | [CVE-2026-141196](https://nvd.nist.gov/vuln/detail/CVE-2026-141196) | High | 7.6 | The viewer sends the user's standing PulseAudio cookie to the server, also with sound disabled, and tunnels server byte… |
+| 2026-12-10 09:17:35 | [CVE-2026-145923](https://nvd.nist.gov/vuln/detail/CVE-2026-145923) |  |  | In the Linux kernel, the following vulnerability has been resolved: xen/events: take xenbus device reference for events… |
+| 2026-12-10 09:17:36 | [CVE-2026-145924](https://nvd.nist.gov/vuln/detail/CVE-2026-145924) |  |  | In the Linux kernel, the following vulnerability has been resolved: xen/pciback: fix config space access validation The… |
+| 2026-12-10 09:17:36 | [CVE-2026-145925](https://nvd.nist.gov/vuln/detail/CVE-2026-145925) |  |  | In the Linux kernel, the following vulnerability has been resolved: xen-netback: serialise multicast filter list update… |
+| 2026-12-10 09:17:36 | [CVE-2026-145926](https://nvd.nist.gov/vuln/detail/CVE-2026-145926) |  |  | In the Linux kernel, the following vulnerability has been resolved: xen-netback: reset the hash configuration when the… |
+| 2026-12-10 09:17:36 | [CVE-2026-146709](https://nvd.nist.gov/vuln/detail/CVE-2026-146709) | High | 7.5 | A flaw was found in librelp. An attacker on the network can bypass peer authentication to inject forged log entries or… |
+| 2026-12-10 09:17:36 | [CVE-2026-146710](https://nvd.nist.gov/vuln/detail/CVE-2026-146710) | Medium | 5.3 | This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the informa… |
+| 2026-12-10 09:17:36 | [CVE-2026-146711](https://nvd.nist.gov/vuln/detail/CVE-2026-146711) | Medium | 5.3 | This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the informa… |
+| 2026-12-10 09:17:37 | [CVE-2026-147301](https://nvd.nist.gov/vuln/detail/CVE-2026-147301) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WordLift Srl Word… |
+| 2026-12-10 09:17:37 | [CVE-2026-147725](https://nvd.nist.gov/vuln/detail/CVE-2026-147725) | Medium | 5.9 | A flaw was found in the TFTP client. The client fails to validate the source network address or Transfer Identifier (TI… |
+| 2026-12-10 09:17:37 | [CVE-2026-148635](https://nvd.nist.gov/vuln/detail/CVE-2026-148635) | Medium | 4.3 | Missing Authorization vulnerability in Webdeclic WPMasterToolKit wpmastertoolkit allows Exploiting Incorrectly Configur… |
+| 2026-12-10 09:17:37 | [CVE-2026-148656](https://nvd.nist.gov/vuln/detail/CVE-2026-148656) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Dimitri Grassi Salon boo… |
+| 2026-12-10 09:17:37 | [CVE-2026-148660](https://nvd.nist.gov/vuln/detail/CVE-2026-148660) | Medium | 5.3 | Missing Authorization vulnerability in 10up Simple Podcasting simple-podcasting allows Exploiting Incorrectly Configure… |
+| 2026-12-10 09:17:38 | [CVE-2026-148663](https://nvd.nist.gov/vuln/detail/CVE-2026-148663) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Speedo Team Me… |
+| 2026-12-10 09:17:38 | [CVE-2026-148842](https://nvd.nist.gov/vuln/detail/CVE-2026-148842) | Medium | 5.3 | A flaw was found in the client policy engine of Keycloak, an open-source identity and access management solution. When… |
+| 2026-12-10 09:17:38 | [CVE-2026-148844](https://nvd.nist.gov/vuln/detail/CVE-2026-148844) | Medium | 6.8 | A flaw was found in the refresh token handling logic of keycloak-services, the core component of the Keycloak identity… |
+| 2026-12-10 09:17:38 | [CVE-2026-148848](https://nvd.nist.gov/vuln/detail/CVE-2026-148848) | Medium | 4.2 | A flaw was found in the Keycloak identity and access management server. The Minimum ACR Value setting, which is intende… |
 
 ## Data source
 
