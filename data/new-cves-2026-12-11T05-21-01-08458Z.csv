@@ -1,0 +1,2 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-11T05:18:13.69Z,CVE-2026-150049,MEDIUM,6.9,Received,CWE-209,3,express-restify-mongoose before 8.0.0 allows disclosure of possibly sensitive information because its default onError middleware does not remove enough error details.
