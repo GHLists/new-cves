@@ -9,39 +9,60 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 23:18 UTC
+## Latest list — 2026-12-11 00:21 UTC
 
-New CVEs published between 2026-12-10 22:19 UTC and 2026-12-10 23:18 UTC.
+New CVEs published between 2026-12-10 23:18 UTC and 2026-12-11 00:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-10T23-18-34-202329Z.csv)
+[Full CSV](data/new-cves-2026-12-11T00-21-09-676921Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-10 22:20:29 | [CVE-2026-137676](https://nvd.nist.gov/vuln/detail/CVE-2026-137676) | High | 7.2 | LimeSurvey Community Edition versions 7.12.1 through 7.14.0 contain a stored cross-site scripting vulnerability in the… |
-| 2026-12-10 22:20:31 | [CVE-2026-139933](https://nvd.nist.gov/vuln/detail/CVE-2026-139933) | Critical | 9.1 | Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoo… |
-| 2026-12-10 22:21:03 | [CVE-2026-147819](https://nvd.nist.gov/vuln/detail/CVE-2026-147819) | High | 7.6 | Zerogic SMS Forwarder for Android prior to 10.09.24 contains a missing authentication vulnerability in the PC Sync feat… |
-| 2026-12-10 22:21:03 | [CVE-2026-149920](https://nvd.nist.gov/vuln/detail/CVE-2026-149920) | Critical | 9.3 | If you have a Craft site with a public GraphQL endpoint that allows anonymous queries, you should update immediately. I… |
-| 2026-12-10 22:21:06 | [CVE-2026-73527](https://nvd.nist.gov/vuln/detail/CVE-2026-73527) |  |  | Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. |
-| 2026-12-10 22:21:08 | [CVE-2026-97044](https://nvd.nist.gov/vuln/detail/CVE-2026-97044) |  |  | Conversion of Unicode hostnames to ASCII did not limit the maximum size of DNS labels, resulting in potential excessive… |
-| 2026-12-10 22:21:08 | [CVE-2026-97047](https://nvd.nist.gov/vuln/detail/CVE-2026-97047) |  |  | A malicious backend returning a very large number of trailers could cause excessive consumption in ReverseProxy, due to… |
-| 2026-12-10 22:21:08 | [CVE-2026-97048](https://nvd.nist.gov/vuln/detail/CVE-2026-97048) |  |  | A maliciously-crafted Content-Type or Content-Disposition header could cause excessive allocations in parsing, by inclu… |
-| 2026-12-10 22:21:08 | [CVE-2026-97049](https://nvd.nist.gov/vuln/detail/CVE-2026-97049) |  |  | A Content-Disposition header containing a small field and/or file name in a long header value (filled with spaces or ot… |
-| 2026-12-10 22:21:08 | [CVE-2026-97050](https://nvd.nist.gov/vuln/detail/CVE-2026-97050) |  |  | When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/js… |
-| 2026-12-10 22:21:08 | [CVE-2026-97053](https://nvd.nist.gov/vuln/detail/CVE-2026-97053) |  |  | Under certain circumstances, an HTTPS proxy could observe the content of HTTPS requests sent by a net/http client. If t… |
-| 2026-12-10 23:17:28 | [CVE-2026-125296](https://nvd.nist.gov/vuln/detail/CVE-2026-125296) | Medium | 5.7 | A potential security vulnerability has been identified in certain HP PageWide XL printers that could potentially allow… |
-| 2026-12-10 23:17:28 | [CVE-2026-146831](https://nvd.nist.gov/vuln/detail/CVE-2026-146831) | Medium | 6.0 | Reachable Assertion (CWE-617) in TCPlp TCP input handling (tcplp_input() in third_party/tcplp/bsdtcp/tcp_input.c) in Th… |
-| 2026-12-10 23:17:31 | [CVE-2026-149921](https://nvd.nist.gov/vuln/detail/CVE-2026-149921) | High | 8.3 | The MongoDB Python Driver's GridFS file API does not validate the type of a caller-supplied file name before using it t… |
-| 2026-12-10 23:17:31 | [CVE-2026-149993](https://nvd.nist.gov/vuln/detail/CVE-2026-149993) | High | 8.1 | Postiz has a public endpoint that streams a video from a URL, used when picking a frame of a video in the media setting… |
-| 2026-12-10 23:17:31 | [CVE-2026-149994](https://nvd.nist.gov/vuln/detail/CVE-2026-149994) | High | 8.5 | Postiz notifications name the channel a post failed on, and the notification list rendered that text as HTML without es… |
-| 2026-12-10 23:17:31 | [CVE-2026-149995](https://nvd.nist.gov/vuln/detail/CVE-2026-149995) | Medium | 6.9 | Postiz checks URLs supplied by users (webhooks, media imports, the public video stream) against a list of internal addr… |
-| 2026-12-10 23:17:32 | [CVE-2026-79612](https://nvd.nist.gov/vuln/detail/CVE-2026-79612) | High | 7.1 | Postiz limited only the invoice list of an organization's billing to its administrators. The other billing actions, suc… |
-| 2026-12-10 23:17:33 | [CVE-2026-85275](https://nvd.nist.gov/vuln/detail/CVE-2026-85275) | High | 8.7 | Hashview is a web front end for password cracking and analytics. Prior to 0.8.3, Hashview's hashview/utils/utils.py sav… |
-| 2026-12-10 23:17:33 | [CVE-2026-85280](https://nvd.nist.gov/vuln/detail/CVE-2026-85280) | High | 8.2 | go-openapi swag provides utility packages used by go-openapi projects. Prior to 0.27.1, yamlutils.YAMLToJSON repeatedly… |
-| 2026-12-10 23:17:33 | [CVE-2026-85727](https://nvd.nist.gov/vuln/detail/CVE-2026-85727) | Medium | 5.9 | TinyWeb is a web server for Windows written in Delphi. Prior to 2.05, TinyWeb accepts requests with a non-empty Transfe… |
-| 2026-12-10 23:17:33 | [CVE-2026-85728](https://nvd.nist.gov/vuln/detail/CVE-2026-85728) | Medium | 5.3 | TinyWeb is a web server for Windows written in Delphi. Prior to 2.05, TinyWeb writes the decoded URI path and other use… |
-| 2026-12-10 23:17:33 | [CVE-2026-85729](https://nvd.nist.gov/vuln/detail/CVE-2026-85729) | High | 7.5 | TinyWeb is a web server for Windows written in Delphi. Prior to 2.05, TinyWeb's TSocket.Destroy method decrements the g… |
-| 2026-12-10 23:17:33 | [CVE-2026-86010](https://nvd.nist.gov/vuln/detail/CVE-2026-86010) | High | 8.7 | Move Examples Gallery is a web application for browsing and rendering Move language example projects. Prior to 0.1.1, t… |
-| 2026-12-10 23:17:34 | [CVE-2026-96779](https://nvd.nist.gov/vuln/detail/CVE-2026-96779) | Critical | 9.8 | NewClaw is a local-first cognitive assistant with persistent semantic memory, native tool calling, provider fallback, a… |
+| 2026-12-11 00:17:13 | [CVE-2026-149948](https://nvd.nist.gov/vuln/detail/CVE-2026-149948) | High | 7.0 | WWBN AVideo before 29.13.0 contains an incorrect authorization vulnerability that allows restricted administrators to b… |
+| 2026-12-11 00:17:13 | [CVE-2026-149949](https://nvd.nist.gov/vuln/detail/CVE-2026-149949) | Medium | 5.3 | WWBN AVideo before 29.13.0 contains an incorrect authorization vulnerability in objects/videoAddNew.json.php that allow… |
+| 2026-12-11 00:17:14 | [CVE-2026-149950](https://nvd.nist.gov/vuln/detail/CVE-2026-149950) | Medium | 6.9 | WWBN AVideo before 29.13.0 contains an incorrect authorization vulnerability in the AutoPostOnSocialMedia plugin endpoi… |
+| 2026-12-11 00:17:14 | [CVE-2026-149951](https://nvd.nist.gov/vuln/detail/CVE-2026-149951) | Medium | 5.3 | WWBN AVideo before 29.13.0 contains a missing authorization vulnerability in view/mini-upload-form/upload.php that allo… |
+| 2026-12-11 00:17:14 | [CVE-2026-149952](https://nvd.nist.gov/vuln/detail/CVE-2026-149952) | High | 8.7 | Pangolin 1.19.3 before 1.27.2 contains a missing authorization vulnerability in the /rdp, /ssh and /vnc browser gateway… |
+| 2026-12-11 00:17:14 | [CVE-2026-149953](https://nvd.nist.gov/vuln/detail/CVE-2026-149953) | Medium | 6.3 | VoidAuth before 1.19.2 contains an incorrect authorization vulnerability in the registration handlers of server/routes/… |
+| 2026-12-11 00:17:14 | [CVE-2026-149954](https://nvd.nist.gov/vuln/detail/CVE-2026-149954) | Medium | 6.9 | smolvm before 1.36.0 contains a link following vulnerability in safe_unpack_skipping() that allows attackers to escape… |
+| 2026-12-11 00:17:15 | [CVE-2026-149955](https://nvd.nist.gov/vuln/detail/CVE-2026-149955) | High | 7.1 | FreeScout before 1.8.248 contains an allocation of resources without limits vulnerability in the POST /polycast/receive… |
+| 2026-12-11 00:17:15 | [CVE-2026-149956](https://nvd.nist.gov/vuln/detail/CVE-2026-149956) | High | 8.7 | aiortc before 1.17.0 contains an infinite loop vulnerability in decode_params() that allows remote WebRTC peers to exha… |
+| 2026-12-11 00:17:15 | [CVE-2026-149957](https://nvd.nist.gov/vuln/detail/CVE-2026-149957) | High | 8.7 | VoidAuth 1.18.1 before 1.19.2 contains an infinite loop vulnerability in its optional LDAP server where readLength() de… |
+| 2026-12-11 00:17:15 | [CVE-2026-149958](https://nvd.nist.gov/vuln/detail/CVE-2026-149958) | High | 8.2 | Exarch 0.2.4 before 0.8.0 contains a link following vulnerability in TAR and ZIP extraction because DirCache::ensure_di… |
+| 2026-12-11 00:17:15 | [CVE-2026-149959](https://nvd.nist.gov/vuln/detail/CVE-2026-149959) | Critical | 9.0 | Kite before 0.19.0 contains a cross-site WebSocket hijacking vulnerability because the shared upgrader in pkg/wsutil/ws… |
+| 2026-12-11 00:17:16 | [CVE-2026-149960](https://nvd.nist.gov/vuln/detail/CVE-2026-149960) | High | 8.5 | Authorizer 2.4.0-rc.5 before 2.4.8 contains an incorrect authorization vulnerability in the SCIM PATCH /scim/v2/Users/{… |
+| 2026-12-11 00:17:16 | [CVE-2026-149961](https://nvd.nist.gov/vuln/detail/CVE-2026-149961) | Medium | 5.3 | ProjectSend 2.5.0 before 2.8.0 contains a missing authorization vulnerability that allows authenticated client users to… |
+| 2026-12-11 00:17:16 | [CVE-2026-149962](https://nvd.nist.gov/vuln/detail/CVE-2026-149962) | Low | 2.3 | Zerobyte before 0.44.1 contains a cross-site request forgery vulnerability in its cookie-authenticated /api/v1 API that… |
+| 2026-12-11 00:17:16 | [CVE-2026-149963](https://nvd.nist.gov/vuln/detail/CVE-2026-149963) | Medium | 5.3 | Semaphore UI before 2.19.20 contains an authorization bypass vulnerability that allows authenticated Manager-role users… |
+| 2026-12-11 00:17:16 | [CVE-2026-149964](https://nvd.nist.gov/vuln/detail/CVE-2026-149964) | Medium | 6.0 | GPT-Load 2.0.0-beta.1 before 2.0.0-rc.64 contains an authorization bypass vulnerability in its OpenAI Responses gateway… |
+| 2026-12-11 00:17:16 | [CVE-2026-149965](https://nvd.nist.gov/vuln/detail/CVE-2026-149965) | Medium | 5.3 | AdventureLog 0.12.1 before 0.14.0 contains an improper authentication vulnerability that allows deactivated users to ke… |
+| 2026-12-11 00:17:17 | [CVE-2026-149966](https://nvd.nist.gov/vuln/detail/CVE-2026-149966) | Medium | 5.3 | Rejetto HFS 3.4.0 before 3.4.2 contains a stored cross-site scripting vulnerability that allows users with upload permi… |
+| 2026-12-11 00:17:17 | [CVE-2026-149967](https://nvd.nist.gov/vuln/detail/CVE-2026-149967) | Critical | 9.3 | Pangolin before 1.27.0 contains an incorrect authorization vulnerability in createTarget() and updateTarget() that fail… |
+| 2026-12-11 00:17:17 | [CVE-2026-149968](https://nvd.nist.gov/vuln/detail/CVE-2026-149968) | Medium | 5.3 | Monoscope before 0.6.32 contains a login cross-site request forgery vulnerability that allows attackers to sign victims… |
+| 2026-12-11 00:17:17 | [CVE-2026-149969](https://nvd.nist.gov/vuln/detail/CVE-2026-149969) | High | 7.1 | django-import-export before 4.4.6 contains an authorization bypass vulnerability in the import row update path that all… |
+| 2026-12-11 00:17:17 | [CVE-2026-149970](https://nvd.nist.gov/vuln/detail/CVE-2026-149970) | Medium | 6.9 | asciinema-server 20250509 before 20261206 contains a path traversal vulnerability that allows recording uploaders to wr… |
+| 2026-12-11 00:17:18 | [CVE-2026-149971](https://nvd.nist.gov/vuln/detail/CVE-2026-149971) | Medium | 5.3 | Mission Control 2.2.0 before 2.4.0 contains an incorrect authorization vulnerability that allows strict-workspace users… |
+| 2026-12-11 00:17:18 | [CVE-2026-149972](https://nvd.nist.gov/vuln/detail/CVE-2026-149972) | Medium | 5.3 | Ryot before 10.6.0 contains a server-side request forgery vulnerability that allows authenticated users to make the ser… |
+| 2026-12-11 00:17:18 | [CVE-2026-149973](https://nvd.nist.gov/vuln/detail/CVE-2026-149973) | Medium | 6.9 | MaxKB 2.10.2 before 2.10.9 contains a server-side request forgery vulnerability that allows unauthenticated attackers t… |
+| 2026-12-11 00:17:18 | [CVE-2026-149974](https://nvd.nist.gov/vuln/detail/CVE-2026-149974) | Medium | 5.3 | Hanko 3.0.0 before 3.2.0 contains an incorrect authorization vulnerability that allows attackers to log in through disa… |
+| 2026-12-11 00:17:18 | [CVE-2026-149975](https://nvd.nist.gov/vuln/detail/CVE-2026-149975) | Medium | 6.9 | PgBackWeb through 0.5.2 contains an improper restriction of excessive authentication attempts vulnerability in the Rate… |
+| 2026-12-11 00:17:19 | [CVE-2026-149976](https://nvd.nist.gov/vuln/detail/CVE-2026-149976) | Medium | 5.3 | LibrePhotos 1.5.0 before 1.6.0 contains an incorrect authorization vulnerability in the GET /api/sync/photos/ endpoint… |
+| 2026-12-11 00:17:19 | [CVE-2026-149977](https://nvd.nist.gov/vuln/detail/CVE-2026-149977) | Low | 2.3 | Tandoor Recipes 2.6.0 before 2.7.9 contains an incorrect authorization vulnerability caused by stale household membersh… |
+| 2026-12-11 00:17:19 | [CVE-2026-149978](https://nvd.nist.gov/vuln/detail/CVE-2026-149978) | High | 7.7 | Bastillion before 6.0.5 contains an insufficient session expiration vulnerability in the /admin/terms.ws terminal WebSo… |
+| 2026-12-11 00:17:19 | [CVE-2026-149979](https://nvd.nist.gov/vuln/detail/CVE-2026-149979) | Medium | 5.3 | AdventureLog before 0.14.0 contains an authorization bypass vulnerability in ItineraryViewSet.create() that allows auth… |
+| 2026-12-11 00:17:19 | [CVE-2026-149980](https://nvd.nist.gov/vuln/detail/CVE-2026-149980) | Medium | 6.0 | Bastillion before 6.0.4 contains an authorization bypass vulnerability in UploadAndPushKtrl that allows authenticated u… |
+| 2026-12-11 00:17:19 | [CVE-2026-149981](https://nvd.nist.gov/vuln/detail/CVE-2026-149981) | Medium | 5.3 | gptme before 0.38.0 contains a stored cross-site scripting vulnerability in the GET /api/v2/conversations/<id>/files/<p… |
+| 2026-12-11 00:17:20 | [CVE-2026-149982](https://nvd.nist.gov/vuln/detail/CVE-2026-149982) | Medium | 6.3 | Rejetto HFS 3.1.0 before 3.4.1 contains an incorrect authorization vulnerability in the WebDAV PUT handler in src/webda… |
+| 2026-12-11 00:17:20 | [CVE-2026-149983](https://nvd.nist.gov/vuln/detail/CVE-2026-149983) | Medium | 5.3 | Worklenz before 3.4.1 contains an authorization bypass vulnerability in the GET /api/v1/task-comments/download endpoint… |
+| 2026-12-11 00:17:20 | [CVE-2026-149984](https://nvd.nist.gov/vuln/detail/CVE-2026-149984) | Medium | 6.9 | Monoscope 0.6.26 before 0.6.32 contains a missing authorization vulnerability in apiKeyAuthHandler() that accepts unaut… |
+| 2026-12-11 00:17:20 | [CVE-2026-149985](https://nvd.nist.gov/vuln/detail/CVE-2026-149985) | Medium | 5.1 | Modoboa before 2.13.0 contains an incorrect authorization vulnerability in the quarantine mark_selection API that allow… |
+| 2026-12-11 00:17:20 | [CVE-2026-149986](https://nvd.nist.gov/vuln/detail/CVE-2026-149986) | High | 8.7 | Mailu before 2024.06.74 contains an incorrect authorization vulnerability in its Nginx configuration that allows unauth… |
+| 2026-12-11 00:17:21 | [CVE-2026-149987](https://nvd.nist.gov/vuln/detail/CVE-2026-149987) | Low | 2.3 | AdventureLog 0.12.0 before 0.14.0 contains a server-side request forgery vulnerability in remote image import because _… |
+| 2026-12-11 00:17:21 | [CVE-2026-149988](https://nvd.nist.gov/vuln/detail/CVE-2026-149988) | Medium | 5.3 | Databasus before 3.65.0 contains an incorrect authorization vulnerability in the POST /api/v1/notifiers/direct-test end… |
+| 2026-12-11 00:17:21 | [CVE-2026-149989](https://nvd.nist.gov/vuln/detail/CVE-2026-149989) | Medium | 5.3 | Semaphore UI before 2.19.22 contains an incorrect authorization vulnerability in AddRepository() that allows authentica… |
+| 2026-12-11 00:17:21 | [CVE-2026-149990](https://nvd.nist.gov/vuln/detail/CVE-2026-149990) | Medium | 5.3 | Worklenz before 3.4.3 contains an authorization bypass vulnerability that allows authenticated guests to modify or dele… |
+| 2026-12-11 00:17:21 | [CVE-2026-149991](https://nvd.nist.gov/vuln/detail/CVE-2026-149991) | Critical | 9.3 | Ocelot through 25.0.3 contains an incorrect comparison vulnerability in IPSecurityPolicy.Security that allows unauthent… |
+| 2026-12-11 00:17:22 | [CVE-2026-149996](https://nvd.nist.gov/vuln/detail/CVE-2026-149996) | Medium | 5.3 | Postiz checks the URL of the webhook test request and of an RSS Auto Post feed before fetching it, but fetched with a c… |
+| 2026-12-11 00:17:22 | [CVE-2026-18407](https://nvd.nist.gov/vuln/detail/CVE-2026-18407) | Critical | 9.3 | node-wkhtmltopdf versions 0.3.0 through 0.4.0 derive command-line option names from arbitrary options-object keys and,… |
 
 ## Data source
 
