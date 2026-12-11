@@ -9,26 +9,29 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 09:18 UTC
+## Latest list — 2026-12-11 10:20 UTC
 
-New CVEs published between 2026-12-11 08:19 UTC and 2026-12-11 09:18 UTC.
+New CVEs published between 2026-12-11 09:18 UTC and 2026-12-11 10:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-11T09-18-38-830665Z.csv)
+[Full CSV](data/new-cves-2026-12-11T10-20-18-305322Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-11 09:17:42 | [CVE-2026-118206](https://nvd.nist.gov/vuln/detail/CVE-2026-118206) | High | 7.2 | The ShortPixel Adaptive Images – WebP, AVIF, CDN, Image Optimization plugin for WordPress is vulnerable to Stored Cross… |
-| 2026-12-11 09:17:42 | [CVE-2026-120378](https://nvd.nist.gov/vuln/detail/CVE-2026-120378) | Medium | 4.9 | An **out-of-bounds read** flaw has been found in the wb_getgrsid_got_alias_members_names() function in wb_getgrsid.c of… |
-| 2026-12-11 09:17:43 | [CVE-2026-144346](https://nvd.nist.gov/vuln/detail/CVE-2026-144346) | Critical | 9.8 | The JetAppointment (jet-appointments-booking) plugin for WordPress is vulnerable to PHP Object Injection in all version… |
-| 2026-12-11 09:17:43 | [CVE-2026-147825](https://nvd.nist.gov/vuln/detail/CVE-2026-147825) | High | 8.1 | The WP Directory Kit plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 1… |
-| 2026-12-11 09:17:43 | [CVE-2026-148804](https://nvd.nist.gov/vuln/detail/CVE-2026-148804) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in LifterLMS LifterLMS lift… |
-| 2026-12-11 09:17:43 | [CVE-2026-148812](https://nvd.nist.gov/vuln/detail/CVE-2026-148812) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Atarim Atarim ata… |
-| 2026-12-11 09:17:44 | [CVE-2026-148813](https://nvd.nist.gov/vuln/detail/CVE-2026-148813) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in AyeCode Ltd GeoDirectory… |
-| 2026-12-11 09:17:44 | [CVE-2026-148999](https://nvd.nist.gov/vuln/detail/CVE-2026-148999) | Medium | 5.4 | The Simple Colorbox plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'comment' param… |
-| 2026-12-11 09:17:44 | [CVE-2026-149121](https://nvd.nist.gov/vuln/detail/CVE-2026-149121) | High | 7.5 | The GamiPress – Gamification plugin to reward points, badges & ranks in WordPress, now with AI plugin for WordPress is… |
-| 2026-12-11 09:17:44 | [CVE-2026-149545](https://nvd.nist.gov/vuln/detail/CVE-2026-149545) | Medium | 6.4 | The WP-EMail plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wp-email-title' parameter in al… |
-| 2026-12-11 09:17:44 | [CVE-2026-149548](https://nvd.nist.gov/vuln/detail/CVE-2026-149548) | Medium | 6.4 | The Recipe Card Blocks by WPZOOM plugin for WordPress is vulnerable to Stored Cross-Site Scripting in versions up to, a… |
-| 2026-12-11 09:17:44 | [CVE-2026-149688](https://nvd.nist.gov/vuln/detail/CVE-2026-149688) | Medium | 6.4 | The Recipe Card Blocks plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'content' parameter in… |
+| 2026-12-11 10:18:30 | [CVE-2026-138524](https://nvd.nist.gov/vuln/detail/CVE-2026-138524) | High | 7.5 | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Folio Team Prevent D… |
+| 2026-12-11 10:18:30 | [CVE-2026-138541](https://nvd.nist.gov/vuln/detail/CVE-2026-138541) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Qode Interactive… |
+| 2026-12-11 10:18:30 | [CVE-2026-141007](https://nvd.nist.gov/vuln/detail/CVE-2026-141007) | Medium | 6.5 | Missing Authorization vulnerability in WPVibes Elementor Addon Elements addon-elements-for-elementor-page-builder allow… |
+| 2026-12-11 10:18:31 | [CVE-2026-144010](https://nvd.nist.gov/vuln/detail/CVE-2026-144010) | Critical | 9.8 | Deserialization of Untrusted Data vulnerability in Streamline CartBounty – Save and recover abandoned carts for WooComm… |
+| 2026-12-11 10:18:31 | [CVE-2026-144012](https://nvd.nist.gov/vuln/detail/CVE-2026-144012) | Critical | 9.8 | Deserialization of Untrusted Data vulnerability in Icegram Icegram Collect icegram-rainmaker allows Object Injection.Th… |
+| 2026-12-11 10:18:31 | [CVE-2026-144024](https://nvd.nist.gov/vuln/detail/CVE-2026-144024) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in David Lingren Med… |
+| 2026-12-11 10:18:31 | [CVE-2026-144056](https://nvd.nist.gov/vuln/detail/CVE-2026-144056) | High | 8.8 | Deserialization of Untrusted Data vulnerability in miniOrange SAML Single Sign On – SSO Login miniorange-saml-20-single… |
+| 2026-12-11 10:18:32 | [CVE-2026-144059](https://nvd.nist.gov/vuln/detail/CVE-2026-144059) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in wpsoul Greenshift… |
+| 2026-12-11 10:18:32 | [CVE-2026-147306](https://nvd.nist.gov/vuln/detail/CVE-2026-147306) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Icegram Icegram i… |
+| 2026-12-11 10:18:32 | [CVE-2026-147308](https://nvd.nist.gov/vuln/detail/CVE-2026-147308) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in GS Plugins GS Tes… |
+| 2026-12-11 10:18:32 | [CVE-2026-147309](https://nvd.nist.gov/vuln/detail/CVE-2026-147309) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in GS Plugins WordPr… |
+| 2026-12-11 10:18:32 | [CVE-2026-147315](https://nvd.nist.gov/vuln/detail/CVE-2026-147315) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in XplodedThemes WPI… |
+| 2026-12-11 10:18:32 | [CVE-2026-147320](https://nvd.nist.gov/vuln/detail/CVE-2026-147320) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Xylus Themes WP E… |
+| 2026-12-11 10:18:33 | [CVE-2026-150085](https://nvd.nist.gov/vuln/detail/CVE-2026-150085) | High | 8.6 | XOOPS Tad Assignment developed by the Information Center, Bureau of Education, Tainan City Government has a Code Inject… |
+| 2026-12-11 10:18:33 | [CVE-2026-150086](https://nvd.nist.gov/vuln/detail/CVE-2026-150086) | High | 8.6 | XOOPS Tad Evaluation developed by the Information Center, Bureau of Education, Tainan City Government has an OS Command… |
 
 ## Data source
 
