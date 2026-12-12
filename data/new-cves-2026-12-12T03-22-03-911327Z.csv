@@ -1,0 +1,2 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-12T03:17:05.67Z,CVE-2026-8246,,,Received,CWE-190,4,"XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data. With the join-character-data SAX feature enabled, XML::LibXML::SAX buffers each run of character data and joins it in CBufferCharacters. CBufferLength sums the buffered ch…"
