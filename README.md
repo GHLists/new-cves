@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 14:18 UTC
+## Latest list — 2026-12-13 15:18 UTC
 
-New CVEs published between 2026-12-13 13:20 UTC and 2026-12-13 14:18 UTC.
+New CVEs published between 2026-12-13 14:18 UTC and 2026-12-13 15:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-13T14-18-29-567371Z.csv)
+[Full CSV](data/new-cves-2026-12-13T15-18-31-351104Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-13 14:17:42 | [CVE-2026-150702](https://nvd.nist.gov/vuln/detail/CVE-2026-150702) | Medium | 5.5 | A vulnerability has been found in Dev-syphax LANserve up to 1.0.2. This vulnerability affects the function handleGet/ha… |
-| 2026-12-13 14:17:42 | [CVE-2026-150708](https://nvd.nist.gov/vuln/detail/CVE-2026-150708) | Medium | 5.5 | A vulnerability was found in owntracks recorder up to 1.0.5. This issue affects the function mg_get_var of the file htt… |
-| 2026-12-13 14:17:43 | [CVE-2026-150709](https://nvd.nist.gov/vuln/detail/CVE-2026-150709) | Medium | 5.5 | A vulnerability was determined in magicblack MacCMS10. Impacted is the function Submit of the file application/api/cont… |
-| 2026-12-13 14:17:43 | [CVE-2026-150710](https://nvd.nist.gov/vuln/detail/CVE-2026-150710) | Low | 1.9 | A vulnerability was identified in Ville Helin WLA DX up to 10.7. The affected element is the function obtain_source_fil… |
+| 2026-12-13 15:17:41 | [CVE-2026-150717](https://nvd.nist.gov/vuln/detail/CVE-2026-150717) | High | 7.1 | A security flaw has been discovered in PureVPN up to 7.2.1 on macOS. The impacted element is the function connectWithPa… |
+| 2026-12-13 15:17:42 | [CVE-2026-150718](https://nvd.nist.gov/vuln/detail/CVE-2026-150718) | Low | 2.1 | A weakness has been identified in LibRaw up to 0.22.3. This affects the function selectCRXFrame of the file src/metadat… |
+| 2026-12-13 15:17:43 | [CVE-2026-150719](https://nvd.nist.gov/vuln/detail/CVE-2026-150719) | Medium | 5.5 | A security vulnerability has been detected in chenfan0 fideo-live-record 1.1.0/2.0.0/2.1.0. This impacts the function s… |
+| 2026-12-13 15:17:43 | [CVE-2026-150720](https://nvd.nist.gov/vuln/detail/CVE-2026-150720) | Medium | 5.5 | A vulnerability was detected in BlueBubblesApp bluebubbles-server 1.9.9. Affected is an unknown function of the compone… |
 
 ## Data source
 
