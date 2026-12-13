@@ -9,17 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 03:18 UTC
+## Latest list — 2026-12-13 04:18 UTC
 
-New CVEs published between 2026-12-13 02:18 UTC and 2026-12-13 03:18 UTC.
+New CVEs published between 2026-12-13 03:18 UTC and 2026-12-13 04:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-13T03-18-31-097577Z.csv)
+[Full CSV](data/new-cves-2026-12-13T04-18-48-96075Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-13 03:17:10 | [CVE-2026-150611](https://nvd.nist.gov/vuln/detail/CVE-2026-150611) | Medium | 5.1 | A flaw has been found in Big Ideas Computing dbFront up to 1.4.1.1263. This affects an unknown function of the componen… |
-| 2026-12-13 03:17:12 | [CVE-2026-150612](https://nvd.nist.gov/vuln/detail/CVE-2026-150612) | Low | 2.1 | A weakness has been identified in modified eCommerce Shopsoftware up to 3.3.0. This vulnerability affects unknown code… |
-| 2026-12-13 03:17:12 | [CVE-2026-150613](https://nvd.nist.gov/vuln/detail/CVE-2026-150613) | Low | 2.0 | A security vulnerability has been detected in modified eCommerce Shopsoftware up to 3.3.0. This issue affects some unkn… |
+| 2026-12-13 04:17:41 | [CVE-2026-150614](https://nvd.nist.gov/vuln/detail/CVE-2026-150614) | Medium | 4.8 | A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.0. Impacted is an unknown function of the fil… |
+| 2026-12-13 04:17:41 | [CVE-2026-150615](https://nvd.nist.gov/vuln/detail/CVE-2026-150615) | Medium | 6.3 | A vulnerability has been found in modified eCommerce Shopsoftware up to 3.3.0. The impacted element is an unknown funct… |
+| 2026-12-13 04:17:41 | [CVE-2026-150616](https://nvd.nist.gov/vuln/detail/CVE-2026-150616) | Low | 2.1 | A security vulnerability has been detected in Orange View Limited DualSafe Password Manager & Digital Vault Extension u… |
 
 ## Data source
 
