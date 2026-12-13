@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 21:18 UTC
+## Latest list — 2026-12-13 22:19 UTC
 
-New CVEs published between 2026-12-13 20:20 UTC and 2026-12-13 21:18 UTC.
+New CVEs published between 2026-12-13 21:18 UTC and 2026-12-13 22:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-13T21-18-32-218182Z.csv)
+[Full CSV](data/new-cves-2026-12-13T22-19-57-499569Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-13 21:17:41 | [CVE-2026-150750](https://nvd.nist.gov/vuln/detail/CVE-2026-150750) | Low | 2.1 | A vulnerability was identified in zhangbw409 library_manager_system f6c9d9c96bf5d2a32ef741daeaa29d80e6db166b/56514767a5… |
-| 2026-12-13 21:17:41 | [CVE-2026-150751](https://nvd.nist.gov/vuln/detail/CVE-2026-150751) | Low | 2.1 | A security flaw has been discovered in 2017YANR02 CubeRoot up to a6d0a81e16cbbd27b1b2def8390b2eec2b0fe412. This affects… |
-| 2026-12-13 21:17:41 | [CVE-2026-150753](https://nvd.nist.gov/vuln/detail/CVE-2026-150753) | Low | 2.0 | A weakness has been identified in Youseries UReport up to 2.2.9. This impacts the function buildStyle of the file urepo… |
-| 2026-12-13 21:17:41 | [CVE-2026-150754](https://nvd.nist.gov/vuln/detail/CVE-2026-150754) | Medium | 5.1 | A security vulnerability has been detected in HumHub cfiles up to 0.19.2. Affected is an unknown function of the file v… |
+| 2026-12-13 22:17:43 | [CVE-2026-150755](https://nvd.nist.gov/vuln/detail/CVE-2026-150755) | Medium | 5.5 | A vulnerability was detected in aligungr UERANSIM 3.3.0/3.4.0. Affected by this vulnerability is the function extractSl… |
+| 2026-12-13 22:17:43 | [CVE-2026-150756](https://nvd.nist.gov/vuln/detail/CVE-2026-150756) | Medium | 6.9 | A flaw has been found in ggml-org whisper.cpp up to 1.9.6. Affected by this issue is the function whisper_encode_intern… |
+| 2026-12-13 22:17:43 | [CVE-2026-150757](https://nvd.nist.gov/vuln/detail/CVE-2026-150757) | Low | 2.1 | A vulnerability has been found in Ali Irani Auto Upload Images up to 3.4.1. This affects the function isHostSafe of the… |
+| 2026-12-13 22:17:43 | [CVE-2026-150767](https://nvd.nist.gov/vuln/detail/CVE-2026-150767) | Medium | 5.5 | A vulnerability was found in C4illin ConvertX up to 0.20.0. This vulnerability affects unknown code of the file src/ser… |
 
 ## Data source
 
