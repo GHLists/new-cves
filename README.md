@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 13:20 UTC
+## Latest list — 2026-12-13 14:18 UTC
 
-New CVEs published between 2026-12-13 12:18 UTC and 2026-12-13 13:20 UTC.
+New CVEs published between 2026-12-13 13:20 UTC and 2026-12-13 14:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-13T13-20-19-369538Z.csv)
+[Full CSV](data/new-cves-2026-12-13T14-18-29-567371Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-13 13:18:09 | [CVE-2026-150698](https://nvd.nist.gov/vuln/detail/CVE-2026-150698) | Low | 2.1 | A weakness has been identified in SourceCodester Website Link Extractor 1.0. Affected is the function displayLinks/upda… |
-| 2026-12-13 13:18:10 | [CVE-2026-150699](https://nvd.nist.gov/vuln/detail/CVE-2026-150699) | Low | 2.1 | A security vulnerability has been detected in SourceCodester Secured E-Voting System 1.0. Affected by this vulnerabilit… |
-| 2026-12-13 13:18:10 | [CVE-2026-150700](https://nvd.nist.gov/vuln/detail/CVE-2026-150700) | Low | 2.1 | A vulnerability was detected in SourceCodester Real Estate Property Listing App 1.0. Affected by this issue is some unk… |
-| 2026-12-13 13:18:10 | [CVE-2026-150701](https://nvd.nist.gov/vuln/detail/CVE-2026-150701) | Medium | 5.5 | A flaw has been found in SourceCodester Bill Payment Reminder 1.0. This affects the function getMessage of the file ind… |
+| 2026-12-13 14:17:42 | [CVE-2026-150702](https://nvd.nist.gov/vuln/detail/CVE-2026-150702) | Medium | 5.5 | A vulnerability has been found in Dev-syphax LANserve up to 1.0.2. This vulnerability affects the function handleGet/ha… |
+| 2026-12-13 14:17:42 | [CVE-2026-150708](https://nvd.nist.gov/vuln/detail/CVE-2026-150708) | Medium | 5.5 | A vulnerability was found in owntracks recorder up to 1.0.5. This issue affects the function mg_get_var of the file htt… |
+| 2026-12-13 14:17:43 | [CVE-2026-150709](https://nvd.nist.gov/vuln/detail/CVE-2026-150709) | Medium | 5.5 | A vulnerability was determined in magicblack MacCMS10. Impacted is the function Submit of the file application/api/cont… |
+| 2026-12-13 14:17:43 | [CVE-2026-150710](https://nvd.nist.gov/vuln/detail/CVE-2026-150710) | Low | 1.9 | A vulnerability was identified in Ville Helin WLA DX up to 10.7. The affected element is the function obtain_source_fil… |
 
 ## Data source
 
