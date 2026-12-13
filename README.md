@@ -9,18 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 22:19 UTC
+## Latest list — 2026-12-13 23:21 UTC
 
-New CVEs published between 2026-12-13 21:18 UTC and 2026-12-13 22:19 UTC.
+New CVEs published between 2026-12-13 22:19 UTC and 2026-12-13 23:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-13T22-19-57-499569Z.csv)
+[Full CSV](data/new-cves-2026-12-13T23-21-32-527234Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-13 22:17:43 | [CVE-2026-150755](https://nvd.nist.gov/vuln/detail/CVE-2026-150755) | Medium | 5.5 | A vulnerability was detected in aligungr UERANSIM 3.3.0/3.4.0. Affected by this vulnerability is the function extractSl… |
-| 2026-12-13 22:17:43 | [CVE-2026-150756](https://nvd.nist.gov/vuln/detail/CVE-2026-150756) | Medium | 6.9 | A flaw has been found in ggml-org whisper.cpp up to 1.9.6. Affected by this issue is the function whisper_encode_intern… |
-| 2026-12-13 22:17:43 | [CVE-2026-150757](https://nvd.nist.gov/vuln/detail/CVE-2026-150757) | Low | 2.1 | A vulnerability has been found in Ali Irani Auto Upload Images up to 3.4.1. This affects the function isHostSafe of the… |
-| 2026-12-13 22:17:43 | [CVE-2026-150767](https://nvd.nist.gov/vuln/detail/CVE-2026-150767) | Medium | 5.5 | A vulnerability was found in C4illin ConvertX up to 0.20.0. This vulnerability affects unknown code of the file src/ser… |
+| 2026-12-13 23:18:10 | [CVE-2026-150768](https://nvd.nist.gov/vuln/detail/CVE-2026-150768) | Medium | 5.5 | A vulnerability was determined in Aklivity Zilla 2.6.0/2.7.1/2.8.4. This issue affects the function enterQualified_name… |
+| 2026-12-13 23:18:11 | [CVE-2026-150769](https://nvd.nist.gov/vuln/detail/CVE-2026-150769) | Medium | 5.5 | A vulnerability was identified in samanhappy MCPHub up to 1.3.1. Impacted is the function resolveBetterAuthUser of the… |
+| 2026-12-13 23:18:11 | [CVE-2026-150770](https://nvd.nist.gov/vuln/detail/CVE-2026-150770) | Medium | 5.5 | A security flaw has been discovered in EKKOLearnAI ekko-studio up to 0.8.41. The affected element is the function boots… |
+| 2026-12-13 23:18:11 | [CVE-2026-150771](https://nvd.nist.gov/vuln/detail/CVE-2026-150771) | Medium | 5.5 | A weakness has been identified in whiteguo233 OpenBiliClaw up to 0.3.228. The impacted element is the function bilibili… |
+| 2026-12-13 23:18:12 | [CVE-2026-151084](https://nvd.nist.gov/vuln/detail/CVE-2026-151084) |  |  | Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when… |
 
 ## Data source
 
