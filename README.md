@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 12:18 UTC
+## Latest list — 2026-12-13 13:20 UTC
 
-New CVEs published between 2026-12-13 11:20 UTC and 2026-12-13 12:18 UTC.
+New CVEs published between 2026-12-13 12:18 UTC and 2026-12-13 13:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-13T12-18-31-235053Z.csv)
+[Full CSV](data/new-cves-2026-12-13T13-20-19-369538Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-13 12:17:52 | [CVE-2026-150694](https://nvd.nist.gov/vuln/detail/CVE-2026-150694) | Low | 2.1 | A vulnerability was found in LibRaw up to 0.21.4/0.22.3. The affected element is the function crxParseImageHeader of th… |
-| 2026-12-13 12:17:53 | [CVE-2026-150695](https://nvd.nist.gov/vuln/detail/CVE-2026-150695) | Low | 1.9 | A vulnerability was determined in plougher squashfs-tools up to 4.7.5. The impacted element is the function follow_extr… |
-| 2026-12-13 12:17:54 | [CVE-2026-150696](https://nvd.nist.gov/vuln/detail/CVE-2026-150696) | Low | 2.1 | A vulnerability was identified in SourceCodester Secured E-Voting System 1.0. This affects an unknown function of the f… |
-| 2026-12-13 12:17:54 | [CVE-2026-150697](https://nvd.nist.gov/vuln/detail/CVE-2026-150697) | Low | 2.0 | A security flaw has been discovered in SourceCodester Barangay Resident Profiling and Information Management System 1.0… |
+| 2026-12-13 13:18:09 | [CVE-2026-150698](https://nvd.nist.gov/vuln/detail/CVE-2026-150698) | Low | 2.1 | A weakness has been identified in SourceCodester Website Link Extractor 1.0. Affected is the function displayLinks/upda… |
+| 2026-12-13 13:18:10 | [CVE-2026-150699](https://nvd.nist.gov/vuln/detail/CVE-2026-150699) | Low | 2.1 | A security vulnerability has been detected in SourceCodester Secured E-Voting System 1.0. Affected by this vulnerabilit… |
+| 2026-12-13 13:18:10 | [CVE-2026-150700](https://nvd.nist.gov/vuln/detail/CVE-2026-150700) | Low | 2.1 | A vulnerability was detected in SourceCodester Real Estate Property Listing App 1.0. Affected by this issue is some unk… |
+| 2026-12-13 13:18:10 | [CVE-2026-150701](https://nvd.nist.gov/vuln/detail/CVE-2026-150701) | Medium | 5.5 | A flaw has been found in SourceCodester Bill Payment Reminder 1.0. This affects the function getMessage of the file ind… |
 
 ## Data source
 
