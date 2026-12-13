@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 20:20 UTC
+## Latest list — 2026-12-13 21:18 UTC
 
-New CVEs published between 2026-12-13 19:19 UTC and 2026-12-13 20:20 UTC.
+New CVEs published between 2026-12-13 20:20 UTC and 2026-12-13 21:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-13T20-20-33-800171Z.csv)
+[Full CSV](data/new-cves-2026-12-13T21-18-32-218182Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-13 20:17:40 | [CVE-2026-150746](https://nvd.nist.gov/vuln/detail/CVE-2026-150746) | Medium | 5.5 | A vulnerability was detected in itsourcecode Laundry Management System 1.0. This affects an unknown part of the file /m… |
-| 2026-12-13 20:17:41 | [CVE-2026-150747](https://nvd.nist.gov/vuln/detail/CVE-2026-150747) | Medium | 5.3 | A vulnerability has been found in pyrogram 2.0.106. This issue affects the function download_media of the file pyrogram… |
-| 2026-12-13 20:17:41 | [CVE-2026-150748](https://nvd.nist.gov/vuln/detail/CVE-2026-150748) | Low | 2.1 | A vulnerability was found in zhangbw409 library_manager_system f6c9d9c96bf5d2a32ef741daeaa29d80e6db166b/56514767a5207ca… |
-| 2026-12-13 20:17:42 | [CVE-2026-150749](https://nvd.nist.gov/vuln/detail/CVE-2026-150749) | Low | 2.1 | A vulnerability was determined in zhangbw409 library_manager_system f6c9d9c96bf5d2a32ef741daeaa29d80e6db166b/56514767a5… |
+| 2026-12-13 21:17:41 | [CVE-2026-150750](https://nvd.nist.gov/vuln/detail/CVE-2026-150750) | Low | 2.1 | A vulnerability was identified in zhangbw409 library_manager_system f6c9d9c96bf5d2a32ef741daeaa29d80e6db166b/56514767a5… |
+| 2026-12-13 21:17:41 | [CVE-2026-150751](https://nvd.nist.gov/vuln/detail/CVE-2026-150751) | Low | 2.1 | A security flaw has been discovered in 2017YANR02 CubeRoot up to a6d0a81e16cbbd27b1b2def8390b2eec2b0fe412. This affects… |
+| 2026-12-13 21:17:41 | [CVE-2026-150753](https://nvd.nist.gov/vuln/detail/CVE-2026-150753) | Low | 2.0 | A weakness has been identified in Youseries UReport up to 2.2.9. This impacts the function buildStyle of the file urepo… |
+| 2026-12-13 21:17:41 | [CVE-2026-150754](https://nvd.nist.gov/vuln/detail/CVE-2026-150754) | Medium | 5.1 | A security vulnerability has been detected in HumHub cfiles up to 0.19.2. Affected is an unknown function of the file v… |
 
 ## Data source
 
