@@ -9,38 +9,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 11:21 UTC
+## Latest list — 2026-12-14 12:22 UTC
 
-New CVEs published between 2026-12-14 10:18 UTC and 2026-12-14 11:21 UTC.
+New CVEs published between 2026-12-14 11:21 UTC and 2026-12-14 12:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-14T11-21-49-785331Z.csv)
+[Full CSV](data/new-cves-2026-12-14T12-22-29-888259Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-14 11:19:03 | [CVE-2026-121002](https://nvd.nist.gov/vuln/detail/CVE-2026-121002) | Medium | 6.9 | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in the REST Management Int… |
-| 2026-12-14 11:19:04 | [CVE-2026-121015](https://nvd.nist.gov/vuln/detail/CVE-2026-121015) | Critical | 9.3 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Shiptimize Shipti… |
-| 2026-12-14 11:19:04 | [CVE-2026-135195](https://nvd.nist.gov/vuln/detail/CVE-2026-135195) | High | 7.8 | An Out-Of-Bounds Write vulnerability affecting the EPRT file reading procedure in SOLIDWORKS eDrawings from Release SOL… |
-| 2026-12-14 11:19:04 | [CVE-2026-135196](https://nvd.nist.gov/vuln/detail/CVE-2026-135196) | High | 7.8 | An Improper Validation of Array Index vulnerability affecting the EPRT file reading procedure in SOLIDWORKS eDrawings f… |
-| 2026-12-14 11:19:04 | [CVE-2026-135197](https://nvd.nist.gov/vuln/detail/CVE-2026-135197) | High | 7.8 | An Out-Of-Bounds Write vulnerability affecting the EASM file reading procedure in SOLIDWORKS eDrawings from Release SOL… |
-| 2026-12-14 11:19:05 | [CVE-2026-135198](https://nvd.nist.gov/vuln/detail/CVE-2026-135198) | High | 7.8 | An Out-Of-Bounds Write vulnerability affecting the EPRT file reading procedure in SOLIDWORKS eDrawings from Release SOL… |
-| 2026-12-14 11:19:06 | [CVE-2026-141187](https://nvd.nist.gov/vuln/detail/CVE-2026-141187) | High | 8.5 | A stored Cross-Site Scripting (XSS) vulnerability in the legacy messaging interface of Blackboard Learn (Ultra), caused… |
-| 2026-12-14 11:19:34 | [CVE-2026-148642](https://nvd.nist.gov/vuln/detail/CVE-2026-148642) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Techsupport ECPay… |
-| 2026-12-14 11:19:34 | [CVE-2026-150558](https://nvd.nist.gov/vuln/detail/CVE-2026-150558) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Blazethemes News… |
-| 2026-12-14 11:19:34 | [CVE-2026-150815](https://nvd.nist.gov/vuln/detail/CVE-2026-150815) | Medium | 4.3 | Missing Authorization vulnerability in ConversLabs WPSubscription subscription allows Exploiting Incorrectly Configured… |
-| 2026-12-14 11:19:34 | [CVE-2026-150821](https://nvd.nist.gov/vuln/detail/CVE-2026-150821) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in InfornWeb News & Blog De… |
-| 2026-12-14 11:19:35 | [CVE-2026-150822](https://nvd.nist.gov/vuln/detail/CVE-2026-150822) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in wp.insider Simple Member… |
-| 2026-12-14 11:19:35 | [CVE-2026-150825](https://nvd.nist.gov/vuln/detail/CVE-2026-150825) | Medium | 5.3 | Missing Authorization vulnerability in Rymera Web Co WooCommerce Store Toolkit woocommerce-store-toolkit allows Exploit… |
-| 2026-12-14 11:19:35 | [CVE-2026-150831](https://nvd.nist.gov/vuln/detail/CVE-2026-150831) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Jegstudio Gutenverse gut… |
-| 2026-12-14 11:19:35 | [CVE-2026-150832](https://nvd.nist.gov/vuln/detail/CVE-2026-150832) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in mra13 / Team Tips and Tr… |
-| 2026-12-14 11:19:35 | [CVE-2026-150833](https://nvd.nist.gov/vuln/detail/CVE-2026-150833) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Phi Phan Breadcrumb Bloc… |
-| 2026-12-14 11:19:36 | [CVE-2026-151098](https://nvd.nist.gov/vuln/detail/CVE-2026-151098) | Low | 2.1 | A weakness has been identified in gotson komga up to 1.30.3. This vulnerability affects the function getProgress/update… |
-| 2026-12-14 11:19:36 | [CVE-2026-151099](https://nvd.nist.gov/vuln/detail/CVE-2026-151099) | Low | 2.0 | A vulnerability was found in modified eCommerce Shopsoftware 3.3.0. This affects an unknown function of the file admin/… |
-| 2026-12-14 11:19:36 | [CVE-2026-151100](https://nvd.nist.gov/vuln/detail/CVE-2026-151100) | Low | 2.1 | A vulnerability was determined in modified eCommerce Shopsoftware up to 3.3.0. This impacts an unknown function of the… |
-| 2026-12-14 11:19:37 | [CVE-2026-151101](https://nvd.nist.gov/vuln/detail/CVE-2026-151101) | Low | 1.9 | A vulnerability was identified in modified eCommerce Shopsoftware up to 3.3.0. Affected is an unknown function of the f… |
-| 2026-12-14 11:19:37 | [CVE-2026-151102](https://nvd.nist.gov/vuln/detail/CVE-2026-151102) | Medium | 4.8 | A security flaw has been discovered in modified eCommerce Shopsoftware up to 3.3.0. Affected by this vulnerability is a… |
-| 2026-12-14 11:19:37 | [CVE-2026-151103](https://nvd.nist.gov/vuln/detail/CVE-2026-151103) | Medium | 4.8 | A weakness has been identified in modified eCommerce Shopsoftware up to 3.3.0. Affected by this issue is some unknown f… |
-| 2026-12-14 11:19:37 | [CVE-2026-151104](https://nvd.nist.gov/vuln/detail/CVE-2026-151104) | Critical | 9.3 | A security vulnerability has been detected in Fanvil i16S up to 2.12.19. This affects an unknown part of the file /cust… |
-| 2026-12-14 11:19:38 | [CVE-2026-151105](https://nvd.nist.gov/vuln/detail/CVE-2026-151105) | Critical | 9.3 | A vulnerability was detected in Fanvil V64 up to 2.12.17.7/2.12.26.1. This vulnerability affects unknown code of the co… |
+| 2026-12-14 12:17:41 | [CVE-2026-101124](https://nvd.nist.gov/vuln/detail/CVE-2026-101124) | High | 7.8 | A flaw was found in StackRox (Red Hat Advanced Cluster Security). The Central Clusters and Collection gRPC services aut… |
+| 2026-12-14 12:17:42 | [CVE-2026-103318](https://nvd.nist.gov/vuln/detail/CVE-2026-103318) | High | 7.3 | Stored cross-site scripting in NagVis hover menus, labels and context menus in Checkmk versions 2.5.0 before 2.5.0p21,… |
+| 2026-12-14 12:17:42 | [CVE-2026-107173](https://nvd.nist.gov/vuln/detail/CVE-2026-107173) | High | 8.7 | Cross-site scripting in the mobile GUI in Checkmk versions 2.5.0 before 2.5.0p21, 2.4.0 before 2.4.0p42 and 2.3.0 (EOL)… |
+| 2026-12-14 12:17:43 | [CVE-2026-110511](https://nvd.nist.gov/vuln/detail/CVE-2026-110511) | Low | 2.3 | Cross-site request forgery (CSRF) in the stop, delete and acknowledge actions for background jobs in Checkmk <2.5.0p16,… |
+| 2026-12-14 12:17:43 | [CVE-2026-110512](https://nvd.nist.gov/vuln/detail/CVE-2026-110512) | Medium | 5.3 | Missing authorization in the AJAX endpoint for rescheduling checks and, in Checkmk 2.5.0, the internal REST API endpoin… |
+| 2026-12-14 12:17:43 | [CVE-2026-123725](https://nvd.nist.gov/vuln/detail/CVE-2026-123725) | Medium | 5.3 | Origin validation error in the WebSocket handshake in Posit Shiny for R before 1.16.0 allows a remote unauthenticated a… |
+| 2026-12-14 12:17:43 | [CVE-2026-123729](https://nvd.nist.gov/vuln/detail/CVE-2026-123729) | High | 8.7 | Improper limitation of a pathname to a restricted directory ('path traversal') in the fileInput file input in Posit Shi… |
+| 2026-12-14 12:17:43 | [CVE-2026-123794](https://nvd.nist.gov/vuln/detail/CVE-2026-123794) |  |  | In Apache CXF, OAuthScopesFilter stored @Scopes rules by method name only, so overloaded or overridden JAX-RS resource… |
+| 2026-12-14 12:17:43 | [CVE-2026-135912](https://nvd.nist.gov/vuln/detail/CVE-2026-135912) |  |  | Apache CXF’s JMS transport refuses inbound ObjectMessages unless allowObjectMessages is enabled, but it always read inb… |
+| 2026-12-14 12:17:44 | [CVE-2026-140019](https://nvd.nist.gov/vuln/detail/CVE-2026-140019) | High | 7.1 | A path traversal vulnerability was found in oc-mirror's v1 engine. When importing a mirror archive with oc-mirror --v1… |
+| 2026-12-14 12:17:44 | [CVE-2026-141963](https://nvd.nist.gov/vuln/detail/CVE-2026-141963) | High | 7.0 | Joomla Extension - joomlacontenteditor.net - File actions not confined to the profile's directories in Joomla Content E… |
+| 2026-12-14 12:17:45 | [CVE-2026-148997](https://nvd.nist.gov/vuln/detail/CVE-2026-148997) | High | 8.3 | Missing Authentication for Critical Function in tika-grpc in Apache Tika 3.0.0-BETA2 through 3.3.2, 4.0.0-alpha-1 and 4… |
+| 2026-12-14 12:17:45 | [CVE-2026-149049](https://nvd.nist.gov/vuln/detail/CVE-2026-149049) | Medium | 6.3 | Improper Certificate Validation in tika-server in Apache Tika 4.0.0-alpha-1 and 4.0.0-beta-1 on all platforms allows a… |
+| 2026-12-14 12:17:45 | [CVE-2026-149050](https://nvd.nist.gov/vuln/detail/CVE-2026-149050) | Medium | 6.9 | Allocation of Resources Without Limits or Throttling in RecursiveParserWrapper in Apache Tika 3.0.0-BETA2 through 3.3.3… |
+| 2026-12-14 12:17:45 | [CVE-2026-149053](https://nvd.nist.gov/vuln/detail/CVE-2026-149053) | Medium | 6.9 | Allocation of Resources Without Limits or Throttling in tika-server in Apache Tika 4.0.0 through 4.1.0 on all platforms… |
+| 2026-12-14 12:17:45 | [CVE-2026-149058](https://nvd.nist.gov/vuln/detail/CVE-2026-149058) | Medium | 6.3 | External Control of File Name or Path in the Tesseract OCR parser in Apache Tika 1.7 through 3.3.3 and 4.0.0-alpha-1 th… |
+| 2026-12-14 12:17:45 | [CVE-2026-150395](https://nvd.nist.gov/vuln/detail/CVE-2026-150395) | Medium | 5.3 | A flaw was found in 389-ds-base. An unauthenticated remote attacker could exploit an input normalization issue by sendi… |
+| 2026-12-14 12:17:45 | [CVE-2026-151106](https://nvd.nist.gov/vuln/detail/CVE-2026-151106) | Critical | 9.3 | A flaw has been found in BlackVue K970X Plus 1.003. This issue affects the function main of the file /res/System/www/bl… |
+| 2026-12-14 12:17:46 | [CVE-2026-151107](https://nvd.nist.gov/vuln/detail/CVE-2026-151107) | Low | 2.1 | A vulnerability has been found in FusionPBX up to 5.6.5. Impacted is an unknown function of the file app/sip_status/cmd… |
+| 2026-12-14 12:17:46 | [CVE-2026-151108](https://nvd.nist.gov/vuln/detail/CVE-2026-151108) | Critical | 9.3 | A vulnerability was found in MSI Gaming App 6.2.0.98. The affected element is an unknown function in the library WinRin… |
+| 2026-12-14 12:17:46 | [CVE-2026-151109](https://nvd.nist.gov/vuln/detail/CVE-2026-151109) | High | 7.3 | A vulnerability was determined in CXWorld CapFrameX up to 1.9.2. The impacted element is an unknown function in the lib… |
+| 2026-12-14 12:17:46 | [CVE-2026-151237](https://nvd.nist.gov/vuln/detail/CVE-2026-151237) | High | 7.8 | A flaw was found in Evince. The incomplete fix for CVE-2026-46529 quoted attacker-influenced values passed to ev_spawn(… |
+| 2026-12-14 12:17:47 | [CVE-2026-90956](https://nvd.nist.gov/vuln/detail/CVE-2026-90956) | Low | 2.3 | Incorrect authorization in the "Disabled services" ruleset in Checkmk <2.5.0p16, <2.4.0p39 and <2.3.0p52 allows an auth… |
+| 2026-12-14 12:17:47 | [CVE-2026-92878](https://nvd.nist.gov/vuln/detail/CVE-2026-92878) | Low | 2.1 | Exposure of resource to wrong sphere in Checkmk <2.5.0p15 and 2.4.0p12 to <2.4.0p39 with multi-tenancy causes the CA ce… |
 
 ## Data source
 
