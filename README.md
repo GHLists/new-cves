@@ -9,27 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 02:21 UTC
+## Latest list — 2026-12-15 03:20 UTC
 
-New CVEs published between 2026-12-15 01:19 UTC and 2026-12-15 02:21 UTC.
+New CVEs published between 2026-12-15 02:21 UTC and 2026-12-15 03:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-15T02-21-13-886436Z.csv)
+[Full CSV](data/new-cves-2026-12-15T03-20-43-137672Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-15 02:19:45 | [CVE-2026-141533](https://nvd.nist.gov/vuln/detail/CVE-2026-141533) | Medium | 5.3 | Out-of-bounds read in Apple iOS MakerNote support in unreleased ffmpeg commits after release 9.0.3 and before release 9… |
-| 2026-12-15 02:19:46 | [CVE-2026-151426](https://nvd.nist.gov/vuln/detail/CVE-2026-151426) | Low | 2.1 | A security vulnerability has been detected in modified eCommerce Shopsoftware 3.3.0. Affected by this issue is the func… |
-| 2026-12-15 02:19:46 | [CVE-2026-151427](https://nvd.nist.gov/vuln/detail/CVE-2026-151427) | Low | 2.0 | A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.0. This affects an unknown part of the file a… |
-| 2026-12-15 02:19:47 | [CVE-2026-151428](https://nvd.nist.gov/vuln/detail/CVE-2026-151428) | Low | 2.0 | A flaw has been found in modified eCommerce Shopsoftware up to 3.3.0. This vulnerability affects unknown code of the fi… |
-| 2026-12-15 02:19:47 | [CVE-2026-151434](https://nvd.nist.gov/vuln/detail/CVE-2026-151434) | Low | 2.1 | A vulnerability has been found in BlueBubblesApp bluebubbles-server up to 1.9.9. This issue affects the function sendMe… |
-| 2026-12-15 02:19:47 | [CVE-2026-151435](https://nvd.nist.gov/vuln/detail/CVE-2026-151435) | Low | 2.1 | A vulnerability was found in BlueBubblesApp bluebubbles-server up to 1.9.9. Impacted is the function saveAttachment/cop… |
-| 2026-12-15 02:19:48 | [CVE-2026-151437](https://nvd.nist.gov/vuln/detail/CVE-2026-151437) | Low | 2.1 | A vulnerability was determined in BlueBubblesApp bluebubbles-server up to 1.9.9. The affected element is the function g… |
-| 2026-12-15 02:19:48 | [CVE-2026-151439](https://nvd.nist.gov/vuln/detail/CVE-2026-151439) | Low | 2.1 | A vulnerability was identified in BlueBubblesApp bluebubbles-server up to 1.9.9. The impacted element is the function v… |
-| 2026-12-15 02:19:48 | [CVE-2026-151441](https://nvd.nist.gov/vuln/detail/CVE-2026-151441) | Low | 1.9 | A security flaw has been discovered in BlueBubblesApp bluebubbles-server up to 1.9.12. This affects the function config… |
-| 2026-12-15 02:19:49 | [CVE-2026-152067](https://nvd.nist.gov/vuln/detail/CVE-2026-152067) | High | 8.2 | Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has an out-of-bounds read in the opentelemetry() destination. In m… |
-| 2026-12-15 02:19:49 | [CVE-2026-152068](https://nvd.nist.gov/vuln/detail/CVE-2026-152068) | Medium | 5.9 | The APP transmits sensitive user credentials and related authentication data over unencrypted HTTP connections. The HTT… |
-| 2026-12-15 02:19:49 | [CVE-2026-152081](https://nvd.nist.gov/vuln/detail/CVE-2026-152081) | Medium | 5.3 | An improper cryptographic signature verification vulnerability in rPGP (pgp crate) before 0.22.0 occurs because SignedK… |
-| 2026-12-15 02:19:49 | [CVE-2026-152084](https://nvd.nist.gov/vuln/detail/CVE-2026-152084) | Medium | 5.3 | An improper authorization vulnerability in ONLYOFFICE Docs 9.4 before 10.0 allows an attacker, with access to a valid d… |
+| 2026-12-15 03:17:50 | [CVE-2026-124634](https://nvd.nist.gov/vuln/detail/CVE-2026-124634) | High | 8.8 | A buffer overflow vulnerability in the ZDP attribute processing function of Zyxel GS1900-8 switch firmware versions thr… |
+| 2026-12-15 03:17:51 | [CVE-2026-127228](https://nvd.nist.gov/vuln/detail/CVE-2026-127228) | High | 7.2 | The control interface of the device requires no pairing, bonding, or encryption when receiving commands. Any BLE centra… |
+| 2026-12-15 03:17:51 | [CVE-2026-127229](https://nvd.nist.gov/vuln/detail/CVE-2026-127229) | High | 8.7 | The firmware update mechanism uses the standard WCH ISP protocol, which has no field for a signature or digest; its ver… |
+| 2026-12-15 03:17:51 | [CVE-2026-127230](https://nvd.nist.gov/vuln/detail/CVE-2026-127230) | High | 7.2 | The device accepts control commands without any authentication or integrity protection. An attacker can craft arbitrary… |
+| 2026-12-15 03:17:52 | [CVE-2026-138338](https://nvd.nist.gov/vuln/detail/CVE-2026-138338) | Medium | 5.3 | In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before 1.22.4, an attacker can circumvent the account lockout system by… |
+| 2026-12-15 03:17:52 | [CVE-2026-151456](https://nvd.nist.gov/vuln/detail/CVE-2026-151456) | Low | 2.1 | A weakness has been identified in Venipa ytmdesktop2 up to 1.9.1. This impacts the function requireAuth of the file app… |
+| 2026-12-15 03:17:52 | [CVE-2026-151457](https://nvd.nist.gov/vuln/detail/CVE-2026-151457) | Medium | 5.5 | A security vulnerability has been detected in Venipa ytmdesktop2 up to 1.9.1. Affected is the function startApiServer o… |
+| 2026-12-15 03:17:52 | [CVE-2026-151463](https://nvd.nist.gov/vuln/detail/CVE-2026-151463) | Medium | 5.5 | A vulnerability was detected in rhysmorgan134 react-carplay up to 4.0.5. Affected by this vulnerability is the function… |
+| 2026-12-15 03:17:53 | [CVE-2026-151464](https://nvd.nist.gov/vuln/detail/CVE-2026-151464) | Medium | 5.5 | A flaw has been found in rhysmorgan134 react-carplay up to 4.0.5. Affected by this issue is the function sendSettings o… |
+| 2026-12-15 03:17:53 | [CVE-2026-151470](https://nvd.nist.gov/vuln/detail/CVE-2026-151470) | Medium | 5.5 | A vulnerability has been found in oretnom23 php-travel-agency-system up to 4e28b8f84d72420373dd15c3ae32900beb7e0635. Th… |
 
 ## Data source
 
