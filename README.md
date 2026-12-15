@@ -9,50 +9,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 12:20 UTC
+## Latest list — 2026-12-15 13:18 UTC
 
-New CVEs published between 2026-12-15 11:18 UTC and 2026-12-15 12:20 UTC.
+New CVEs published between 2026-12-15 12:20 UTC and 2026-12-15 13:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-15T12-20-16-83924Z.csv)
+[Full CSV](data/new-cves-2026-12-15T13-18-53-083448Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-15 12:19:42 | [CVE-2026-10541](https://nvd.nist.gov/vuln/detail/CVE-2026-10541) | High | 7.5 | A SQL vulnerability exists in the MACH SCM server that may allow an attacker to submit a specially crafted SQL query us… |
-| 2026-12-15 12:19:43 | [CVE-2026-113467](https://nvd.nist.gov/vuln/detail/CVE-2026-113467) |  |  | Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-… |
-| 2026-12-15 12:19:43 | [CVE-2026-113634](https://nvd.nist.gov/vuln/detail/CVE-2026-113634) |  |  | Incorrect Authorization (tenant isolation bypass) in GORM for Hibernate DISCRIMINATOR multi-tenancy (grails-data-hibern… |
-| 2026-12-15 12:19:43 | [CVE-2026-113635](https://nvd.nist.gov/vuln/detail/CVE-2026-113635) |  |  | Incorrect Authorization (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy (grails-datamapping-core, grails-… |
-| 2026-12-15 12:19:43 | [CVE-2026-113636](https://nvd.nist.gov/vuln/detail/CVE-2026-113636) |  |  | Authorization Bypass Through User-Controlled Key (tenant isolation bypass) in GORM DISCRIMINATOR multi-tenancy lookups… |
-| 2026-12-15 12:19:44 | [CVE-2026-118031](https://nvd.nist.gov/vuln/detail/CVE-2026-118031) |  |  | Missing Authorization vulnerability in the security filter chain initialization in Apache Grails Spring Security from 7… |
-| 2026-12-15 12:19:45 | [CVE-2026-120742](https://nvd.nist.gov/vuln/detail/CVE-2026-120742) | High | 7.2 | The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'co… |
-| 2026-12-15 12:19:45 | [CVE-2026-123728](https://nvd.nist.gov/vuln/detail/CVE-2026-123728) | High | 8.7 | Improper limitation of a pathname to a restricted directory ('path traversal') in the ui.input_file file input in Posit… |
-| 2026-12-15 12:19:45 | [CVE-2026-126700](https://nvd.nist.gov/vuln/detail/CVE-2026-126700) | High | 7.2 | The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'co… |
-| 2026-12-15 12:19:46 | [CVE-2026-127144](https://nvd.nist.gov/vuln/detail/CVE-2026-127144) | High | 8.7 | djangorestframework-datatables by default does not allowlist the model fields usable for filtering and its main backend… |
-| 2026-12-15 12:19:46 | [CVE-2026-129108](https://nvd.nist.gov/vuln/detail/CVE-2026-129108) |  |  | URL Redirection to Untrusted Site ('Open Redirect') vulnerability in the Apache Grails Spring Security REST plugin. Whe… |
-| 2026-12-15 12:19:46 | [CVE-2026-129701](https://nvd.nist.gov/vuln/detail/CVE-2026-129701) |  |  | Improper Verification of Cryptographic Signature vulnerability in the encrypted JWT support of Apache Grails Spring Sec… |
-| 2026-12-15 12:19:48 | [CVE-2026-133722](https://nvd.nist.gov/vuln/detail/CVE-2026-133722) | High | 7.1 | Exposure of sensitive information in Quantico Web Clibo Manager 1.25.8.13. The member list endpoint does not perform ac… |
-| 2026-12-15 12:19:48 | [CVE-2026-133723](https://nvd.nist.gov/vuln/detail/CVE-2026-133723) | High | 7.1 | Insecure direct object reference (IDOR) in the single-member endpoint of Quantico Web Clibo Manager 1.25.8.13. An authe… |
-| 2026-12-15 12:19:48 | [CVE-2026-133724](https://nvd.nist.gov/vuln/detail/CVE-2026-133724) | High | 7.1 | Exposure of sensitive information in the 'lastConversations' endpoint of Quantico Web Clibo Manager 1.25.8.13. An authe… |
-| 2026-12-15 12:19:48 | [CVE-2026-133725](https://nvd.nist.gov/vuln/detail/CVE-2026-133725) | High | 7.1 | Insecure direct object reference (IDOR) in the member documents functionality of Quantico Web Clibo Manager 1.25.8.13.… |
-| 2026-12-15 12:19:48 | [CVE-2026-133726](https://nvd.nist.gov/vuln/detail/CVE-2026-133726) | High | 7.1 | Insecure direct object reference (IDOR) in the membership wallet PDF endpoint of Quantico Web Clibo Manager 1.25.8.13.… |
-| 2026-12-15 12:19:48 | [CVE-2026-133727](https://nvd.nist.gov/vuln/detail/CVE-2026-133727) | High | 8.7 | Improper authorization in the API of Quantico Web Clibo Manager 1.25.8.13. An authenticated non-administrator user coul… |
-| 2026-12-15 12:19:49 | [CVE-2026-135887](https://nvd.nist.gov/vuln/detail/CVE-2026-135887) | Medium | 5.3 | Improper neutralization of input during web page generation ('cross-site scripting') in the model-authored markdown pro… |
-| 2026-12-15 12:19:50 | [CVE-2026-136892](https://nvd.nist.gov/vuln/detail/CVE-2026-136892) | High | 7.2 | The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'co… |
-| 2026-12-15 12:19:51 | [CVE-2026-138230](https://nvd.nist.gov/vuln/detail/CVE-2026-138230) |  |  | Inefficient Algorithmic Complexity vulnerability in the JSON parsing of Apache Grails Web Common, which request.JSON an… |
-| 2026-12-15 12:19:51 | [CVE-2026-138232](https://nvd.nist.gov/vuln/detail/CVE-2026-138232) |  |  | Inefficient Algorithmic Complexity vulnerability in the data binding and validation of Apache Grails (grails-databindin… |
-| 2026-12-15 12:19:51 | [CVE-2026-138316](https://nvd.nist.gov/vuln/detail/CVE-2026-138316) |  |  | Inefficient Algorithmic Complexity vulnerability in the data binding of Apache Grails Databinding Core from 7.0.0-M4 th… |
-| 2026-12-15 12:19:51 | [CVE-2026-138658](https://nvd.nist.gov/vuln/detail/CVE-2026-138658) | Critical | 9.3 | The access-limit lookup in the web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 removes the trailing delimiter an… |
-| 2026-12-15 12:19:51 | [CVE-2026-138659](https://nvd.nist.gov/vuln/detail/CVE-2026-138659) | Critical | 9.3 | The web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 does not require authentication for the user-management form… |
-| 2026-12-15 12:19:51 | [CVE-2026-138660](https://nvd.nist.gov/vuln/detail/CVE-2026-138660) | High | 8.7 | The web interface (ipstweb) in Zenitel VSFT before 9.6.3.2 checks access limits against the raw request path while the… |
-| 2026-12-15 12:19:54 | [CVE-2026-144882](https://nvd.nist.gov/vuln/detail/CVE-2026-144882) | Low | 2.3 | Phoenix.LiveView.Channel copies sticky?: params["sticky"] straight from the client WebSocket join payload (lib/phoenix_… |
-| 2026-12-15 12:19:56 | [CVE-2026-146565](https://nvd.nist.gov/vuln/detail/CVE-2026-146565) | High | 7.5 | In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the "con" re… |
-| 2026-12-15 12:19:57 | [CVE-2026-147450](https://nvd.nist.gov/vuln/detail/CVE-2026-147450) | High | 8.7 | LMS (Lan Management System) is vulnerable to SQL Injection via "flags" prameter in the "tarifflist.php" module. The app… |
-| 2026-12-15 12:19:57 | [CVE-2026-147451](https://nvd.nist.gov/vuln/detail/CVE-2026-147451) | High | 7.7 | LMS (Lan Management System) is vulnerable to Authentication Bypass caused by improper handling of IPv6 addresses in IP… |
-| 2026-12-15 12:19:57 | [CVE-2026-147454](https://nvd.nist.gov/vuln/detail/CVE-2026-147454) | Medium | 5.4 | In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, faces.js fin… |
-| 2026-12-15 12:19:58 | [CVE-2026-147605](https://nvd.nist.gov/vuln/detail/CVE-2026-147605) | Medium | 6.9 | The extension's XML sitemap data provider fails to apply frontend user group restrictions when querying news records di… |
-| 2026-12-15 12:19:58 | [CVE-2026-147609](https://nvd.nist.gov/vuln/detail/CVE-2026-147609) | Medium | 6.9 | The extension's menu/breadcrumb data processor is similarly affected: it fails to apply frontend user group restriction… |
-| 2026-12-15 12:19:59 | [CVE-2026-148487](https://nvd.nist.gov/vuln/detail/CVE-2026-148487) | High | 8.8 | In Eclipse Serializer versions 1.0.0 through 4.3.0, the binary loader used by Serializer, TypedSerializer and (since 1.… |
-| 2026-12-15 12:19:59 | [CVE-2026-148591](https://nvd.nist.gov/vuln/detail/CVE-2026-148591) | High | 8.8 | In Eclipse Serializer versions 1.0.0 through 4.3.0, TypedSerializer and, since 1.1.0, the communication module in dynam… |
-| 2026-12-15 12:19:59 | [CVE-2026-149042](https://nvd.nist.gov/vuln/detail/CVE-2026-149042) | Medium | 5.3 | The backend module of the extension is restricted to system maintainers, but its AJAX routes had no access check. Any a… |
+| 2026-12-15 12:20:17 | [CVE-2026-150883](https://nvd.nist.gov/vuln/detail/CVE-2026-150883) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BAKKBONE Australi… |
+| 2026-12-15 12:20:18 | [CVE-2026-150919](https://nvd.nist.gov/vuln/detail/CVE-2026-150919) | Medium | 4.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in VideoWhisper.com Rate St… |
+| 2026-12-15 12:20:18 | [CVE-2026-150920](https://nvd.nist.gov/vuln/detail/CVE-2026-150920) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in RomanCode MapSVG… |
+| 2026-12-15 12:20:19 | [CVE-2026-150921](https://nvd.nist.gov/vuln/detail/CVE-2026-150921) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in weDevs weDocs wed… |
+| 2026-12-15 12:20:19 | [CVE-2026-151234](https://nvd.nist.gov/vuln/detail/CVE-2026-151234) | High | 8.3 | In Eclipse Cyclone DDS versions 11.0.0 through 11.0.1, the buffer size for a received `sequence<wstring>` is computed w… |
+| 2026-12-15 12:20:19 | [CVE-2026-151622](https://nvd.nist.gov/vuln/detail/CVE-2026-151622) | Critical | 9.3 | A security vulnerability has been detected in Linksys WRT54GL 4.30.18. Impacted is an unknown function of the component… |
+| 2026-12-15 12:20:19 | [CVE-2026-151623](https://nvd.nist.gov/vuln/detail/CVE-2026-151623) | Critical | 9.3 | A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component… |
+| 2026-12-15 12:20:20 | [CVE-2026-151699](https://nvd.nist.gov/vuln/detail/CVE-2026-151699) | High | 8.9 | A vulnerability in N-central that could allow an attacker to remotely execute commands on managed Windows devices when… |
+| 2026-12-15 12:20:20 | [CVE-2026-151714](https://nvd.nist.gov/vuln/detail/CVE-2026-151714) | Medium | 6.9 | The prev/next navigation of the news detail view fails to apply frontend user group restrictions when determining neigh… |
+| 2026-12-15 12:20:20 | [CVE-2026-151718](https://nvd.nist.gov/vuln/detail/CVE-2026-151718) | High | 7.8 | A flaw was found in Evince. The DVI backend’s TFM/OFM, GF, VF, and PK font parsers mishandle attacker-controlled length… |
+| 2026-12-15 12:20:20 | [CVE-2026-151751](https://nvd.nist.gov/vuln/detail/CVE-2026-151751) | Medium | 5.3 | In JetBrains Exposed before 1.6.2 an SQL injection was possible via table names in JDBC check constraint metadata |
+| 2026-12-15 12:20:21 | [CVE-2026-151752](https://nvd.nist.gov/vuln/detail/CVE-2026-151752) | Medium | 5.3 | In JetBrains Exposed before 1.6.2 an SQL injection was possible via schema patterns in R2DBC metadata |
+| 2026-12-15 12:20:22 | [CVE-2026-151937](https://nvd.nist.gov/vuln/detail/CVE-2026-151937) | Critical | 9.3 | A security flaw has been discovered in DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912 and Vigor3912S up to 4.4.6.3… |
+| 2026-12-15 12:20:22 | [CVE-2026-151993](https://nvd.nist.gov/vuln/detail/CVE-2026-151993) | Low | 1.9 | A security vulnerability has been detected in modified eCommerce Shopsoftware up to 3.3.0. This vulnerability affects t… |
+| 2026-12-15 12:20:22 | [CVE-2026-151994](https://nvd.nist.gov/vuln/detail/CVE-2026-151994) | High | 8.9 | A vulnerability was detected in D-Link AQUILA PRO AI M32 1.03.01/1.10B02. This issue affects some unknown processing of… |
+| 2026-12-15 12:20:22 | [CVE-2026-151999](https://nvd.nist.gov/vuln/detail/CVE-2026-151999) | Low | 2.1 | A vulnerability has been found in KnowageLabs Knowage-Server up to 9.0.12/9.1.0. The affected element is the function e… |
+| 2026-12-15 12:20:23 | [CVE-2026-152135](https://nvd.nist.gov/vuln/detail/CVE-2026-152135) | Medium | 6.9 | The data sources DataSourceCSV and DataSourceXML (option url), the pre-processor ValidateXML (option schema.url) and th… |
+| 2026-12-15 12:20:23 | [CVE-2026-152136](https://nvd.nist.gov/vuln/detail/CVE-2026-152136) | Medium | 6.9 | File paths in the task configuration are not restricted to allowed directories. This affects the option file of DataSou… |
+| 2026-12-15 12:20:23 | [CVE-2026-152137](https://nvd.nist.gov/vuln/detail/CVE-2026-152137) | High | 8.5 | The data target DataTargetDB and the initializers UpdateTable, InsertMultiple, DeleteFromTable and TruncateTables acces… |
+| 2026-12-15 12:20:23 | [CVE-2026-152138](https://nvd.nist.gov/vuln/detail/CVE-2026-152138) | Low | 2.0 | The data target DataTargetXMLStream writes the generated XML to the response by default. When an export task is run in… |
+| 2026-12-15 12:20:23 | [CVE-2026-152151](https://nvd.nist.gov/vuln/detail/CVE-2026-152151) |  |  | Source review identified potential custom-host authorization bypass in RHDH Operator. A tenant-controlled Backstage res… |
+| 2026-12-15 12:20:23 | [CVE-2026-152228](https://nvd.nist.gov/vuln/detail/CVE-2026-152228) | High | 8.7 | XWiki Platform is a generic wiki platform. A vulnerability in the page TourCode.StepsListing of the Tour application al… |
+| 2026-12-15 12:20:24 | [CVE-2026-152619](https://nvd.nist.gov/vuln/detail/CVE-2026-152619) | Medium | 5.3 | GLPI 10.0.0 before 11.0.15, and 12.0.x, lets users who may only read a rule collection reset it. front/rule.common.php… |
+| 2026-12-15 12:20:26 | [CVE-2026-58221](https://nvd.nist.gov/vuln/detail/CVE-2026-58221) | High | 8.8 | A flaw was found in Samba Active Directory Domain Controller (AD DC). Improper authorization checks allow an authentica… |
+| 2026-12-15 12:20:31 | [CVE-2026-93663](https://nvd.nist.gov/vuln/detail/CVE-2026-93663) |  |  | Improper Neutralization of Special Elements in Data Query Logic (NoSQL operator injection) in GORM for MongoDB query ha… |
+| 2026-12-15 13:17:18 | [CVE-2026-115228](https://nvd.nist.gov/vuln/detail/CVE-2026-115228) | High | 7.5 | Time-of-check time-of-use (TOCTOU) race condition vulnerability in TÜBİTAK BİLGEM Yazılım Teknolojileri Araştırma Ensti… |
+| 2026-12-15 13:17:20 | [CVE-2026-151556](https://nvd.nist.gov/vuln/detail/CVE-2026-151556) | Medium | 6.8 | Frameo before v1.42.0 for Android and before v1.44.0 for iOS contains an insufficient session expiration vulnerability… |
+| 2026-12-15 13:17:20 | [CVE-2026-97861](https://nvd.nist.gov/vuln/detail/CVE-2026-97861) | High | 8.7 | Missing authorization in the REST API rule endpoints in Checkmk <2.5.0p23, <2.4.0p43, and 2.3.0 (EOL) allows authentica… |
 
 ## Data source
 
