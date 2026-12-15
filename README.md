@@ -9,33 +9,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 17:21 UTC
+## Latest list — 2026-12-15 18:18 UTC
 
-New CVEs published between 2026-12-15 16:19 UTC and 2026-12-15 17:21 UTC.
+New CVEs published between 2026-12-15 17:21 UTC and 2026-12-15 18:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-15T17-21-23-656517Z.csv)
+[Full CSV](data/new-cves-2026-12-15T18-18-51-943638Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-15 17:17:48 | [CVE-2026-112349](https://nvd.nist.gov/vuln/detail/CVE-2026-112349) | Critical | 9.3 | Imperial College London WACC Reference Compiler, as deployed prior to the December 2026 sandboxing of emulated programs… |
-| 2026-12-15 17:17:49 | [CVE-2026-118580](https://nvd.nist.gov/vuln/detail/CVE-2026-118580) |  |  | Improper neutralization of whitespace vulnerability in Apache Tomcat allowed the LockoutRealm to be bypassed. This issu… |
-| 2026-12-15 17:17:49 | [CVE-2026-119252](https://nvd.nist.gov/vuln/detail/CVE-2026-119252) |  |  | Error versions before 0.17032 for Perl allow CPU exhaustion via quadratic regex backtracking on the exception message i… |
-| 2026-12-15 17:17:49 | [CVE-2026-132614](https://nvd.nist.gov/vuln/detail/CVE-2026-132614) |  |  | Missing release of resource after effective lifetime vulnerability in Apache Tomcat enables DoS via connection exhausti… |
-| 2026-12-15 17:17:50 | [CVE-2026-133868](https://nvd.nist.gov/vuln/detail/CVE-2026-133868) |  |  | Missing release of memory after effective lifetime vulnerability in Apache Tomcat. This issue affects Apache Tomcat: fr… |
-| 2026-12-15 17:17:50 | [CVE-2026-135103](https://nvd.nist.gov/vuln/detail/CVE-2026-135103) |  |  | Uncontrolled Resource Consumption vulnerability in Apache Tomcat during parsing of h2c connection preface can lead to a… |
-| 2026-12-15 17:17:51 | [CVE-2026-135281](https://nvd.nist.gov/vuln/detail/CVE-2026-135281) |  |  | Buffer under-read vulnerability in Apache Tomcat meant that a large non-blocking write could result in the response bod… |
-| 2026-12-15 17:17:51 | [CVE-2026-135329](https://nvd.nist.gov/vuln/detail/CVE-2026-135329) |  |  | Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat's AJP c… |
-| 2026-12-15 17:17:51 | [CVE-2026-135902](https://nvd.nist.gov/vuln/detail/CVE-2026-135902) |  |  | Incorrect implementation of authentication algorithm vulnerability in Apache Tomcat allowed authentication bypass when… |
-| 2026-12-15 17:17:51 | [CVE-2026-136450](https://nvd.nist.gov/vuln/detail/CVE-2026-136450) |  |  | Insertion of sensitive information into Externally-Accessible file or directory vulnerability in Apache Tomcat due to m… |
-| 2026-12-15 17:17:51 | [CVE-2026-136767](https://nvd.nist.gov/vuln/detail/CVE-2026-136767) |  |  | Inconsistent interpretation of HTTP requests ('HTTP Request/Response smuggling') vulnerability in Apache Tomcat due to… |
-| 2026-12-15 17:17:52 | [CVE-2026-136989](https://nvd.nist.gov/vuln/detail/CVE-2026-136989) |  |  | Incorrect object recycling and re-use vulnerability in Apache Tomcat when an HTTP/2 stream is closed during async proce… |
-| 2026-12-15 17:17:55 | [CVE-2026-149919](https://nvd.nist.gov/vuln/detail/CVE-2026-149919) |  |  | Clone versions before 0.52 for Perl copy perl-internal and XS extension magic to the clone, causing memory corruption a… |
-| 2026-12-15 17:17:58 | [CVE-2026-151076](https://nvd.nist.gov/vuln/detail/CVE-2026-151076) |  |  | Clone versions from 0.48_07 before 0.52 for Perl corrupt hash keys containing non-ASCII bytes when cloning a threads::s… |
-| 2026-12-15 17:17:58 | [CVE-2026-151776](https://nvd.nist.gov/vuln/detail/CVE-2026-151776) |  |  | CryptX versions before 0.091_002 for Perl allow CPU exhaustion via an oversized modulus or public exponent in Crypt::PK… |
-| 2026-12-15 17:17:58 | [CVE-2026-152762](https://nvd.nist.gov/vuln/detail/CVE-2026-152762) | Critical | 9.3 | XWiki Platform is a generic wiki platform. A vulnerability present in the root parameter of the Children macro allows a… |
-| 2026-12-15 17:17:58 | [CVE-2026-152807](https://nvd.nist.gov/vuln/detail/CVE-2026-152807) | Medium | 6.3 | XWiki Platform is a generic wiki platform. The tool used to generate the messageID tokens of the Invitation Application… |
-| 2026-12-15 17:17:59 | [CVE-2026-71977](https://nvd.nist.gov/vuln/detail/CVE-2026-71977) | Medium | 6.3 | Instatic before 0.0.18 contains a web cache poisoning vulnerability in the Layer C hole fragment endpoint (/_instatic/h… |
-| 2026-12-15 17:17:59 | [CVE-2026-94232](https://nvd.nist.gov/vuln/detail/CVE-2026-94232) |  |  | Improper input validation vulnerability in Apache Tomcat due to incomplete fix for CVE-2026-65637. This issue affects A… |
+| 2026-12-15 18:17:52 | [CVE-2026-137115](https://nvd.nist.gov/vuln/detail/CVE-2026-137115) |  |  | Missing release of memory after effective lifetime vulnerability in Apache Tomcat caused by incorrect processing of the… |
+| 2026-12-15 18:17:52 | [CVE-2026-137201](https://nvd.nist.gov/vuln/detail/CVE-2026-137201) | Medium | 6.2 | node-semver is the semver parser for node. Prior to versions 5.7.3, 6.3.2, and 7.8.6, parsing a crafted version range c… |
+| 2026-12-15 18:17:52 | [CVE-2026-137599](https://nvd.nist.gov/vuln/detail/CVE-2026-137599) |  |  | Inefficient Algorithmic Complexity vulnerability in Apache Tomact when normalizing the context path after a call to Asy… |
+| 2026-12-15 18:17:52 | [CVE-2026-137918](https://nvd.nist.gov/vuln/detail/CVE-2026-137918) |  |  | Missing release of memory after effective lifetime vulnerability in Apache Tomcat. This issue affects Apache Tomcat: fr… |
+| 2026-12-15 18:17:53 | [CVE-2026-138046](https://nvd.nist.gov/vuln/detail/CVE-2026-138046) |  |  | Authentication bypass using an alternate path or channel vulnerability in Apache Tomcat processing requests with a trai… |
+| 2026-12-15 18:17:53 | [CVE-2026-140028](https://nvd.nist.gov/vuln/detail/CVE-2026-140028) |  |  | Improper enforcement of message integrity during transmission in a communication channel vulnerability in Apache Tomcat… |
+| 2026-12-15 18:17:55 | [CVE-2026-147407](https://nvd.nist.gov/vuln/detail/CVE-2026-147407) | High | 7.4 | Netty's PEM certificate loading does not honor the trust settings in OpenSSL `TRUSTED CERTIFICATE` blocks. `PemReader`… |
+| 2026-12-15 18:17:55 | [CVE-2026-147409](https://nvd.nist.gov/vuln/detail/CVE-2026-147409) | High | 7.0 | A race condition in `AdaptivePoolingAllocator` in `netty-buffer` can cause a pooled buffer to overrun its allocated ran… |
+| 2026-12-15 18:17:56 | [CVE-2026-147410](https://nvd.nist.gov/vuln/detail/CVE-2026-147410) | High | 7.5 | The kqueue transport in Netty fails to handle a TCP connection that the client resets before the server accepts it. On… |
+| 2026-12-15 18:17:56 | [CVE-2026-147424](https://nvd.nist.gov/vuln/detail/CVE-2026-147424) | High | 7.5 | `UnpooledDirectByteBuf` and `UnpooledHeapByteBuf` in `netty-buffer` override the typed numeric accessors `setShort`, `s… |
+| 2026-12-15 18:17:58 | [CVE-2026-150246](https://nvd.nist.gov/vuln/detail/CVE-2026-150246) | High | 8.8 | A flaw was found in shadow-utils. The prefix option processing in the account management utilities scans the full comma… |
+| 2026-12-15 18:18:10 | [CVE-2026-150963](https://nvd.nist.gov/vuln/detail/CVE-2026-150963) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in PluginUs.Net Tabl… |
+| 2026-12-15 18:18:11 | [CVE-2026-150965](https://nvd.nist.gov/vuln/detail/CVE-2026-150965) | Medium | 4.3 | Missing Authorization vulnerability in Mamunur Rashid Radius Booking — Booking Calendar for Appointments &amp; Services… |
+| 2026-12-15 18:18:15 | [CVE-2026-151982](https://nvd.nist.gov/vuln/detail/CVE-2026-151982) |  |  | Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-141020 Reason: This candidate is a… |
+| 2026-12-15 18:18:15 | [CVE-2026-152603](https://nvd.nist.gov/vuln/detail/CVE-2026-152603) | High | 8.6 | A vulnerability was detected in D-Link DIR-629 1.03.B01_CN. This issue affects the function pigwidgeoncgi_main of the f… |
+| 2026-12-15 18:18:15 | [CVE-2026-152604](https://nvd.nist.gov/vuln/detail/CVE-2026-152604) | Medium | 5.5 | A flaw has been found in SourceCodester Food Ordering System 1.0. Impacted is an unknown function of the file database.… |
+| 2026-12-15 18:18:16 | [CVE-2026-152605](https://nvd.nist.gov/vuln/detail/CVE-2026-152605) | Low | 2.1 | A vulnerability has been found in awinogrodzki next-firebase-auth-edge up to 1.12.1. The affected element is the functi… |
+| 2026-12-15 18:18:17 | [CVE-2026-152639](https://nvd.nist.gov/vuln/detail/CVE-2026-152639) | Medium | 5.3 | Advanced Shipping Rates for WooCommerce before 2.3.3 contains a missing authorization vulnerability in the ajax_wizard_… |
+| 2026-12-15 18:18:17 | [CVE-2026-152809](https://nvd.nist.gov/vuln/detail/CVE-2026-152809) | High | 7.1 | Neovim 0.10.0 before 0.13.0 contains a stack-based buffer overflow in the TUI client that allows a malicious server to… |
+| 2026-12-15 18:18:17 | [CVE-2026-152810](https://nvd.nist.gov/vuln/detail/CVE-2026-152810) | Medium | 6.9 | Soulteary webhook before 7.4.4 contains a fail-open trigger-rule evaluation flaw that allows unauthenticated attackers… |
+| 2026-12-15 18:18:18 | [CVE-2026-18389](https://nvd.nist.gov/vuln/detail/CVE-2026-18389) | High | 8.6 | A flaw was found in the Red Hat Dependency Analytics VS Code extension. The extension processes tool executable paths f… |
 
 ## Data source
 
