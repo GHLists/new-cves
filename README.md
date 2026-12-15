@@ -9,21 +9,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 00:18 UTC
+## Latest list — 2026-12-15 02:21 UTC
 
-New CVEs published between 2026-12-14 23:20 UTC and 2026-12-15 00:18 UTC.
+New CVEs published between 2026-12-15 01:19 UTC and 2026-12-15 02:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-15T00-18-43-261731Z.csv)
+[Full CSV](data/new-cves-2026-12-15T02-21-13-886436Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-15 00:18:11 | [CVE-2026-138572](https://nvd.nist.gov/vuln/detail/CVE-2026-138572) | High | 8.7 | Cybozu Remote Service 4.1.0 through 4.1.5 contains a vulnerability where authentication is missing for critical functio… |
-| 2026-12-15 00:18:15 | [CVE-2026-151411](https://nvd.nist.gov/vuln/detail/CVE-2026-151411) | Low | 2.1 | A vulnerability was identified in yii2mod yii2-editable up to 1.5. This impacts the function findModelOrCreate of the f… |
-| 2026-12-15 00:18:15 | [CVE-2026-151412](https://nvd.nist.gov/vuln/detail/CVE-2026-151412) | Low | 2.1 | A security flaw has been discovered in weison-tech yii2-cms up to 1.0.2. Affected is the function behaviors of the file… |
-| 2026-12-15 00:18:16 | [CVE-2026-151413](https://nvd.nist.gov/vuln/detail/CVE-2026-151413) | Low | 2.1 | A weakness has been identified in weison-tech yii2-cms up to 1.0.2. Affected by this vulnerability is the function chec… |
-| 2026-12-15 00:18:16 | [CVE-2026-151807](https://nvd.nist.gov/vuln/detail/CVE-2026-151807) | Medium | 5.3 | FreshRSS is a free, self-hostable RSS aggregator. Its feed-fetch IP guard did not block RFC 8215 local-use NAT64 addres… |
-| 2026-12-15 00:18:16 | [CVE-2026-65978](https://nvd.nist.gov/vuln/detail/CVE-2026-65978) |  |  | Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-65875. Reason: This candidate is a… |
-| 2026-12-15 00:18:16 | [CVE-2026-92710](https://nvd.nist.gov/vuln/detail/CVE-2026-92710) |  |  | Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-19654. Reason: This candidate is a… |
+| 2026-12-15 02:19:45 | [CVE-2026-141533](https://nvd.nist.gov/vuln/detail/CVE-2026-141533) | Medium | 5.3 | Out-of-bounds read in Apple iOS MakerNote support in unreleased ffmpeg commits after release 9.0.3 and before release 9… |
+| 2026-12-15 02:19:46 | [CVE-2026-151426](https://nvd.nist.gov/vuln/detail/CVE-2026-151426) | Low | 2.1 | A security vulnerability has been detected in modified eCommerce Shopsoftware 3.3.0. Affected by this issue is the func… |
+| 2026-12-15 02:19:46 | [CVE-2026-151427](https://nvd.nist.gov/vuln/detail/CVE-2026-151427) | Low | 2.0 | A vulnerability was detected in modified eCommerce Shopsoftware up to 3.3.0. This affects an unknown part of the file a… |
+| 2026-12-15 02:19:47 | [CVE-2026-151428](https://nvd.nist.gov/vuln/detail/CVE-2026-151428) | Low | 2.0 | A flaw has been found in modified eCommerce Shopsoftware up to 3.3.0. This vulnerability affects unknown code of the fi… |
+| 2026-12-15 02:19:47 | [CVE-2026-151434](https://nvd.nist.gov/vuln/detail/CVE-2026-151434) | Low | 2.1 | A vulnerability has been found in BlueBubblesApp bluebubbles-server up to 1.9.9. This issue affects the function sendMe… |
+| 2026-12-15 02:19:47 | [CVE-2026-151435](https://nvd.nist.gov/vuln/detail/CVE-2026-151435) | Low | 2.1 | A vulnerability was found in BlueBubblesApp bluebubbles-server up to 1.9.9. Impacted is the function saveAttachment/cop… |
+| 2026-12-15 02:19:48 | [CVE-2026-151437](https://nvd.nist.gov/vuln/detail/CVE-2026-151437) | Low | 2.1 | A vulnerability was determined in BlueBubblesApp bluebubbles-server up to 1.9.9. The affected element is the function g… |
+| 2026-12-15 02:19:48 | [CVE-2026-151439](https://nvd.nist.gov/vuln/detail/CVE-2026-151439) | Low | 2.1 | A vulnerability was identified in BlueBubblesApp bluebubbles-server up to 1.9.9. The impacted element is the function v… |
+| 2026-12-15 02:19:48 | [CVE-2026-151441](https://nvd.nist.gov/vuln/detail/CVE-2026-151441) | Low | 1.9 | A security flaw has been discovered in BlueBubblesApp bluebubbles-server up to 1.9.12. This affects the function config… |
+| 2026-12-15 02:19:49 | [CVE-2026-152067](https://nvd.nist.gov/vuln/detail/CVE-2026-152067) | High | 8.2 | Axoflow AxoSyslog 4.7.1 through 4.30.x before 4.31.0 has an out-of-bounds read in the opentelemetry() destination. In m… |
+| 2026-12-15 02:19:49 | [CVE-2026-152068](https://nvd.nist.gov/vuln/detail/CVE-2026-152068) | Medium | 5.9 | The APP transmits sensitive user credentials and related authentication data over unencrypted HTTP connections. The HTT… |
+| 2026-12-15 02:19:49 | [CVE-2026-152081](https://nvd.nist.gov/vuln/detail/CVE-2026-152081) | Medium | 5.3 | An improper cryptographic signature verification vulnerability in rPGP (pgp crate) before 0.22.0 occurs because SignedK… |
+| 2026-12-15 02:19:49 | [CVE-2026-152084](https://nvd.nist.gov/vuln/detail/CVE-2026-152084) | Medium | 5.3 | An improper authorization vulnerability in ONLYOFFICE Docs 9.4 before 10.0 allows an attacker, with access to a valid d… |
 
 ## Data source
 
