@@ -9,18 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 02:18 UTC
+## Latest list — 2026-12-16 03:18 UTC
 
-New CVEs published between 2026-12-16 01:19 UTC and 2026-12-16 02:18 UTC.
+New CVEs published between 2026-12-16 02:18 UTC and 2026-12-16 03:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-16T02-18-52-331485Z.csv)
+[Full CSV](data/new-cves-2026-12-16T03-18-41-561939Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-16 02:18:46 | [CVE-2026-129696](https://nvd.nist.gov/vuln/detail/CVE-2026-129696) | Medium | 5.2 | Plaintext storage of a password in ASUS Config Manager for Intune allows a local, low-privileged user on a managed endp… |
-| 2026-12-16 02:18:46 | [CVE-2026-63176](https://nvd.nist.gov/vuln/detail/CVE-2026-63176) |  |  | Rejected reason: Further research determined the issue is not a vulnerability. |
-| 2026-12-16 02:18:46 | [CVE-2026-84459](https://nvd.nist.gov/vuln/detail/CVE-2026-84459) | High | 7.1 | Sync-in Desktop is a full-featured application for file synchronization and server access. Prior to 2.2.0, Windows NSIS… |
-| 2026-12-16 02:18:46 | [CVE-2026-84996](https://nvd.nist.gov/vuln/detail/CVE-2026-84996) | High | 8.7 | Across is a system that quickly moves tokens across chains, and @across-protocol/sdk contains shareable code and librar… |
+| 2026-12-16 03:17:48 | [CVE-2026-119230](https://nvd.nist.gov/vuln/detail/CVE-2026-119230) | Medium | 6.4 | The Enfold theme for WordPress is vulnerable to Stored Cross-Site Scripting via the '_preview_text' parameter in all ve… |
+| 2026-12-16 03:17:49 | [CVE-2026-133331](https://nvd.nist.gov/vuln/detail/CVE-2026-133331) | High | 7.2 | The FunnelKit Payment Gateway for Stripe WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting… |
+| 2026-12-16 03:17:49 | [CVE-2026-133358](https://nvd.nist.gov/vuln/detail/CVE-2026-133358) | Medium | 4.3 | The FunnelKit – Funnel Builder Plugin for WooCommerce Checkout plugin for WordPress is vulnerable to authorization bypa… |
+| 2026-12-16 03:17:49 | [CVE-2026-133408](https://nvd.nist.gov/vuln/detail/CVE-2026-133408) | High | 8.8 | The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Privilege Esca… |
+| 2026-12-16 03:17:49 | [CVE-2026-136595](https://nvd.nist.gov/vuln/detail/CVE-2026-136595) | High | 7.2 | The ERP: Complete HR, Accounting & CRM Suite Built for WooCommerce plugin for WordPress is vulnerable to Stored Cross-S… |
+| 2026-12-16 03:17:50 | [CVE-2026-142484](https://nvd.nist.gov/vuln/detail/CVE-2026-142484) | High | 7.2 | The GPTranslate – Multilingual AI Translation Agent for WordPress: Translate Your Site with AI plugin for WordPress is… |
+| 2026-12-16 03:17:50 | [CVE-2026-145549](https://nvd.nist.gov/vuln/detail/CVE-2026-145549) | High | 7.2 | The Event Tickets Manager for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via event t… |
+| 2026-12-16 03:17:50 | [CVE-2026-146672](https://nvd.nist.gov/vuln/detail/CVE-2026-146672) | High | 7.2 | The WebToffee eCommerce Marketing Automation – Email marketing, Popups, Email customizer plugin for WordPress is vulner… |
+| 2026-12-16 03:17:55 | [CVE-2026-151127](https://nvd.nist.gov/vuln/detail/CVE-2026-151127) |  |  | Net::SAML2 versions from 0.86 before 0.90 for Perl allow SAML authentication bypass via a forged Assertion inside the S… |
+| 2026-12-16 03:17:55 | [CVE-2026-151961](https://nvd.nist.gov/vuln/detail/CVE-2026-151961) | High | 7.2 | The CodeColorer plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all ve… |
 
 ## Data source
 
