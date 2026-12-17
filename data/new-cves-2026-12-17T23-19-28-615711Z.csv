@@ -1,0 +1,8 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-17T23:18:21.317Z,CVE-2026-109489,HIGH,8.1,Awaiting Analysis,CWE-807,1,Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.
+2026-12-17T23:18:22.473Z,CVE-2026-116716,HIGH,8.6,Awaiting Analysis,CWE-862,1,Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.
+2026-12-17T23:18:24.527Z,CVE-2026-122186,CRITICAL,9.3,Awaiting Analysis,CWE-89,1,Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.
+2026-12-17T23:19:06.933Z,CVE-2026-124115,HIGH,8.6,Awaiting Analysis,CWE-138,1,Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.
+2026-12-17T23:19:08.6Z,CVE-2026-124132,HIGH,8.2,Awaiting Analysis,CWE-77,1,Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.
+2026-12-17T23:19:14.153Z,CVE-2026-125148,CRITICAL,9.8,Awaiting Analysis,CWE-290,1,Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.
+2026-12-17T23:19:14.987Z,CVE-2026-125457,HIGH,8.1,Awaiting Analysis,CWE-200,1,Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.

@@ -9,26 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 22:19 UTC
+## Latest list — 2026-12-17 23:19 UTC
 
-New CVEs published between 2026-12-17 21:19 UTC and 2026-12-17 22:19 UTC.
+New CVEs published between 2026-12-17 22:19 UTC and 2026-12-17 23:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-17T22-19-18-210067Z.csv)
+[Full CSV](data/new-cves-2026-12-17T23-19-28-615711Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-17 22:17:56 | [CVE-2026-123793](https://nvd.nist.gov/vuln/detail/CVE-2026-123793) | Critical | 9.3 | An unauthenticated attacker can fully view and modify the device's network and Modbus configuration through unprotected… |
-| 2026-12-17 22:17:56 | [CVE-2026-125131](https://nvd.nist.gov/vuln/detail/CVE-2026-125131) | Medium | 6.9 | Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate Us… |
-| 2026-12-17 22:18:06 | [CVE-2026-147536](https://nvd.nist.gov/vuln/detail/CVE-2026-147536) | Critical | 9.3 | In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing th… |
-| 2026-12-17 22:18:07 | [CVE-2026-147700](https://nvd.nist.gov/vuln/detail/CVE-2026-147700) | High | 8.3 | The dsrcts_server service listens on TCP port 8887 without authentication. It accepts a port number and data from netwo… |
-| 2026-12-17 22:18:07 | [CVE-2026-147701](https://nvd.nist.gov/vuln/detail/CVE-2026-147701) | High | 8.8 | The dsrcts_server service listens on TCP port 8887 and exposes critical file creation functionality without requiring a… |
-| 2026-12-17 22:18:07 | [CVE-2026-147761](https://nvd.nist.gov/vuln/detail/CVE-2026-147761) | Critical | 9.4 | The Tozed ZLT X300 5G CPE router contains an OS command injection vulnerability in the TR-069/CWMP client daemon. A spe… |
-| 2026-12-17 22:18:13 | [CVE-2026-154293](https://nvd.nist.gov/vuln/detail/CVE-2026-154293) | Critical | 9.2 | XStream's RecordConverter incorrectly bypasses the configured type-permission whitelist when deserializing XML into Jav… |
-| 2026-12-17 22:18:13 | [CVE-2026-154294](https://nvd.nist.gov/vuln/detail/CVE-2026-154294) | High | 8.7 | A flaw in XStream’s collectionUpdateLimit defense mechanism allows attackers to bypass the Denial of Service guard and… |
-| 2026-12-17 22:18:13 | [CVE-2026-154491](https://nvd.nist.gov/vuln/detail/CVE-2026-154491) | Medium | 4.8 | Vim is an open source, command line text editor. Prior to 9.2.1540, the C omni-completion script runtime/autoload/ccomp… |
-| 2026-12-17 22:18:15 | [CVE-2026-155334](https://nvd.nist.gov/vuln/detail/CVE-2026-155334) | Medium | 6.8 | Vim is an open source, command line text editor. Prior to 9.2.1541, when the output of a job running in a terminal wind… |
-| 2026-12-17 22:18:15 | [CVE-2026-86072](https://nvd.nist.gov/vuln/detail/CVE-2026-86072) | High | 7.1 | Kata Containers is an open source implementation of lightweight Virtual Machines (VMs) that perform like containers. In… |
-| 2026-12-17 22:18:16 | [CVE-2026-93417](https://nvd.nist.gov/vuln/detail/CVE-2026-93417) | Critical | 9.0 | Kata Containers is an open source implementation of lightweight Virtual Machines (VMs) that perform like containers. In… |
+| 2026-12-17 23:18:21 | [CVE-2026-109489](https://nvd.nist.gov/vuln/detail/CVE-2026-109489) | High | 8.1 | Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate priv… |
+| 2026-12-17 23:18:22 | [CVE-2026-116716](https://nvd.nist.gov/vuln/detail/CVE-2026-116716) | High | 8.6 | Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network. |
+| 2026-12-17 23:18:24 | [CVE-2026-122186](https://nvd.nist.gov/vuln/detail/CVE-2026-122186) | Critical | 9.3 | Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an u… |
+| 2026-12-17 23:19:06 | [CVE-2026-124115](https://nvd.nist.gov/vuln/detail/CVE-2026-124115) | High | 8.6 | Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information ove… |
+| 2026-12-17 23:19:08 | [CVE-2026-124132](https://nvd.nist.gov/vuln/detail/CVE-2026-124132) | High | 8.2 | Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthori… |
+| 2026-12-17 23:19:14 | [CVE-2026-125148](https://nvd.nist.gov/vuln/detail/CVE-2026-125148) | Critical | 9.8 | Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a net… |
+| 2026-12-17 23:19:14 | [CVE-2026-125457](https://nvd.nist.gov/vuln/detail/CVE-2026-125457) | High | 8.1 | Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose… |
 
 ## Data source
 
