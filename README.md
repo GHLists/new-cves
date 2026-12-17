@@ -9,28 +9,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 21:19 UTC
+## Latest list — 2026-12-17 22:19 UTC
 
-New CVEs published between 2026-12-17 20:21 UTC and 2026-12-17 21:19 UTC.
+New CVEs published between 2026-12-17 21:19 UTC and 2026-12-17 22:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-17T21-19-48-581941Z.csv)
+[Full CSV](data/new-cves-2026-12-17T22-19-18-210067Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-17 21:18:03 | [CVE-2026-152674](https://nvd.nist.gov/vuln/detail/CVE-2026-152674) | High | 8.6 | Incorrect authorization in the identity provider group mapping feature of Loom for AWS before version 1.8.2 might allow… |
-| 2026-12-17 21:18:03 | [CVE-2026-152992](https://nvd.nist.gov/vuln/detail/CVE-2026-152992) | High | 8.6 | Authorization bypass through a user-controlled key in the resource group isolation feature of Loom for AWS before versi… |
-| 2026-12-17 21:18:03 | [CVE-2026-152993](https://nvd.nist.gov/vuln/detail/CVE-2026-152993) | High | 8.3 | Authorization bypass through a user-controlled key in the tool server credential storage feature of Loom for AWS before… |
-| 2026-12-17 21:18:03 | [CVE-2026-152994](https://nvd.nist.gov/vuln/detail/CVE-2026-152994) | High | 8.3 | Incorrect authorization in multiple features of Loom for AWS before version 1.10.6 might allow an authenticated user to… |
-| 2026-12-17 21:18:04 | [CVE-2026-152996](https://nvd.nist.gov/vuln/detail/CVE-2026-152996) | High | 8.3 | Cross-site scripting in the OAuth authorization endpoint handling of Loom for AWS before version 1.9.0 might allow a th… |
-| 2026-12-17 21:18:06 | [CVE-2026-154223](https://nvd.nist.gov/vuln/detail/CVE-2026-154223) | High | 8.2 | Access of resource using incompatible type in the MQTT5 client in AWS aws-c-mqtt before 1.1.2 might allow a remote acto… |
-| 2026-12-17 21:18:06 | [CVE-2026-154269](https://nvd.nist.gov/vuln/detail/CVE-2026-154269) | Medium | 5.3 | Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core ve… |
-| 2026-12-17 21:18:06 | [CVE-2026-154271](https://nvd.nist.gov/vuln/detail/CVE-2026-154271) |  |  | Incorrect Authorization vulnerability in Drupal GraphQL allows Forceful Browsing. This issue affects GraphQL versions:… |
-| 2026-12-17 21:18:06 | [CVE-2026-154272](https://nvd.nist.gov/vuln/detail/CVE-2026-154272) |  |  | Incorrect Authorization vulnerability in Drupal JSON:API Resources allows Forceful Browsing. This issue affects JSON:AP… |
-| 2026-12-17 21:18:06 | [CVE-2026-154273](https://nvd.nist.gov/vuln/detail/CVE-2026-154273) |  |  | Incorrect Authorization vulnerability in Drupal GraphQL Core Schema allows Forceful Browsing. This issue affects GraphQ… |
-| 2026-12-17 21:18:06 | [CVE-2026-154274](https://nvd.nist.gov/vuln/detail/CVE-2026-154274) |  |  | Incorrect Authorization vulnerability in Drupal Key auth allows Forceful Browsing. This issue affects Key auth versions… |
-| 2026-12-17 21:18:07 | [CVE-2026-154275](https://nvd.nist.gov/vuln/detail/CVE-2026-154275) |  |  | Insertion of Sensitive Information into Log File vulnerability in Drupal REST Log allows Remote Services with Stolen Cr… |
-| 2026-12-17 21:18:07 | [CVE-2026-154276](https://nvd.nist.gov/vuln/detail/CVE-2026-154276) |  |  | Incorrect Authorization vulnerability in Drupal JSON:API Search API allows Forceful Browsing. This issue affects JSON:A… |
-| 2026-12-17 21:18:07 | [CVE-2026-154393](https://nvd.nist.gov/vuln/detail/CVE-2026-154393) |  |  | VINCE (Vulnerability Information and Coordination Environment) exposes two VinceComm views, ViewStatusView (/vince/comm… |
+| 2026-12-17 22:17:56 | [CVE-2026-123793](https://nvd.nist.gov/vuln/detail/CVE-2026-123793) | Critical | 9.3 | An unauthenticated attacker can fully view and modify the device's network and Modbus configuration through unprotected… |
+| 2026-12-17 22:17:56 | [CVE-2026-125131](https://nvd.nist.gov/vuln/detail/CVE-2026-125131) | Medium | 6.9 | Affected versions of DCMTK do not release previously allocated memory when an A-ASSOCIATE request contains duplicate Us… |
+| 2026-12-17 22:18:06 | [CVE-2026-147536](https://nvd.nist.gov/vuln/detail/CVE-2026-147536) | Critical | 9.3 | In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing th… |
+| 2026-12-17 22:18:07 | [CVE-2026-147700](https://nvd.nist.gov/vuln/detail/CVE-2026-147700) | High | 8.3 | The dsrcts_server service listens on TCP port 8887 without authentication. It accepts a port number and data from netwo… |
+| 2026-12-17 22:18:07 | [CVE-2026-147701](https://nvd.nist.gov/vuln/detail/CVE-2026-147701) | High | 8.8 | The dsrcts_server service listens on TCP port 8887 and exposes critical file creation functionality without requiring a… |
+| 2026-12-17 22:18:07 | [CVE-2026-147761](https://nvd.nist.gov/vuln/detail/CVE-2026-147761) | Critical | 9.4 | The Tozed ZLT X300 5G CPE router contains an OS command injection vulnerability in the TR-069/CWMP client daemon. A spe… |
+| 2026-12-17 22:18:13 | [CVE-2026-154293](https://nvd.nist.gov/vuln/detail/CVE-2026-154293) | Critical | 9.2 | XStream's RecordConverter incorrectly bypasses the configured type-permission whitelist when deserializing XML into Jav… |
+| 2026-12-17 22:18:13 | [CVE-2026-154294](https://nvd.nist.gov/vuln/detail/CVE-2026-154294) | High | 8.7 | A flaw in XStream’s collectionUpdateLimit defense mechanism allows attackers to bypass the Denial of Service guard and… |
+| 2026-12-17 22:18:13 | [CVE-2026-154491](https://nvd.nist.gov/vuln/detail/CVE-2026-154491) | Medium | 4.8 | Vim is an open source, command line text editor. Prior to 9.2.1540, the C omni-completion script runtime/autoload/ccomp… |
+| 2026-12-17 22:18:15 | [CVE-2026-155334](https://nvd.nist.gov/vuln/detail/CVE-2026-155334) | Medium | 6.8 | Vim is an open source, command line text editor. Prior to 9.2.1541, when the output of a job running in a terminal wind… |
+| 2026-12-17 22:18:15 | [CVE-2026-86072](https://nvd.nist.gov/vuln/detail/CVE-2026-86072) | High | 7.1 | Kata Containers is an open source implementation of lightweight Virtual Machines (VMs) that perform like containers. In… |
+| 2026-12-17 22:18:16 | [CVE-2026-93417](https://nvd.nist.gov/vuln/detail/CVE-2026-93417) | Critical | 9.0 | Kata Containers is an open source implementation of lightweight Virtual Machines (VMs) that perform like containers. In… |
 
 ## Data source
 
