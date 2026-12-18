@@ -9,52 +9,39 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 11:22 UTC
+## Latest list — 2026-12-18 12:20 UTC
 
-New CVEs published between 2026-12-18 10:21 UTC and 2026-12-18 11:22 UTC.
+New CVEs published between 2026-12-18 11:22 UTC and 2026-12-18 12:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-18T11-22-51-567369Z.csv)
+[Full CSV](data/new-cves-2026-12-18T12-20-07-590363Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-18 11:17:50 | [CVE-2026-142101](https://nvd.nist.gov/vuln/detail/CVE-2026-142101) | High | 7.8 | Incorrect Permission Assignment for Critical Resource vulnerability in Kriptek Kripto ve Bilişim Teknolojileri Sanayi v… |
-| 2026-12-18 11:17:51 | [CVE-2026-148599](https://nvd.nist.gov/vuln/detail/CVE-2026-148599) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPMU DEV Hummingb… |
-| 2026-12-18 11:17:51 | [CVE-2026-148715](https://nvd.nist.gov/vuln/detail/CVE-2026-148715) | High | 8.8 | Incorrect Authorization vulnerability in Apache Camel Karavan. Incorrect Authorization vulnerability in Apache Camel Ka… |
-| 2026-12-18 11:17:51 | [CVE-2026-148728](https://nvd.nist.gov/vuln/detail/CVE-2026-148728) | Critical | 9.3 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in John-Michael L'Al… |
-| 2026-12-18 11:17:51 | [CVE-2026-148744](https://nvd.nist.gov/vuln/detail/CVE-2026-148744) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Weglot Translate… |
-| 2026-12-18 11:17:51 | [CVE-2026-148754](https://nvd.nist.gov/vuln/detail/CVE-2026-148754) | High | 7.5 | Insertion of Sensitive Information Into Sent Data vulnerability in Crocoblock JetEngine jet-engine allows Retrieve Embe… |
-| 2026-12-18 11:17:52 | [CVE-2026-148780](https://nvd.nist.gov/vuln/detail/CVE-2026-148780) | Medium | 6.5 | Authentication Bypass by Alternate Name vulnerability in WP ManageNinja LLC Fluent Support fluent-support allows Authen… |
-| 2026-12-18 11:17:52 | [CVE-2026-148785](https://nvd.nist.gov/vuln/detail/CVE-2026-148785) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Payment Plugins S… |
-| 2026-12-18 11:17:52 | [CVE-2026-148807](https://nvd.nist.gov/vuln/detail/CVE-2026-148807) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in PluginUs.Net HUSK… |
-| 2026-12-18 11:17:52 | [CVE-2026-148814](https://nvd.nist.gov/vuln/detail/CVE-2026-148814) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned Cart Lite for WooCommerce woocommerce-aband… |
-| 2026-12-18 11:17:52 | [CVE-2026-150823](https://nvd.nist.gov/vuln/detail/CVE-2026-150823) | High | 8.5 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Iqonic Design Kiv… |
-| 2026-12-18 11:17:53 | [CVE-2026-150828](https://nvd.nist.gov/vuln/detail/CVE-2026-150828) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CusRev Customer R… |
-| 2026-12-18 11:17:53 | [CVE-2026-150834](https://nvd.nist.gov/vuln/detail/CVE-2026-150834) | Critical | 9.8 | Deserialization of Untrusted Data vulnerability in WPZOOM Social Icons Widget & Block by WPZOOM social-icons-widget-by-… |
-| 2026-12-18 11:17:53 | [CVE-2026-150849](https://nvd.nist.gov/vuln/detail/CVE-2026-150849) | Critical | 9.8 | Deserialization of Untrusted Data vulnerability in Andy Moyle Church Admin church-admin allows Object Injection.This is… |
-| 2026-12-18 11:17:53 | [CVE-2026-150907](https://nvd.nist.gov/vuln/detail/CVE-2026-150907) | Critical | 9.3 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Travel Engine… |
-| 2026-12-18 11:17:54 | [CVE-2026-150940](https://nvd.nist.gov/vuln/detail/CVE-2026-150940) | Critical | 9.3 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Christoph Vielgra… |
-| 2026-12-18 11:17:54 | [CVE-2026-150941](https://nvd.nist.gov/vuln/detail/CVE-2026-150941) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BdThemes Ultimate… |
-| 2026-12-18 11:17:54 | [CVE-2026-150953](https://nvd.nist.gov/vuln/detail/CVE-2026-150953) | High | 7.5 | Authentication Bypass by Alternate Name vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allo… |
-| 2026-12-18 11:17:54 | [CVE-2026-150962](https://nvd.nist.gov/vuln/detail/CVE-2026-150962) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Zorem Advanced Local Pickup for WooCommerce advanced-local-pickup-fo… |
-| 2026-12-18 11:17:55 | [CVE-2026-150964](https://nvd.nist.gov/vuln/detail/CVE-2026-150964) | Medium | 6.5 | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in RomanCode MapSVG mapsvg… |
-| 2026-12-18 11:17:55 | [CVE-2026-152408](https://nvd.nist.gov/vuln/detail/CVE-2026-152408) | Medium | 4.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Robin W bbp style pack b… |
-| 2026-12-18 11:17:56 | [CVE-2026-152482](https://nvd.nist.gov/vuln/detail/CVE-2026-152482) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mohammad Shoeb WP… |
-| 2026-12-18 11:17:56 | [CVE-2026-154579](https://nvd.nist.gov/vuln/detail/CVE-2026-154579) | High | 7.1 | A flaw was found in Red Hat Advanced Cluster Management for Kubernetes (RHACM) in the multiclusterhub-operator. During… |
-| 2026-12-18 11:17:56 | [CVE-2026-155240](https://nvd.nist.gov/vuln/detail/CVE-2026-155240) |  |  | Source review identified potential unauthorized node-label changes through Node Feature Discovery Operator's NodeFeatur… |
-| 2026-12-18 11:17:57 | [CVE-2026-155293](https://nvd.nist.gov/vuln/detail/CVE-2026-155293) | Medium | 5.5 | A security flaw has been discovered in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This vulnerability affects the function… |
-| 2026-12-18 11:17:57 | [CVE-2026-155294](https://nvd.nist.gov/vuln/detail/CVE-2026-155294) | Critical | 9.3 | A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affects some unknown processing of… |
-| 2026-12-18 11:17:57 | [CVE-2026-155295](https://nvd.nist.gov/vuln/detail/CVE-2026-155295) | Critical | 9.3 | A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAc… |
-| 2026-12-18 11:17:58 | [CVE-2026-155296](https://nvd.nist.gov/vuln/detail/CVE-2026-155296) | Low | 2.1 | A vulnerability was detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. The affected element is an unknown function of… |
-| 2026-12-18 11:17:58 | [CVE-2026-155531](https://nvd.nist.gov/vuln/detail/CVE-2026-155531) | Medium | 5.2 | I-Link before 1.1.0 does not check the length of an ISDU response from an IO-Link device against the size of the buffer… |
-| 2026-12-18 11:17:58 | [CVE-2027-20593](https://nvd.nist.gov/vuln/detail/CVE-2027-20593) |  |  | In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/a… |
-| 2026-12-18 11:17:58 | [CVE-2027-20594](https://nvd.nist.gov/vuln/detail/CVE-2027-20594) |  |  | In wlan, there is a possible permission bypass due to a logic error. This could lead to remote (proximal/adjacent) esca… |
-| 2026-12-18 11:17:58 | [CVE-2027-20595](https://nvd.nist.gov/vuln/detail/CVE-2027-20595) |  |  | In wlan, there is a possible information disclosure due to an insecure default value. This could lead to remote (proxim… |
-| 2026-12-18 11:17:58 | [CVE-2027-20596](https://nvd.nist.gov/vuln/detail/CVE-2027-20596) |  |  | In wlan, there is a possible information disclosure due to a logic error. This could lead to remote (proximal/adjacent)… |
-| 2026-12-18 11:17:58 | [CVE-2027-20597](https://nvd.nist.gov/vuln/detail/CVE-2027-20597) |  |  | In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/a… |
-| 2026-12-18 11:17:59 | [CVE-2027-20598](https://nvd.nist.gov/vuln/detail/CVE-2027-20598) |  |  | In wlan, there is a possible system crash due to improper input validation. This could lead to remote (proximal/adjacen… |
-| 2026-12-18 11:17:59 | [CVE-2027-20599](https://nvd.nist.gov/vuln/detail/CVE-2027-20599) |  |  | In wlan, there is a possible system crash due to improper input validation. This could lead to remote (proximal/adjacen… |
-| 2026-12-18 11:17:59 | [CVE-2027-20600](https://nvd.nist.gov/vuln/detail/CVE-2027-20600) |  |  | In wlan, there is a possible permission bypass due to a logic error. This could lead to remote (proximal/adjacent) deni… |
-| 2026-12-18 11:17:59 | [CVE-2027-20601](https://nvd.nist.gov/vuln/detail/CVE-2027-20601) |  |  | In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/a… |
+| 2026-12-18 12:18:42 | [CVE-2026-137925](https://nvd.nist.gov/vuln/detail/CVE-2026-137925) | Critical | 9.4 | An Execution with Unnecessary Privileges vulnerability in custom training jobs in Google Cloud Vertex AI prior to 2026-… |
+| 2026-12-18 12:18:43 | [CVE-2026-138673](https://nvd.nist.gov/vuln/detail/CVE-2026-138673) | Critical | 9.8 | Missing authentication for critical function vulnerability in EticSoft Bilgi Teknolojileri Anonim Şirketi SanalPosPRO P… |
+| 2026-12-18 12:18:46 | [CVE-2026-149343](https://nvd.nist.gov/vuln/detail/CVE-2026-149343) | Medium | 6.9 | Joomla Extension - yootheme.com - Unauthenticated disclosure of access-restricted content via customizer preview in YOO… |
+| 2026-12-18 12:18:46 | [CVE-2026-149345](https://nvd.nist.gov/vuln/detail/CVE-2026-149345) | Medium | 5.1 | Joomla Extension - digital-peak.com - Author spoofing in the site event form in DP Calendar extension 9.0.0-11.0.0 - Th… |
+| 2026-12-18 12:18:46 | [CVE-2026-149346](https://nvd.nist.gov/vuln/detail/CVE-2026-149346) | Medium | 5.1 | Joomla Extension - digital-peak.com - Unpublished events and locations exposed through the web services API in DP Calen… |
+| 2026-12-18 12:18:46 | [CVE-2026-149347](https://nvd.nist.gov/vuln/detail/CVE-2026-149347) | Medium | 6.9 | Joomla Extension - digital-peak.com - Bookings and tickets of other users exposed through the web services API in DP Ca… |
+| 2026-12-18 12:18:46 | [CVE-2026-149348](https://nvd.nist.gov/vuln/detail/CVE-2026-149348) | Low | 2.1 | Joomla Extension - digital-peak.com - Booking admin permission checked against the wrong calendar in DP Calendar extens… |
+| 2026-12-18 12:18:46 | [CVE-2026-149349](https://nvd.nist.gov/vuln/detail/CVE-2026-149349) | Medium | 5.1 | Joomla Extension - digital-peak.com - Events of restricted access levels exposed through the web services API in DP Cal… |
+| 2026-12-18 12:18:47 | [CVE-2026-149350](https://nvd.nist.gov/vuln/detail/CVE-2026-149350) | Critical | 9.2 | Joomla Extension - digital-peak.com - Remote files stored in the web root with arbitrary extension, leading to code exe… |
+| 2026-12-18 12:18:47 | [CVE-2026-149365](https://nvd.nist.gov/vuln/detail/CVE-2026-149365) | High | 7.7 | Joomla Extension - digital-peak.com - Session id exposed in temporary folder names of the Restricted filesystem plugin… |
+| 2026-12-18 12:18:47 | [CVE-2026-149366](https://nvd.nist.gov/vuln/detail/CVE-2026-149366) | High | 8.6 | Joomla Extension - digital-peak.com - Reflected XSS and parameter injection in the Microsoft OAuth endpoint in DPMedia… |
+| 2026-12-18 12:18:47 | [CVE-2026-150112](https://nvd.nist.gov/vuln/detail/CVE-2026-150112) | High | 7.8 | Rapid7 Insight Agent is vulnerable to an uncontrolled search path element vulnerability (CWE-427). To detect the instal… |
+| 2026-12-18 12:18:47 | [CVE-2026-151477](https://nvd.nist.gov/vuln/detail/CVE-2026-151477) | High | 8.4 | Joomla Extension - digital-peak.com - Stored XSS in media manager modals in DPMedia extension 1.0.0-1.22.0 - Dialogs of… |
+| 2026-12-18 12:18:47 | [CVE-2026-151478](https://nvd.nist.gov/vuln/detail/CVE-2026-151478) | Medium | 5.1 | Joomla Extension - digital-peak.com - Missing authorization and CSRF protection in the OAuth callback in DPMedia extens… |
+| 2026-12-18 12:18:47 | [CVE-2026-151479](https://nvd.nist.gov/vuln/detail/CVE-2026-151479) | Low | 2.3 | Joomla Extension - digital-peak.com - OAuth credentials stored in insecure cookies in DPMedia extension 1.0.0-1.22.0 -… |
+| 2026-12-18 12:18:47 | [CVE-2026-151480](https://nvd.nist.gov/vuln/detail/CVE-2026-151480) | Low | 2.1 | Joomla Extension - phoca.cz - Deletion of entries in other guestbooks in Phoca Guestbook 3.0.3-6.1.2 - The front-end de… |
+| 2026-12-18 12:18:48 | [CVE-2026-151481](https://nvd.nist.gov/vuln/detail/CVE-2026-151481) | Medium | 5.1 | Joomla Extension - phoca.cz - Cross-site request forgery in the front-end delete and publish tasks in Phoca Guestbook 3… |
+| 2026-12-18 12:18:48 | [CVE-2026-154209](https://nvd.nist.gov/vuln/detail/CVE-2026-154209) | High | 7.6 | Sibionics GS3 CGM is vulnerable to Authentication Bypass in its Bluetooth Low Energy pairing path. The pairing handshak… |
+| 2026-12-18 12:18:48 | [CVE-2026-154210](https://nvd.nist.gov/vuln/detail/CVE-2026-154210) | High | 8.7 | SIBIONICS GS3 Android application stores a Hard-coded cryptographic key in its native library libdata-handle-lib2.so. T… |
+| 2026-12-18 12:18:48 | [CVE-2026-154212](https://nvd.nist.gov/vuln/detail/CVE-2026-154212) | Medium | 6.9 | SIBIONICS GS3 Android application stores sensitive medical reports and diagnostic logs within app-specific external sto… |
+| 2026-12-18 12:18:48 | [CVE-2026-154243](https://nvd.nist.gov/vuln/detail/CVE-2026-154243) | Low | 2.3 | Sinocare iCan i3 CGM sensor is vulnerable Generation of Error Message Containing Sensitive Information in its Bluetooth… |
+| 2026-12-18 12:18:48 | [CVE-2026-154244](https://nvd.nist.gov/vuln/detail/CVE-2026-154244) | High | 7.6 | Sinocare iCan i3 CGM sensor stores Hard-coded AES keys used for encrypting the Bluetooth LE communication. These keys a… |
+| 2026-12-18 12:18:48 | [CVE-2026-154245](https://nvd.nist.gov/vuln/detail/CVE-2026-154245) | Low | 2.3 | Sinocare iCan CGM Android application stores Hard-coded AES keys used for encrypting the Bluetooth LE communication. Th… |
+| 2026-12-18 12:18:48 | [CVE-2026-154246](https://nvd.nist.gov/vuln/detail/CVE-2026-154246) | Medium | 6.9 | Sinocare iCan CGM Android application exposes user's health and personal information in its cloud synchronization flow.… |
+| 2026-12-18 12:18:49 | [CVE-2026-155302](https://nvd.nist.gov/vuln/detail/CVE-2026-155302) | Low | 2.1 | A security flaw has been discovered in metadist synaplan up to 5.10.1. Affected by this issue is the function pinnedRes… |
 
 ## Data source
 
