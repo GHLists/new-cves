@@ -9,47 +9,42 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 14:21 UTC
+## Latest list — 2026-12-18 15:20 UTC
 
-New CVEs published between 2026-12-18 13:18 UTC and 2026-12-18 14:21 UTC.
+New CVEs published between 2026-12-18 14:21 UTC and 2026-12-18 15:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-18T14-21-19-650593Z.csv)
+[Full CSV](data/new-cves-2026-12-18T15-20-18-578111Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-18 14:17:59 | [CVE-2026-110515](https://nvd.nist.gov/vuln/detail/CVE-2026-110515) | Critical | 9.9 | Authorization bypass through User-Controlled key vulnerability in Secomea GateManager allows Accessing Functionality No… |
-| 2026-12-18 14:18:01 | [CVE-2026-128897](https://nvd.nist.gov/vuln/detail/CVE-2026-128897) | Critical | 10.0 | Server-Side request forgery (SSRF) vulnerability in Secomea GateManager allows Server Side Request Forgery. This issue… |
-| 2026-12-18 14:18:02 | [CVE-2026-128898](https://nvd.nist.gov/vuln/detail/CVE-2026-128898) | High | 7.5 | Missing authentication for critical function vulnerability in Secomea GateManager allows Authentication Bypass. This is… |
-| 2026-12-18 14:18:02 | [CVE-2026-128899](https://nvd.nist.gov/vuln/detail/CVE-2026-128899) | Critical | 10.0 | External control of file name or path vulnerability in Secomea GateManager allows File Manipulation. This issue affects… |
-| 2026-12-18 14:18:02 | [CVE-2026-129697](https://nvd.nist.gov/vuln/detail/CVE-2026-129697) |  |  | Missing authentication for critical function vulnerability in Myddleware allows unauthenticated attackers with network… |
-| 2026-12-18 14:18:03 | [CVE-2026-150850](https://nvd.nist.gov/vuln/detail/CVE-2026-150850) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in DevItems HashBar – WordPress Notification Bar hashbar-wp-notificatio… |
-| 2026-12-18 14:18:04 | [CVE-2026-151482](https://nvd.nist.gov/vuln/detail/CVE-2026-151482) | Medium | 5.9 | Joomla / WordPress Extension - acychecker.com - Users can be blocked or deleted without the permission to manage users… |
-| 2026-12-18 14:18:04 | [CVE-2026-151483](https://nvd.nist.gov/vuln/detail/CVE-2026-151483) | Medium | 5.9 | Joomla Extension - acychecker.com - Accounts with inherited Super User permissions are not protected from the block and… |
-| 2026-12-18 14:18:04 | [CVE-2026-152324](https://nvd.nist.gov/vuln/detail/CVE-2026-152324) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in EventPrime EventP… |
-| 2026-12-18 14:18:04 | [CVE-2026-152326](https://nvd.nist.gov/vuln/detail/CVE-2026-152326) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Syed Balkhi WPChat – Live Chat &amp; Messaging Widget for Customer S… |
-| 2026-12-18 14:18:09 | [CVE-2026-155630](https://nvd.nist.gov/vuln/detail/CVE-2026-155630) |  |  | Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. |
-| 2026-12-18 14:18:09 | [CVE-2026-155631](https://nvd.nist.gov/vuln/detail/CVE-2026-155631) | High | 7.1 | olsrd 0.5.6 through 0.9.8 contains an out-of-bounds write vulnerability in olsr_calculate_tc_border() that uses uncheck… |
-| 2026-12-18 14:18:09 | [CVE-2026-155632](https://nvd.nist.gov/vuln/detail/CVE-2026-155632) | High | 8.8 | GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in cosem_setPushSetup() that allows remo… |
-| 2026-12-18 14:18:10 | [CVE-2026-155633](https://nvd.nist.gov/vuln/detail/CVE-2026-155633) | Medium | 5.1 | Open5GS through 2.8.0 contains an incorrect authorization vulnerability in SEPP N32-c capability negotiation that allow… |
-| 2026-12-18 14:18:10 | [CVE-2026-155634](https://nvd.nist.gov/vuln/detail/CVE-2026-155634) | High | 8.8 | GuruxDLMS.c before 9.0.2608.1701 contains a heap-based buffer overflow vulnerability in cosem_copyIP6Address() that all… |
-| 2026-12-18 14:18:10 | [CVE-2026-155635](https://nvd.nist.gov/vuln/detail/CVE-2026-155635) | High | 8.2 | Osmocom osmo-sgsn before 1.13.2 built with Iu support contains a stack-based buffer overflow in iu_rab_act_ps() when co… |
-| 2026-12-18 14:18:10 | [CVE-2026-155636](https://nvd.nist.gov/vuln/detail/CVE-2026-155636) | Medium | 6.9 | Kamailio before 6.0.9 and 6.1.0 before 6.1.6 contains an improper input validation vulnerability in the ipops is_ip_rfc… |
-| 2026-12-18 14:18:11 | [CVE-2026-155637](https://nvd.nist.gov/vuln/detail/CVE-2026-155637) | Medium | 6.0 | OpenPanel 2.3.0 before 3.0.0 contains a missing authorization vulnerability in the /ai/agents/* route wrapper that skip… |
-| 2026-12-18 14:18:11 | [CVE-2026-155638](https://nvd.nist.gov/vuln/detail/CVE-2026-155638) | High | 8.6 | Coral Talk before 10.0.2 contains an open redirect vulnerability in OAuth2 state handling that allows unauthenticated a… |
-| 2026-12-18 14:18:11 | [CVE-2026-155639](https://nvd.nist.gov/vuln/detail/CVE-2026-155639) | Low | 2.3 | RSSBox before 2026.12.7 contains a stored cross-site scripting vulnerability that allows attackers controlling a LibreT… |
-| 2026-12-18 14:18:11 | [CVE-2026-155640](https://nvd.nist.gov/vuln/detail/CVE-2026-155640) | Medium | 6.9 | Traewelling before 2026.12.12 contains a server-side request forgery vulnerability that allows unauthenticated attacker… |
-| 2026-12-18 14:18:12 | [CVE-2026-155641](https://nvd.nist.gov/vuln/detail/CVE-2026-155641) | Medium | 6.9 | Traewelling before 2026.12.12 contains an incorrect authorization vulnerability in StatusTagPolicy::view() that allows… |
-| 2026-12-18 14:18:12 | [CVE-2026-155642](https://nvd.nist.gov/vuln/detail/CVE-2026-155642) | Medium | 5.3 | Traewelling before 2026.12.12 contains an incorrect authorization vulnerability in StatusPolicy::like() that ignores st… |
-| 2026-12-18 14:18:12 | [CVE-2026-155643](https://nvd.nist.gov/vuln/detail/CVE-2026-155643) | Medium | 6.9 | graphql-ruby-fragment_cache before 1.22.4 contains a cache poisoning vulnerability that builds fragment cache keys from… |
-| 2026-12-18 14:18:12 | [CVE-2026-155644](https://nvd.nist.gov/vuln/detail/CVE-2026-155644) | Medium | 6.9 | phpxmlrpc before 4.11.7 contains an XML injection vulnerability in Value::serializeData that allows remote peers to inj… |
-| 2026-12-18 14:18:13 | [CVE-2026-155645](https://nvd.nist.gov/vuln/detail/CVE-2026-155645) | Critical | 9.2 | phpxmlrpc before 4.11.7 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource that allows malic… |
-| 2026-12-18 14:18:14 | [CVE-2026-155679](https://nvd.nist.gov/vuln/detail/CVE-2026-155679) | High | 8.7 | Kamailio before 6.0.9 and 6.1.0 before 6.1.6 contains a stack-based buffer overflow in the lcr module that allows remot… |
-| 2026-12-18 14:18:14 | [CVE-2026-155680](https://nvd.nist.gov/vuln/detail/CVE-2026-155680) | High | 8.8 | GuruxDLMS.c before 9.0.2608.1701 contains an out-of-bounds write vulnerability in apdu_parsePDU() that allows remote un… |
-| 2026-12-18 14:18:15 | [CVE-2026-155681](https://nvd.nist.gov/vuln/detail/CVE-2026-155681) | Low | 2.3 | RSSBox before 2026.12.7 contains a stored cross-site scripting vulnerability that allows attackers to inject scripts be… |
-| 2026-12-18 14:18:15 | [CVE-2026-155682](https://nvd.nist.gov/vuln/detail/CVE-2026-155682) | High | 8.6 | Nextcloud Server before 33.0.11, 34.0.6 and 35.0.3 contains a two-factor authentication bypass vulnerability that allow… |
-| 2026-12-18 14:18:15 | [CVE-2026-155686](https://nvd.nist.gov/vuln/detail/CVE-2026-155686) | Medium | 5.3 | The query results page of the MISP misp-modules website (website/app/templates/query.html) renders user-controlled valu… |
-| 2026-12-18 14:18:16 | [CVE-2026-155698](https://nvd.nist.gov/vuln/detail/CVE-2026-155698) | Critical | 9.3 | The Blog Application lets XWiki users create and manage blog posts. It is not bundled with XWiki Standard by default an… |
-| 2026-12-18 14:18:16 | [CVE-2026-59108](https://nvd.nist.gov/vuln/detail/CVE-2026-59108) | High | 8.8 | An unauthenticated remote attacker who knows a person's personal identification code can send a specially crafted reque… |
+| 2026-12-18 15:18:15 | [CVE-2026-114480](https://nvd.nist.gov/vuln/detail/CVE-2026-114480) | Medium | 4.8 | bt_rfcomm_dlc_connect() in subsys/bluetooth/host/classic/rfcomm.c arms the DLC's 60-second connection timer (dlc->rtx_w… |
+| 2026-12-18 15:18:16 | [CVE-2026-114481](https://nvd.nist.gov/vuln/detail/CVE-2026-114481) | Medium | 5.7 | The Zephyr Bluetooth LE controller (subsys/bluetooth/controller) acting as an ISO Synchronized Receiver stores BIS PDUs… |
+| 2026-12-18 15:18:16 | [CVE-2026-114482](https://nvd.nist.gov/vuln/detail/CVE-2026-114482) | Medium | 6.4 | The Bluetooth Classic (BR/EDR) L2CAP receive path in subsys/bluetooth/host/classic/l2cap_br.c handed the incoming ACL b… |
+| 2026-12-18 15:18:17 | [CVE-2026-114483](https://nvd.nist.gov/vuln/detail/CVE-2026-114483) | Medium | 5.3 | The Bosch M_CAN CAN controller driver (drivers/can/can_mcan.c) can call a NULL Tx completion callback from interrupt co… |
+| 2026-12-18 15:18:17 | [CVE-2026-114484](https://nvd.nist.gov/vuln/detail/CVE-2026-114484) | Medium | 6.4 | The ext2 file system implementation in subsys/fs/ext2/ext2_impl.c writes out of bounds in memory when it removes a dire… |
+| 2026-12-18 15:18:17 | [CVE-2026-114587](https://nvd.nist.gov/vuln/detail/CVE-2026-114587) | High | 7.1 | The MCP251xFD CAN driver (drivers/can/can_mcp251xfd.c) copies the raw 4-bit DLC from a received RX object into struct c… |
+| 2026-12-18 15:18:17 | [CVE-2026-114588](https://nvd.nist.gov/vuln/detail/CVE-2026-114588) | High | 7.0 | The Ambiq Apollo510 I2S driver (drivers/i2s/i2s_ambiq.c) has a double free. i2s_ambiq_write() waits for a free DMA buff… |
+| 2026-12-18 15:18:18 | [CVE-2026-132058](https://nvd.nist.gov/vuln/detail/CVE-2026-132058) | Critical | 10.0 | Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin/authentication/ endpoint. The auto… |
+| 2026-12-18 15:18:18 | [CVE-2026-135357](https://nvd.nist.gov/vuln/detail/CVE-2026-135357) | Medium | 5.3 | Server-side request forgery in the instance and custom volume migration handling in LXD allows an authenticated client… |
+| 2026-12-18 15:18:18 | [CVE-2026-135370](https://nvd.nist.gov/vuln/detail/CVE-2026-135370) | Medium | 6.8 | Improper certificate validation in the Go client used by LXC in LXD allows a network attacker in a adversary-in-the-mid… |
+| 2026-12-18 15:18:20 | [CVE-2026-146868](https://nvd.nist.gov/vuln/detail/CVE-2026-146868) | Critical | 9.9 | An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business… |
+| 2026-12-18 15:18:22 | [CVE-2026-148623](https://nvd.nist.gov/vuln/detail/CVE-2026-148623) | Medium | 4.9 | Velociraptor’s secrets feature is meant to let people use credentials without seeing them. However, the http_client() p… |
+| 2026-12-18 15:18:29 | [CVE-2026-153030](https://nvd.nist.gov/vuln/detail/CVE-2026-153030) | Medium | 6.0 | Uncontrolled resource consumption in finit_module syscall interception in LXD allows a privileged container user to deg… |
+| 2026-12-18 15:18:29 | [CVE-2026-153035](https://nvd.nist.gov/vuln/detail/CVE-2026-153035) | Medium | 5.7 | Missing release of memory after effective lifetime in idmapped-mount probing in LXD allows an authenticated user with c… |
+| 2026-12-18 15:18:29 | [CVE-2026-153036](https://nvd.nist.gov/vuln/detail/CVE-2026-153036) | Medium | 6.8 | Missing release of resource after effective lifetime in setxattr syscall interception in LXD allows an unprivileged con… |
+| 2026-12-18 15:18:29 | [CVE-2026-153037](https://nvd.nist.gov/vuln/detail/CVE-2026-153037) | Medium | 6.4 | Exposure of resource to wrong sphere in sched_setscheduler syscall interception in LXD allows a container process with… |
+| 2026-12-18 15:18:29 | [CVE-2026-153041](https://nvd.nist.gov/vuln/detail/CVE-2026-153041) | Medium | 5.4 | Incorrect authorization in OVN network ACL enforcement in LXD allows an instance on an OVN network to bypass ACL drop r… |
+| 2026-12-18 15:18:30 | [CVE-2026-153042](https://nvd.nist.gov/vuln/detail/CVE-2026-153042) | Medium | 4.2 | Insufficient session expiration in client access revocation in LXD allows a client whose access has been removed or nar… |
+| 2026-12-18 15:18:30 | [CVE-2026-153043](https://nvd.nist.gov/vuln/detail/CVE-2026-153043) | Medium | 6.5 | Incorrect authorization in bridged NIC network ACL and security filtering in LXD allows an instance on a managed bridge… |
+| 2026-12-18 15:18:30 | [CVE-2026-153052](https://nvd.nist.gov/vuln/detail/CVE-2026-153052) | High | 7.5 | Allocation of resources without limits or throttling in pre-authentication API handling in LXD allows an unauthenticate… |
+| 2026-12-18 15:18:32 | [CVE-2026-155117](https://nvd.nist.gov/vuln/detail/CVE-2026-155117) | High | 7.8 | A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow… |
+| 2026-12-18 15:18:32 | [CVE-2026-155119](https://nvd.nist.gov/vuln/detail/CVE-2026-155119) | Critical | 9.8 | A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3… |
+| 2026-12-18 15:18:32 | [CVE-2026-155120](https://nvd.nist.gov/vuln/detail/CVE-2026-155120) | Critical | 10.0 | A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3… |
+| 2026-12-18 15:18:32 | [CVE-2026-155121](https://nvd.nist.gov/vuln/detail/CVE-2026-155121) | Critical | 10.0 | A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3… |
+| 2026-12-18 15:18:33 | [CVE-2026-155683](https://nvd.nist.gov/vuln/detail/CVE-2026-155683) | High | 7.3 | A flaw was found in accountsservice. An authenticated local user can exploit this vulnerability by submitting password… |
+| 2026-12-18 15:18:33 | [CVE-2026-155719](https://nvd.nist.gov/vuln/detail/CVE-2026-155719) | High | 8.6 | The XWiki ShowHide Macro is an extension that shows and hides content with simple animations. It is not bundled with XW… |
+| 2026-12-18 15:18:34 | [CVE-2026-66960](https://nvd.nist.gov/vuln/detail/CVE-2026-66960) | Low | 3.3 | An improper code signing issue in the HCL AppScan Source installation executable causes Windows to flag the installer a… |
+| 2026-12-18 15:18:34 | [CVE-2026-66962](https://nvd.nist.gov/vuln/detail/CVE-2026-66962) | Low | 2.5 | Use of Components with Known Vulnerabilities in bundled third-party Java Archive (.jar) and Dynamic Link Library (.dll)… |
 
 ## Data source
 
