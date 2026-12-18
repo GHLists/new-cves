@@ -9,21 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 03:18 UTC
+## Latest list — 2026-12-18 04:21 UTC
 
-New CVEs published between 2026-12-18 02:19 UTC and 2026-12-18 03:18 UTC.
+New CVEs published between 2026-12-18 03:18 UTC and 2026-12-18 04:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-18T03-18-54-720322Z.csv)
+[Full CSV](data/new-cves-2026-12-18T04-21-32-417585Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-18 03:17:47 | [CVE-2026-137347](https://nvd.nist.gov/vuln/detail/CVE-2026-137347) | High | 7.3 | Insecure temporary file handling in the self-update mechanism of Flexera Snow Inventory Agent for Linux, Unix, and macO… |
-| 2026-12-18 03:17:47 | [CVE-2026-137348](https://nvd.nist.gov/vuln/detail/CVE-2026-137348) | High | 7.3 | Insecure temporary file handling in the snowcron script of Flexera Snow Inventory Agent for Linux allows a locally auth… |
-| 2026-12-18 03:17:47 | [CVE-2026-155189](https://nvd.nist.gov/vuln/detail/CVE-2026-155189) | Low | 1.9 | A vulnerability was determined in meihao1203 Student-Information-Manage-System up to bbfa41c4002d0cc7052bdf463152a7c164… |
-| 2026-12-18 03:17:47 | [CVE-2026-155190](https://nvd.nist.gov/vuln/detail/CVE-2026-155190) | Medium | 5.5 | A vulnerability was identified in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. This vu… |
-| 2026-12-18 03:17:48 | [CVE-2026-155191](https://nvd.nist.gov/vuln/detail/CVE-2026-155191) | Low | 2.1 | A security flaw has been discovered in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. Th… |
-| 2026-12-18 03:17:48 | [CVE-2026-155192](https://nvd.nist.gov/vuln/detail/CVE-2026-155192) | Low | 2.1 | A weakness has been identified in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. Impacte… |
-| 2026-12-18 03:17:48 | [CVE-2026-155420](https://nvd.nist.gov/vuln/detail/CVE-2026-155420) | Medium | 6.3 | Pingvin Share v1.13.0 and prior contains a missing authorization vulnerability in FileSecurityGuard (backend/src/file/g… |
+| 2026-12-18 04:18:19 | [CVE-2026-155193](https://nvd.nist.gov/vuln/detail/CVE-2026-155193) | Low | 2.1 | A security vulnerability has been detected in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b… |
+| 2026-12-18 04:18:19 | [CVE-2026-155194](https://nvd.nist.gov/vuln/detail/CVE-2026-155194) | Low | 1.9 | A vulnerability was detected in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. The impac… |
+| 2026-12-18 04:18:20 | [CVE-2026-155195](https://nvd.nist.gov/vuln/detail/CVE-2026-155195) | Medium | 5.5 | A flaw has been found in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. This affects the… |
+| 2026-12-18 04:18:20 | [CVE-2026-155198](https://nvd.nist.gov/vuln/detail/CVE-2026-155198) | Low | 2.1 | A vulnerability has been found in ThingsBoard up to 4.4.2. This vulnerability affects the function createReport of the… |
+| 2026-12-18 04:18:21 | [CVE-2026-2989](https://nvd.nist.gov/vuln/detail/CVE-2026-2989) | Medium | 6.4 | The Master Slider – Responsive Touch Slider plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the '… |
 
 ## Data source
 
