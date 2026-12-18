@@ -9,46 +9,52 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 10:21 UTC
+## Latest list — 2026-12-18 11:22 UTC
 
-New CVEs published between 2026-12-18 09:22 UTC and 2026-12-18 10:21 UTC.
+New CVEs published between 2026-12-18 10:21 UTC and 2026-12-18 11:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-18T10-21-31-664793Z.csv)
+[Full CSV](data/new-cves-2026-12-18T11-22-51-567369Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-18 10:17:51 | [CVE-2026-115335](https://nvd.nist.gov/vuln/detail/CVE-2026-115335) | High | 8.8 | In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a… |
-| 2026-12-18 10:17:52 | [CVE-2026-124674](https://nvd.nist.gov/vuln/detail/CVE-2026-124674) | Medium | 6.3 | In Progress Flowmon 13.0 versions prior to 13.0.17 and 13.1 versions prior to 13.1.6, a vulnerability exists whereby, w… |
-| 2026-12-18 10:17:52 | [CVE-2026-124675](https://nvd.nist.gov/vuln/detail/CVE-2026-124675) | High | 7.7 | A vulnerability exists in Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versi… |
-| 2026-12-18 10:17:53 | [CVE-2026-124676](https://nvd.nist.gov/vuln/detail/CVE-2026-124676) | High | 8.2 | In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a… |
-| 2026-12-18 10:17:53 | [CVE-2026-124677](https://nvd.nist.gov/vuln/detail/CVE-2026-124677) | High | 7.2 | In Progress Flowmon versions prior to 12.5.12, a vulnerability exists whereby an authenticated administrator may supply… |
-| 2026-12-18 10:17:55 | [CVE-2026-135904](https://nvd.nist.gov/vuln/detail/CVE-2026-135904) | High | 8.7 | Error-based SQL injection in Daylight Studio FUEL CMS 1.4, in the '/admin/fuel/logs/items' resource. An authenticated a… |
-| 2026-12-18 10:17:55 | [CVE-2026-135905](https://nvd.nist.gov/vuln/detail/CVE-2026-135905) | Medium | 5.3 | HTML injection in Daylight Studio FUEL CMS 1.4, through the 'type' parameter of the '/admin/fuel/logs/items' resource.… |
-| 2026-12-18 10:17:55 | [CVE-2026-135906](https://nvd.nist.gov/vuln/detail/CVE-2026-135906) | Medium | 5.1 | Reflected cross-site scripting (XSS) in Daylight Studio FUEL CMS 1.4, through the 'idioma' GET parameter of the '/GGest… |
-| 2026-12-18 10:17:56 | [CVE-2026-135907](https://nvd.nist.gov/vuln/detail/CVE-2026-135907) | Medium | 6.9 | Stored cross-site scripting (XSS) in several modules of the administration panel of Daylight Studio FUEL CMS 1.4, such… |
-| 2026-12-18 10:17:56 | [CVE-2026-142106](https://nvd.nist.gov/vuln/detail/CVE-2026-142106) | High | 8.8 | In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a… |
-| 2026-12-18 10:17:56 | [CVE-2026-144183](https://nvd.nist.gov/vuln/detail/CVE-2026-144183) | High | 8.8 | In Progress Flowmon 12 versions prior to 12.5.12, a vulnerability exists whereby an authenticated low-privileged user m… |
-| 2026-12-18 10:17:56 | [CVE-2026-144184](https://nvd.nist.gov/vuln/detail/CVE-2026-144184) | High | 8.8 | In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, a… |
-| 2026-12-18 10:17:56 | [CVE-2026-148688](https://nvd.nist.gov/vuln/detail/CVE-2026-148688) | High | 7.2 | In Progress Flowmon 12 versions prior to 12.5.12, 13.0 versions prior to 13.0.17, and 13.1 versions prior to 13.1.6, an… |
-| 2026-12-18 10:17:57 | [CVE-2026-152405](https://nvd.nist.gov/vuln/detail/CVE-2026-152405) | Medium | 5.4 | Missing Authorization vulnerability in Andy Moyle Church Admin church-admin allows Exploiting Incorrectly Configured Ac… |
-| 2026-12-18 10:17:57 | [CVE-2026-152419](https://nvd.nist.gov/vuln/detail/CVE-2026-152419) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in PluginUs.Net Taxo… |
-| 2026-12-18 10:17:57 | [CVE-2026-152423](https://nvd.nist.gov/vuln/detail/CVE-2026-152423) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Fetch Designs Sign-up Sh… |
-| 2026-12-18 10:17:57 | [CVE-2026-152455](https://nvd.nist.gov/vuln/detail/CVE-2026-152455) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BerqWP BerqWP sea… |
-| 2026-12-18 10:17:57 | [CVE-2026-152459](https://nvd.nist.gov/vuln/detail/CVE-2026-152459) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WPFunnels Team WPFunnels… |
-| 2026-12-18 10:17:57 | [CVE-2026-152463](https://nvd.nist.gov/vuln/detail/CVE-2026-152463) | Medium | 4.3 | Missing Authorization vulnerability in Webful Creations RepairBuddy computer-repair-shop allows Exploiting Incorrectly… |
-| 2026-12-18 10:17:58 | [CVE-2026-152467](https://nvd.nist.gov/vuln/detail/CVE-2026-152467) | Medium | 4.3 | Missing Authorization vulnerability in BerqWP BerqWP searchpro allows Exploiting Incorrectly Configured Access Control… |
-| 2026-12-18 10:17:58 | [CVE-2026-152475](https://nvd.nist.gov/vuln/detail/CVE-2026-152475) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StaxWP BuddyPress… |
-| 2026-12-18 10:17:58 | [CVE-2026-154903](https://nvd.nist.gov/vuln/detail/CVE-2026-154903) | Critical | 9.9 | A flaw was found in the Red Hat eBPF Manager Operator (bpfman). When the operator is installed through Operator Lifecyc… |
-| 2026-12-18 10:17:58 | [CVE-2026-155277](https://nvd.nist.gov/vuln/detail/CVE-2026-155277) | Medium | 5.5 | A vulnerability has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c… |
-| 2026-12-18 10:17:59 | [CVE-2026-155290](https://nvd.nist.gov/vuln/detail/CVE-2026-155290) | Medium | 5.5 | A vulnerability was found in brendanheywood moodle-local_cleanurls up to a19329bd7514e6716a9aa963ab5b00817dd34f99. Affe… |
-| 2026-12-18 10:17:59 | [CVE-2026-155291](https://nvd.nist.gov/vuln/detail/CVE-2026-155291) | Medium | 5.3 | A vulnerability was determined in zekrisaif sz_payment up to a05045adb24caa528d21aeed96ea3525634309b3. Affected by this… |
-| 2026-12-18 10:17:59 | [CVE-2026-155292](https://nvd.nist.gov/vuln/detail/CVE-2026-155292) | Medium | 5.5 | A vulnerability was identified in sap200 rapydmnee up to 1dc3e881d195a0429e3f442d8de403146908a7cc. This affects the fun… |
-| 2026-12-18 10:17:59 | [CVE-2026-155510](https://nvd.nist.gov/vuln/detail/CVE-2026-155510) | High | 8.5 | XWiki Platform is a generic wiki platform. Any user with edit right can craft a stored XSS by using the async.confirmat… |
-| 2026-12-18 10:18:00 | [CVE-2026-155529](https://nvd.nist.gov/vuln/detail/CVE-2026-155529) | Medium | 6.4 | XWiki Platform is a generic wiki platform. A lack of CSRF check on the share page feature allows an attacker to send a… |
-| 2026-12-18 10:18:00 | [CVE-2026-75001](https://nvd.nist.gov/vuln/detail/CVE-2026-75001) |  |  | Rejected reason: Red Hat Product Security is rejecting this CVE because the CRI-O project does not consider restoring u… |
-| 2026-12-18 10:18:00 | [CVE-2026-81487](https://nvd.nist.gov/vuln/detail/CVE-2026-81487) | High | 8.9 | uniFLOW Server contains a code injection vulnerability. An authenticated user with access to the affected functionality… |
-| 2026-12-18 10:18:00 | [CVE-2026-81488](https://nvd.nist.gov/vuln/detail/CVE-2026-81488) | Low | 2.1 | uniFLOW Server contains a reflected cross-site scripting (XSS) vulnerability. An authenticated user who is persuaded to… |
-| 2026-12-18 10:18:00 | [CVE-2026-81489](https://nvd.nist.gov/vuln/detail/CVE-2026-81489) | Medium | 5.9 | uniFLOW Server contains an SQL injection vulnerability in two web pages within the uniFLOW Server Admin UI. An authenti… |
+| 2026-12-18 11:17:50 | [CVE-2026-142101](https://nvd.nist.gov/vuln/detail/CVE-2026-142101) | High | 7.8 | Incorrect Permission Assignment for Critical Resource vulnerability in Kriptek Kripto ve Bilişim Teknolojileri Sanayi v… |
+| 2026-12-18 11:17:51 | [CVE-2026-148599](https://nvd.nist.gov/vuln/detail/CVE-2026-148599) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPMU DEV Hummingb… |
+| 2026-12-18 11:17:51 | [CVE-2026-148715](https://nvd.nist.gov/vuln/detail/CVE-2026-148715) | High | 8.8 | Incorrect Authorization vulnerability in Apache Camel Karavan. Incorrect Authorization vulnerability in Apache Camel Ka… |
+| 2026-12-18 11:17:51 | [CVE-2026-148728](https://nvd.nist.gov/vuln/detail/CVE-2026-148728) | Critical | 9.3 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in John-Michael L'Al… |
+| 2026-12-18 11:17:51 | [CVE-2026-148744](https://nvd.nist.gov/vuln/detail/CVE-2026-148744) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Weglot Translate… |
+| 2026-12-18 11:17:51 | [CVE-2026-148754](https://nvd.nist.gov/vuln/detail/CVE-2026-148754) | High | 7.5 | Insertion of Sensitive Information Into Sent Data vulnerability in Crocoblock JetEngine jet-engine allows Retrieve Embe… |
+| 2026-12-18 11:17:52 | [CVE-2026-148780](https://nvd.nist.gov/vuln/detail/CVE-2026-148780) | Medium | 6.5 | Authentication Bypass by Alternate Name vulnerability in WP ManageNinja LLC Fluent Support fluent-support allows Authen… |
+| 2026-12-18 11:17:52 | [CVE-2026-148785](https://nvd.nist.gov/vuln/detail/CVE-2026-148785) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Payment Plugins S… |
+| 2026-12-18 11:17:52 | [CVE-2026-148807](https://nvd.nist.gov/vuln/detail/CVE-2026-148807) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in PluginUs.Net HUSK… |
+| 2026-12-18 11:17:52 | [CVE-2026-148814](https://nvd.nist.gov/vuln/detail/CVE-2026-148814) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned Cart Lite for WooCommerce woocommerce-aband… |
+| 2026-12-18 11:17:52 | [CVE-2026-150823](https://nvd.nist.gov/vuln/detail/CVE-2026-150823) | High | 8.5 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Iqonic Design Kiv… |
+| 2026-12-18 11:17:53 | [CVE-2026-150828](https://nvd.nist.gov/vuln/detail/CVE-2026-150828) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CusRev Customer R… |
+| 2026-12-18 11:17:53 | [CVE-2026-150834](https://nvd.nist.gov/vuln/detail/CVE-2026-150834) | Critical | 9.8 | Deserialization of Untrusted Data vulnerability in WPZOOM Social Icons Widget & Block by WPZOOM social-icons-widget-by-… |
+| 2026-12-18 11:17:53 | [CVE-2026-150849](https://nvd.nist.gov/vuln/detail/CVE-2026-150849) | Critical | 9.8 | Deserialization of Untrusted Data vulnerability in Andy Moyle Church Admin church-admin allows Object Injection.This is… |
+| 2026-12-18 11:17:53 | [CVE-2026-150907](https://nvd.nist.gov/vuln/detail/CVE-2026-150907) | Critical | 9.3 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Travel Engine… |
+| 2026-12-18 11:17:54 | [CVE-2026-150940](https://nvd.nist.gov/vuln/detail/CVE-2026-150940) | Critical | 9.3 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Christoph Vielgra… |
+| 2026-12-18 11:17:54 | [CVE-2026-150941](https://nvd.nist.gov/vuln/detail/CVE-2026-150941) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BdThemes Ultimate… |
+| 2026-12-18 11:17:54 | [CVE-2026-150953](https://nvd.nist.gov/vuln/detail/CVE-2026-150953) | High | 7.5 | Authentication Bypass by Alternate Name vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allo… |
+| 2026-12-18 11:17:54 | [CVE-2026-150962](https://nvd.nist.gov/vuln/detail/CVE-2026-150962) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Zorem Advanced Local Pickup for WooCommerce advanced-local-pickup-fo… |
+| 2026-12-18 11:17:55 | [CVE-2026-150964](https://nvd.nist.gov/vuln/detail/CVE-2026-150964) | Medium | 6.5 | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in RomanCode MapSVG mapsvg… |
+| 2026-12-18 11:17:55 | [CVE-2026-152408](https://nvd.nist.gov/vuln/detail/CVE-2026-152408) | Medium | 4.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Robin W bbp style pack b… |
+| 2026-12-18 11:17:56 | [CVE-2026-152482](https://nvd.nist.gov/vuln/detail/CVE-2026-152482) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mohammad Shoeb WP… |
+| 2026-12-18 11:17:56 | [CVE-2026-154579](https://nvd.nist.gov/vuln/detail/CVE-2026-154579) | High | 7.1 | A flaw was found in Red Hat Advanced Cluster Management for Kubernetes (RHACM) in the multiclusterhub-operator. During… |
+| 2026-12-18 11:17:56 | [CVE-2026-155240](https://nvd.nist.gov/vuln/detail/CVE-2026-155240) |  |  | Source review identified potential unauthorized node-label changes through Node Feature Discovery Operator's NodeFeatur… |
+| 2026-12-18 11:17:57 | [CVE-2026-155293](https://nvd.nist.gov/vuln/detail/CVE-2026-155293) | Medium | 5.5 | A security flaw has been discovered in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This vulnerability affects the function… |
+| 2026-12-18 11:17:57 | [CVE-2026-155294](https://nvd.nist.gov/vuln/detail/CVE-2026-155294) | Critical | 9.3 | A weakness has been identified in TOTOLINK X6000R 9.4.0cu.1640_B20260528. This issue affects some unknown processing of… |
+| 2026-12-18 11:17:57 | [CVE-2026-155295](https://nvd.nist.gov/vuln/detail/CVE-2026-155295) | Critical | 9.3 | A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. Impacted is the function getVpnAc… |
+| 2026-12-18 11:17:58 | [CVE-2026-155296](https://nvd.nist.gov/vuln/detail/CVE-2026-155296) | Low | 2.1 | A vulnerability was detected in TOTOLINK X6000R 9.4.0cu.1640_B20260528. The affected element is an unknown function of… |
+| 2026-12-18 11:17:58 | [CVE-2026-155531](https://nvd.nist.gov/vuln/detail/CVE-2026-155531) | Medium | 5.2 | I-Link before 1.1.0 does not check the length of an ISDU response from an IO-Link device against the size of the buffer… |
+| 2026-12-18 11:17:58 | [CVE-2027-20593](https://nvd.nist.gov/vuln/detail/CVE-2027-20593) |  |  | In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/a… |
+| 2026-12-18 11:17:58 | [CVE-2027-20594](https://nvd.nist.gov/vuln/detail/CVE-2027-20594) |  |  | In wlan, there is a possible permission bypass due to a logic error. This could lead to remote (proximal/adjacent) esca… |
+| 2026-12-18 11:17:58 | [CVE-2027-20595](https://nvd.nist.gov/vuln/detail/CVE-2027-20595) |  |  | In wlan, there is a possible information disclosure due to an insecure default value. This could lead to remote (proxim… |
+| 2026-12-18 11:17:58 | [CVE-2027-20596](https://nvd.nist.gov/vuln/detail/CVE-2027-20596) |  |  | In wlan, there is a possible information disclosure due to a logic error. This could lead to remote (proximal/adjacent)… |
+| 2026-12-18 11:17:58 | [CVE-2027-20597](https://nvd.nist.gov/vuln/detail/CVE-2027-20597) |  |  | In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/a… |
+| 2026-12-18 11:17:59 | [CVE-2027-20598](https://nvd.nist.gov/vuln/detail/CVE-2027-20598) |  |  | In wlan, there is a possible system crash due to improper input validation. This could lead to remote (proximal/adjacen… |
+| 2026-12-18 11:17:59 | [CVE-2027-20599](https://nvd.nist.gov/vuln/detail/CVE-2027-20599) |  |  | In wlan, there is a possible system crash due to improper input validation. This could lead to remote (proximal/adjacen… |
+| 2026-12-18 11:17:59 | [CVE-2027-20600](https://nvd.nist.gov/vuln/detail/CVE-2027-20600) |  |  | In wlan, there is a possible permission bypass due to a logic error. This could lead to remote (proximal/adjacent) deni… |
+| 2026-12-18 11:17:59 | [CVE-2027-20601](https://nvd.nist.gov/vuln/detail/CVE-2027-20601) |  |  | In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/a… |
 
 ## Data source
 
