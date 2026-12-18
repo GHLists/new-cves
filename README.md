@@ -9,30 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 18:19 UTC
+## Latest list — 2026-12-18 19:20 UTC
 
-New CVEs published between 2026-12-18 17:18 UTC and 2026-12-18 18:19 UTC.
+New CVEs published between 2026-12-18 18:19 UTC and 2026-12-18 19:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-18T18-19-51-436698Z.csv)
+[Full CSV](data/new-cves-2026-12-18T19-20-50-342477Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-18 18:18:45 | [CVE-2026-102526](https://nvd.nist.gov/vuln/detail/CVE-2026-102526) | High | 8.1 | Application ActivityPub is an implementation of the ActivityPub protocol for XWiki. Starting in version 1.5 and prior t… |
-| 2026-12-18 18:18:48 | [CVE-2026-130084](https://nvd.nist.gov/vuln/detail/CVE-2026-130084) |  |  | Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. Reason: This candidate was issued in error. Notes: All… |
-| 2026-12-18 18:18:48 | [CVE-2026-132558](https://nvd.nist.gov/vuln/detail/CVE-2026-132558) | Low | 2.1 | Temporal Server authorizes the OperatorService operations AddSearchAttributes and RemoveSearchAttributes as namespace-s… |
-| 2026-12-18 18:18:51 | [CVE-2026-137003](https://nvd.nist.gov/vuln/detail/CVE-2026-137003) | High | 8.7 | Temporal Server does not apply its internode TLS settings to the HTTP API port of the internal frontend service, which… |
-| 2026-12-18 18:19:07 | [CVE-2026-152331](https://nvd.nist.gov/vuln/detail/CVE-2026-152331) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Pepro Dev. Group… |
-| 2026-12-18 18:19:07 | [CVE-2026-152332](https://nvd.nist.gov/vuln/detail/CVE-2026-152332) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Pepro Dev. Group… |
-| 2026-12-18 18:19:07 | [CVE-2026-152337](https://nvd.nist.gov/vuln/detail/CVE-2026-152337) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Booknetic Booknet… |
-| 2026-12-18 18:19:14 | [CVE-2026-153640](https://nvd.nist.gov/vuln/detail/CVE-2026-153640) |  |  | tecnick tcpdf <6.9.3 is vulnerable to Deserialization of Untrusted Data. |
-| 2026-12-18 18:19:14 | [CVE-2026-153641](https://nvd.nist.gov/vuln/detail/CVE-2026-153641) |  |  | tecnick tcpdf <6.9.1 is vulnerable to Directory Traversal. |
-| 2026-12-18 18:19:17 | [CVE-2026-155266](https://nvd.nist.gov/vuln/detail/CVE-2026-155266) | High | 8.5 | hiyouga/llamafactory deserializes pickle objects insecurely, which can invoke any arbitrary Python callables named in t… |
-| 2026-12-18 18:19:18 | [CVE-2026-155336](https://nvd.nist.gov/vuln/detail/CVE-2026-155336) | Medium | 6.8 | Vim is an open source, command line text editor. Prior to 9.2.1543, a crafted spell file with a shared node reference w… |
-| 2026-12-18 18:19:18 | [CVE-2026-155352](https://nvd.nist.gov/vuln/detail/CVE-2026-155352) | Low | 1.9 | A flaw was found in shim. When boot image loading fails, improper error handling leaves system protocol handlers regist… |
-| 2026-12-18 18:19:19 | [CVE-2026-155735](https://nvd.nist.gov/vuln/detail/CVE-2026-155735) | Medium | 4.6 | A flaw was found in Dogtag PKI. An authenticated user with permissions to create user accounts can embed malicious scri… |
-| 2026-12-18 18:19:19 | [CVE-2026-155736](https://nvd.nist.gov/vuln/detail/CVE-2026-155736) | Medium | 5.3 | A flaw was found in Dogtag PKI within its Automated Certificate Management Environment (ACME) responder. Specific endpo… |
-| 2026-12-18 18:19:19 | [CVE-2026-155762](https://nvd.nist.gov/vuln/detail/CVE-2026-155762) | Medium | 5.1 | Lexar F35 Pro exposes a user password in plaintext over USB. An attacker with physical possession of a drive can obtain… |
-| 2026-12-18 18:19:19 | [CVE-2026-155765](https://nvd.nist.gov/vuln/detail/CVE-2026-155765) | Medium | 5.5 | A flaw was found in Edinburgh Speech Tools (speech-tools). Waveform loaders in EST_wave_io.cc use unchecked header samp… |
+| 2026-12-18 19:17:46 | [CVE-2026-102528](https://nvd.nist.gov/vuln/detail/CVE-2026-102528) | High | 8.2 | Justniffer is a network TCP packet sniffer and logging tool. Versions prior to 0.6.14 contain a buffer over-read vulner… |
+| 2026-12-18 19:17:52 | [CVE-2026-146652](https://nvd.nist.gov/vuln/detail/CVE-2026-146652) | High | 7.0 | In ConnectWise RMM™ scripting plugin versions prior to 1247, the plugin on Windows applied directory permissions that c… |
+| 2026-12-18 19:17:54 | [CVE-2026-149359](https://nvd.nist.gov/vuln/detail/CVE-2026-149359) | High | 7.2 | The request decoding engine of WAAP Gateway, applied before the filtering engine, does not decode content encoded using… |
+| 2026-12-18 19:17:58 | [CVE-2026-151697](https://nvd.nist.gov/vuln/detail/CVE-2026-151697) | High | 8.8 | A flaw was found in the Ansible Automation Platform (AAP) gateway. When an existing deployment is upgraded in place to… |
+| 2026-12-18 19:17:58 | [CVE-2026-152350](https://nvd.nist.gov/vuln/detail/CVE-2026-152350) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in AyeCode Ltd GeoDi… |
+| 2026-12-18 19:18:03 | [CVE-2026-155806](https://nvd.nist.gov/vuln/detail/CVE-2026-155806) | Medium | 6.9 | Instatic before 1.0.0 contains a missing authorization vulnerability in the site bundle export endpoint, where handleEx… |
+| 2026-12-18 19:18:04 | [CVE-2026-81183](https://nvd.nist.gov/vuln/detail/CVE-2026-81183) | High | 7.1 | OSP Director Operator Dev Tools provides dev tools for OpenStack Kubernetes Operators. Prior to commit 35a1c6d946fb9de6… |
+| 2026-12-18 19:18:04 | [CVE-2026-81184](https://nvd.nist.gov/vuln/detail/CVE-2026-81184) | High | 7.1 | OSP Director Operator Dev Tools provides dev tools for OpenStack Kubernetes Operators. Prior to commit 34d58cf791ec32fe… |
+| 2026-12-18 19:18:04 | [CVE-2026-85752](https://nvd.nist.gov/vuln/detail/CVE-2026-85752) | High | 8.8 | Appcircle Git Clone component clones a Git repository to the build agent with the given arguments. Versions prior to 1.… |
+| 2026-12-18 19:18:05 | [CVE-2026-93407](https://nvd.nist.gov/vuln/detail/CVE-2026-93407) | High | 7.1 | Shelf is a platform for tracking physical assets. Prior to version 2.0.1, several Shelf booking endpoints enforce works… |
 
 ## Data source
 
