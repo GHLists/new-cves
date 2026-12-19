@@ -1,0 +1,2 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-19T06:07:42.99Z,CVE-2026-128977,HIGH,7.8,Received,CWE-416,1,"Use-after-free in the NXP Vivante/Galcore GPU kernel driver's DRM/Galcore bridge may allow a local low-privileged attacker to release video memory prematurely through the DRM interface, potentially resulting in arbitrary kernel memory modification and privilege escalation. The affected code is buil…"
