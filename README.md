@@ -9,41 +9,38 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 20:22 UTC
+## Latest list — 2026-12-22 21:18 UTC
 
-New CVEs published between 2026-12-22 19:18 UTC and 2026-12-22 20:22 UTC.
+New CVEs published between 2026-12-22 20:22 UTC and 2026-12-22 21:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-22T20-22-34-682827Z.csv)
+[Full CSV](data/new-cves-2026-12-22T21-18-53-215032Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-22 19:18:56 | [CVE-2026-71358](https://nvd.nist.gov/vuln/detail/CVE-2026-71358) | High | 8.6 | Adobe Experience Manager Forms is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in p… |
-| 2026-12-22 19:18:56 | [CVE-2026-71361](https://nvd.nist.gov/vuln/detail/CVE-2026-71361) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 20:19:11 | [CVE-2026-102690](https://nvd.nist.gov/vuln/detail/CVE-2026-102690) | Medium | 6.0 | A2A Mesh is an independent TypeScript runtime and toolkit for the Agent2Agent (A2A) protocol. In versions before 0.12.0… |
-| 2026-12-22 20:19:12 | [CVE-2026-129257](https://nvd.nist.gov/vuln/detail/CVE-2026-129257) | Medium | 6.2 | A flaw was found in dbus. A local attacker can cause a denial of service (DoS) by repeatedly sending unexpected control… |
-| 2026-12-22 20:19:14 | [CVE-2026-133866](https://nvd.nist.gov/vuln/detail/CVE-2026-133866) |  |  | The Netis MW5360 4G LTE router (firmware V1.0.1.7563) contains an OS command injection vulnerability in its LTE AT-comm… |
-| 2026-12-22 20:19:18 | [CVE-2026-149110](https://nvd.nist.gov/vuln/detail/CVE-2026-149110) | Critical | 9.3 | Perforce Helix Authentication Service (HAS) 2021.2 through 2026.1 uses a sample private key that ships with the product… |
-| 2026-12-22 20:19:25 | [CVE-2026-157081](https://nvd.nist.gov/vuln/detail/CVE-2026-157081) | Low | 2.1 | A security vulnerability has been detected in yangzongzhuan RuoYi up to 4.8.4. This impacts the function selectAuthUser… |
-| 2026-12-22 20:19:25 | [CVE-2026-157082](https://nvd.nist.gov/vuln/detail/CVE-2026-157082) | Medium | 5.3 | A vulnerability was detected in AllenAI AllenNLP up to 2.10.1. Affected is the function extracted_archive of the file a… |
-| 2026-12-22 20:19:25 | [CVE-2026-157088](https://nvd.nist.gov/vuln/detail/CVE-2026-157088) | High | 8.5 | A vulnerability was determined in Four-Faith F2A16 V4. This vulnerability affects unknown code of the component Serial… |
-| 2026-12-22 20:19:25 | [CVE-2026-157089](https://nvd.nist.gov/vuln/detail/CVE-2026-157089) | Critical | 9.3 | A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation… |
-| 2026-12-22 20:19:32 | [CVE-2026-158040](https://nvd.nist.gov/vuln/detail/CVE-2026-158040) | Critical | 9.3 | Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library… |
-| 2026-12-22 20:19:33 | [CVE-2026-158187](https://nvd.nist.gov/vuln/detail/CVE-2026-158187) | Medium | 4.3 | Source review identified potential unauthorized configuration changes in Trustee Operator. A KbsConfig in a tenant name… |
-| 2026-12-22 20:19:33 | [CVE-2026-158189](https://nvd.nist.gov/vuln/detail/CVE-2026-158189) | Critical | 9.9 | Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created… |
-| 2026-12-22 20:19:33 | [CVE-2026-158190](https://nvd.nist.gov/vuln/detail/CVE-2026-158190) | Medium | 6.3 | Source review identified potential privilege escalation in ExploitIQ Operator. A tenant-created ExploitIQStack can caus… |
-| 2026-12-22 20:19:33 | [CVE-2026-158224](https://nvd.nist.gov/vuln/detail/CVE-2026-158224) | High | 7.1 | AFFiNE through 0.27.4 contains an authorization bypass vulnerability in the REST document and history endpoints that al… |
-| 2026-12-22 20:19:33 | [CVE-2026-45110](https://nvd.nist.gov/vuln/detail/CVE-2026-45110) | Medium | 6.9 | libarchive is a C library that can read and write streaming archives in a variety of formats. A problem exists in versi… |
-| 2026-12-22 20:19:34 | [CVE-2026-71496](https://nvd.nist.gov/vuln/detail/CVE-2026-71496) | High | 8.1 | Poweradmin is a web-based DNS administration tool for PowerDNS server. In affected versions across release lines (from… |
-| 2026-12-22 20:19:34 | [CVE-2026-76129](https://nvd.nist.gov/vuln/detail/CVE-2026-76129) |  |  | Rejected reason: Not a valid issue. |
-| 2026-12-22 20:19:34 | [CVE-2026-77208](https://nvd.nist.gov/vuln/detail/CVE-2026-77208) | High | 8.7 | Flowable through 8.0.0 contains an insecure deserialization vulnerability in the process, case, and task variable REST… |
-| 2026-12-22 20:19:34 | [CVE-2026-77209](https://nvd.nist.gov/vuln/detail/CVE-2026-77209) | High | 8.7 | Flowable through 8.0.0 contains a SQL injection vulnerability in the management table data REST endpoint that concatena… |
-| 2026-12-22 20:19:34 | [CVE-2026-77210](https://nvd.nist.gov/vuln/detail/CVE-2026-77210) | High | 7.1 | Flowable through 8.0.0 contains a credential disclosure vulnerability in the management table data REST endpoint that r… |
-| 2026-12-22 20:19:34 | [CVE-2026-77211](https://nvd.nist.gov/vuln/detail/CVE-2026-77211) | High | 7.1 | Flowable through 8.0.0 contains a missing authorization vulnerability in the management table data REST endpoint that o… |
-| 2026-12-22 20:19:35 | [CVE-2026-77212](https://nvd.nist.gov/vuln/detail/CVE-2026-77212) | Medium | 5.3 | Flowable through 8.0.0 contains an authorization bypass vulnerability in the Flowable REST application where Spring Boo… |
-| 2026-12-22 20:19:35 | [CVE-2026-77229](https://nvd.nist.gov/vuln/detail/CVE-2026-77229) | Critical | 9.2 | Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability i… |
-| 2026-12-22 20:19:35 | [CVE-2026-77231](https://nvd.nist.gov/vuln/detail/CVE-2026-77231) | High | 7.1 | Camunda 8.10.0 before 8.10.11, 8.11.0-alpha1, and 8.11.0-alpha2 contain an authorization bypass vulnerability in job st… |
-| 2026-12-22 20:19:35 | [CVE-2026-77232](https://nvd.nist.gov/vuln/detail/CVE-2026-77232) | Medium | 6.3 | Camunda 8.8.0 before 8.8.49, 8.9.0 before 8.9.31, 8.10.0 before 8.10.13, 8.11.0-alpha1, and 8.11.0-alpha2 contain a mis… |
-| 2026-12-22 20:19:35 | [CVE-2026-77319](https://nvd.nist.gov/vuln/detail/CVE-2026-77319) | High | 8.1 | Poweradmin is a web-based DNS administration tool for PowerDNS server. In versions 4.1.0 to before 4.2.5 and from 4.3.0… |
+| 2026-12-22 21:18:01 | [CVE-2026-102691](https://nvd.nist.gov/vuln/detail/CVE-2026-102691) | High | 7.5 | nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network device… |
+| 2026-12-22 21:18:01 | [CVE-2026-102694](https://nvd.nist.gov/vuln/detail/CVE-2026-102694) | High | 7.5 | nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network device… |
+| 2026-12-22 21:18:01 | [CVE-2026-102696](https://nvd.nist.gov/vuln/detail/CVE-2026-102696) | Medium | 5.3 | Open Energy Dashboard is simple interface for displaying energy information from smart energy meters or uploaded via CS… |
+| 2026-12-22 21:18:02 | [CVE-2026-102733](https://nvd.nist.gov/vuln/detail/CVE-2026-102733) | High | 7.5 | nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network device… |
+| 2026-12-22 21:18:02 | [CVE-2026-102736](https://nvd.nist.gov/vuln/detail/CVE-2026-102736) | Low | 1.8 | LibSSH.jl is a Julia wrapper for libssh. In versions before 1.1.0, LibSSH.jl's SftpFile write method confuses element c… |
+| 2026-12-22 21:18:02 | [CVE-2026-102738](https://nvd.nist.gov/vuln/detail/CVE-2026-102738) | Critical | 10.0 | NPMplus is a fork of Nginx Proxy Manager with expanded features. In versions 2025-12-29-b1 up to but not including 2026… |
+| 2026-12-22 21:18:02 | [CVE-2026-102744](https://nvd.nist.gov/vuln/detail/CVE-2026-102744) | High | 8.0 | Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version 4.6.0-beta1, when t… |
+| 2026-12-22 21:18:03 | [CVE-2026-110329](https://nvd.nist.gov/vuln/detail/CVE-2026-110329) | Medium | 4.6 | The Grafana Plugin Frontend Sandbox could be escaped by a sandboxed plugin. The sandbox's interception of the DOM inser… |
+| 2026-12-22 21:18:03 | [CVE-2026-111019](https://nvd.nist.gov/vuln/detail/CVE-2026-111019) | Medium | 5.0 | A user with Viewer permissions can make the Loki data source send requests, carrying the data source's credentials, to… |
+| 2026-12-22 21:18:03 | [CVE-2026-111023](https://nvd.nist.gov/vuln/detail/CVE-2026-111023) | Medium | 5.4 | In Grafana's file provisioning feature, a user with the Organization Admin role could create a local repository on a di… |
+| 2026-12-22 21:18:03 | [CVE-2026-113623](https://nvd.nist.gov/vuln/detail/CVE-2026-113623) | Medium | 5.9 | A flaw was found in glib-networking. A remote attacker acting as a Transport Layer Security (TLS) peer can keep a conne… |
+| 2026-12-22 21:18:03 | [CVE-2026-113626](https://nvd.nist.gov/vuln/detail/CVE-2026-113626) | Medium | 4.7 | A flaw was found in glib2. A time-of-check to time-of-use (TOCTOU) race condition exists in temporary file creation whe… |
+| 2026-12-22 21:18:04 | [CVE-2026-119063](https://nvd.nist.gov/vuln/detail/CVE-2026-119063) | Medium | 4.3 | In Grafana's Git Sync provisioning feature, any signed-in user, including a Viewer, could learn whether paths exist on… |
+| 2026-12-22 21:18:05 | [CVE-2026-130388](https://nvd.nist.gov/vuln/detail/CVE-2026-130388) | High | 7.1 | A user with the Editor role who can edit a dashboard can move it into a folder they administer, gain Admin on it and gr… |
+| 2026-12-22 21:18:05 | [CVE-2026-130389](https://nvd.nist.gov/vuln/detail/CVE-2026-130389) | High | 7.6 | An attacker without a Grafana account can craft an Explore link that runs JavaScript in the browser session of any sign… |
+| 2026-12-22 21:18:05 | [CVE-2026-130404](https://nvd.nist.gov/vuln/detail/CVE-2026-130404) | Medium | 5.4 | An Editor can start a Git Sync fixFolderMetadata job without permission on the repository's folders. The job gives thos… |
+| 2026-12-22 21:18:08 | [CVE-2026-142621](https://nvd.nist.gov/vuln/detail/CVE-2026-142621) | Critical | 9.2 | A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewe… |
+| 2026-12-22 21:18:09 | [CVE-2026-155826](https://nvd.nist.gov/vuln/detail/CVE-2026-155826) | Low | 2.3 | Dozzle 11.1.0 prior to 11.6.5 contains a server-side request forgery vulnerability in the OIDC avatar proxy, where refu… |
+| 2026-12-22 21:18:09 | [CVE-2026-157090](https://nvd.nist.gov/vuln/detail/CVE-2026-157090) | Medium | 5.5 | A weakness has been identified in Four-Faith FNR100 2.0. The affected element is the function do_ej of the file applyco… |
+| 2026-12-22 21:18:09 | [CVE-2026-157091](https://nvd.nist.gov/vuln/detail/CVE-2026-157091) | Medium | 5.3 | A security vulnerability has been detected in mozman ezdxf up to 1.4.5. The impacted element is the function _decompres… |
+| 2026-12-22 21:18:10 | [CVE-2026-157092](https://nvd.nist.gov/vuln/detail/CVE-2026-157092) | Medium | 6.9 | A vulnerability was detected in ahknight httpsig up to 1.3.0. This affects the function HeaderVerifier.__init__ of the… |
+| 2026-12-22 21:18:10 | [CVE-2026-157109](https://nvd.nist.gov/vuln/detail/CVE-2026-157109) | Medium | 5.5 | A vulnerability was determined in Ausland Consultoria & Informática GoldWay ERP 1.0.0. Affected by this issue is some u… |
+| 2026-12-22 21:18:10 | [CVE-2026-158192](https://nvd.nist.gov/vuln/detail/CVE-2026-158192) | Critical | 9.9 | Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the review… |
+| 2026-12-22 21:18:11 | [CVE-2026-158194](https://nvd.nist.gov/vuln/detail/CVE-2026-158194) |  |  | Source review identified potential credential disclosure through Kuadrant AuthPolicy reconciliation. Policy-supplied au… |
 
 ## Data source
 
