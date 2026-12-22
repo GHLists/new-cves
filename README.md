@@ -9,19 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 04:18 UTC
+## Latest list — 2026-12-22 06:18 UTC
 
-New CVEs published between 2026-12-22 03:18 UTC and 2026-12-22 04:18 UTC.
+New CVEs published between 2026-12-22 05:19 UTC and 2026-12-22 06:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-22T04-18-55-327539Z.csv)
+[Full CSV](data/new-cves-2026-12-22T06-18-55-328936Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-22 04:18:00 | [CVE-2026-152592](https://nvd.nist.gov/vuln/detail/CVE-2026-152592) | Medium | 5.3 | Missing Authorization vulnerability in Knit Pay Knit Pay knit-pay allows Exploiting Incorrectly Configured Access Contr… |
-| 2026-12-22 04:18:00 | [CVE-2026-156603](https://nvd.nist.gov/vuln/detail/CVE-2026-156603) | Critical | 9.3 | A security vulnerability has been detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected is an unknown function o… |
-| 2026-12-22 04:18:01 | [CVE-2026-156604](https://nvd.nist.gov/vuln/detail/CVE-2026-156604) | High | 7.7 | A vulnerability was detected in TOTOLINK X6000R 9.4.0cu.1360_B20241207. Affected by this vulnerability is the function… |
-| 2026-12-22 04:18:01 | [CVE-2026-156605](https://nvd.nist.gov/vuln/detail/CVE-2026-156605) | Critical | 9.3 | A flaw has been found in TOTOLINK A3700R 9.1.2u.6322_20220609. Affected by this issue is some unknown functionality of… |
-| 2026-12-22 04:18:01 | [CVE-2026-156606](https://nvd.nist.gov/vuln/detail/CVE-2026-156606) | Medium | 5.5 | A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the function getSysStatusCfg of… |
+| 2026-12-22 05:20:04 | [CVE-2026-147724](https://nvd.nist.gov/vuln/detail/CVE-2026-147724) | Critical | 9.8 | The Bricksforge plugin for WordPress is vulnerable to Unauthenticated Arbitrary File Upload leading to Remote Code Exec… |
+| 2026-12-22 05:20:07 | [CVE-2026-156611](https://nvd.nist.gov/vuln/detail/CVE-2026-156611) | Medium | 6.9 | A vulnerability was identified in RadixIoT BACnet4J 6.1.0/7.0.0-alpha.1/7.0.0-alpha.2/7.0.0-alpha.3/7.0.0-alpha.4. Impa… |
+| 2026-12-22 05:20:08 | [CVE-2026-156612](https://nvd.nist.gov/vuln/detail/CVE-2026-156612) | Low | 2.1 | A security vulnerability has been detected in HRTL 6-SoftCRM 2.6.23.272. This affects the function ColName_Set_Update o… |
+| 2026-12-22 05:20:08 | [CVE-2026-156613](https://nvd.nist.gov/vuln/detail/CVE-2026-156613) | Medium | 5.5 | A vulnerability was detected in HRTL 6-SoftCRM 2.6.23.272. This impacts the function Down of the file src/www.Controlle… |
+| 2026-12-22 05:20:08 | [CVE-2026-156614](https://nvd.nist.gov/vuln/detail/CVE-2026-156614) | Low | 2.1 | A flaw has been found in HRTL 6-SoftCRM 2.6.23.272. Affected is an unknown function of the file Data.cs. This manipulat… |
+| 2026-12-22 05:20:09 | [CVE-2026-156996](https://nvd.nist.gov/vuln/detail/CVE-2026-156996) | Medium | 4.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in g5theme Essential Real E… |
+| 2026-12-22 05:20:10 | [CVE-2026-95466](https://nvd.nist.gov/vuln/detail/CVE-2026-95466) |  |  | In ProcessReceiveSecurity of src/core/mac/mac.cpp, there is a possible authentication bypass due to an insecure default… |
 
 ## Data source
 
