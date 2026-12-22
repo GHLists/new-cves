@@ -9,66 +9,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 19:18 UTC
+## Latest list — 2026-12-22 20:22 UTC
 
-New CVEs published between 2026-12-22 18:20 UTC and 2026-12-22 19:18 UTC.
+New CVEs published between 2026-12-22 19:18 UTC and 2026-12-22 20:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-22T19-18-49-599851Z.csv)
+[Full CSV](data/new-cves-2026-12-22T20-22-34-682827Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-22 19:18:06 | [CVE-2026-102661](https://nvd.nist.gov/vuln/detail/CVE-2026-102661) | Medium | 6.9 | concordium-node is the main concordium node implementation. In versions before 10.0.9, Concordium Node deserializes pee… |
-| 2026-12-22 19:18:06 | [CVE-2026-102662](https://nvd.nist.gov/vuln/detail/CVE-2026-102662) | Medium | 6.3 | Datanika is a Python-native platform that combines dlt with dbt-core , adding visual pipeline management, scheduling, a… |
-| 2026-12-22 19:18:07 | [CVE-2026-119015](https://nvd.nist.gov/vuln/detail/CVE-2026-119015) | Critical | 9.9 | Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerabilit… |
-| 2026-12-22 19:18:08 | [CVE-2026-119016](https://nvd.nist.gov/vuln/detail/CVE-2026-119016) | Critical | 9.9 | Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in ar… |
-| 2026-12-22 19:18:08 | [CVE-2026-119023](https://nvd.nist.gov/vuln/detail/CVE-2026-119023) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:08 | [CVE-2026-121361](https://nvd.nist.gov/vuln/detail/CVE-2026-121361) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:09 | [CVE-2026-121923](https://nvd.nist.gov/vuln/detail/CVE-2026-121923) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:09 | [CVE-2026-122108](https://nvd.nist.gov/vuln/detail/CVE-2026-122108) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:09 | [CVE-2026-122333](https://nvd.nist.gov/vuln/detail/CVE-2026-122333) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:09 | [CVE-2026-122336](https://nvd.nist.gov/vuln/detail/CVE-2026-122336) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:10 | [CVE-2026-122338](https://nvd.nist.gov/vuln/detail/CVE-2026-122338) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:10 | [CVE-2026-122341](https://nvd.nist.gov/vuln/detail/CVE-2026-122341) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:10 | [CVE-2026-122382](https://nvd.nist.gov/vuln/detail/CVE-2026-122382) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:10 | [CVE-2026-122390](https://nvd.nist.gov/vuln/detail/CVE-2026-122390) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:10 | [CVE-2026-122402](https://nvd.nist.gov/vuln/detail/CVE-2026-122402) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:10 | [CVE-2026-122410](https://nvd.nist.gov/vuln/detail/CVE-2026-122410) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:11 | [CVE-2026-122413](https://nvd.nist.gov/vuln/detail/CVE-2026-122413) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:11 | [CVE-2026-122418](https://nvd.nist.gov/vuln/detail/CVE-2026-122418) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:11 | [CVE-2026-122431](https://nvd.nist.gov/vuln/detail/CVE-2026-122431) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:11 | [CVE-2026-122434](https://nvd.nist.gov/vuln/detail/CVE-2026-122434) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:12 | [CVE-2026-122437](https://nvd.nist.gov/vuln/detail/CVE-2026-122437) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:13 | [CVE-2026-122440](https://nvd.nist.gov/vuln/detail/CVE-2026-122440) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:13 | [CVE-2026-123232](https://nvd.nist.gov/vuln/detail/CVE-2026-123232) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:13 | [CVE-2026-123234](https://nvd.nist.gov/vuln/detail/CVE-2026-123234) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:14 | [CVE-2026-123235](https://nvd.nist.gov/vuln/detail/CVE-2026-123235) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:14 | [CVE-2026-123238](https://nvd.nist.gov/vuln/detail/CVE-2026-123238) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:14 | [CVE-2026-123239](https://nvd.nist.gov/vuln/detail/CVE-2026-123239) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:14 | [CVE-2026-123247](https://nvd.nist.gov/vuln/detail/CVE-2026-123247) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:14 | [CVE-2026-123257](https://nvd.nist.gov/vuln/detail/CVE-2026-123257) | Medium | 5.0 | Adobe Experience Manager Forms is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in p… |
-| 2026-12-22 19:18:16 | [CVE-2026-125722](https://nvd.nist.gov/vuln/detail/CVE-2026-125722) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:17 | [CVE-2026-132080](https://nvd.nist.gov/vuln/detail/CVE-2026-132080) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:17 | [CVE-2026-132589](https://nvd.nist.gov/vuln/detail/CVE-2026-132589) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:17 | [CVE-2026-132590](https://nvd.nist.gov/vuln/detail/CVE-2026-132590) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:17 | [CVE-2026-132591](https://nvd.nist.gov/vuln/detail/CVE-2026-132591) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:17 | [CVE-2026-132593](https://nvd.nist.gov/vuln/detail/CVE-2026-132593) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:17 | [CVE-2026-132595](https://nvd.nist.gov/vuln/detail/CVE-2026-132595) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:18 | [CVE-2026-132597](https://nvd.nist.gov/vuln/detail/CVE-2026-132597) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:18 | [CVE-2026-132861](https://nvd.nist.gov/vuln/detail/CVE-2026-132861) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
-| 2026-12-22 19:18:18 | [CVE-2026-132863](https://nvd.nist.gov/vuln/detail/CVE-2026-132863) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:18 | [CVE-2026-132866](https://nvd.nist.gov/vuln/detail/CVE-2026-132866) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:18 | [CVE-2026-132867](https://nvd.nist.gov/vuln/detail/CVE-2026-132867) | High | 7.7 | Adobe Experience Manager Forms is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Tra… |
-| 2026-12-22 19:18:19 | [CVE-2026-132878](https://nvd.nist.gov/vuln/detail/CVE-2026-132878) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:22 | [CVE-2026-141497](https://nvd.nist.gov/vuln/detail/CVE-2026-141497) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by… |
-| 2026-12-22 19:18:33 | [CVE-2026-155823](https://nvd.nist.gov/vuln/detail/CVE-2026-155823) | High | 8.2 | MMDVM-Host prior to commit 3da53d8, including 1.0, contains a signed to unsigned conversion vulnerability in the Transp… |
-| 2026-12-22 19:18:33 | [CVE-2026-155825](https://nvd.nist.gov/vuln/detail/CVE-2026-155825) | Medium | 5.3 | GlitchTip through 7.0.3 contains a missing authorization vulnerability in the legacy issue comment routes that allows a… |
-| 2026-12-22 19:18:38 | [CVE-2026-156255](https://nvd.nist.gov/vuln/detail/CVE-2026-156255) | High | 8.6 | A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of th… |
-| 2026-12-22 19:18:38 | [CVE-2026-156258](https://nvd.nist.gov/vuln/detail/CVE-2026-156258) | Low | 2.1 | A vulnerability was found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2… |
-| 2026-12-22 19:18:39 | [CVE-2026-156272](https://nvd.nist.gov/vuln/detail/CVE-2026-156272) | Medium | 5.5 | A flaw has been found in SparkShop up to 1.1.13. Impacted is the function getJWT of the file sparkshop/app/common.php o… |
-| 2026-12-22 19:18:39 | [CVE-2026-156277](https://nvd.nist.gov/vuln/detail/CVE-2026-156277) | Low | 1.9 | A flaw has been found in modified eCommerce Shopsoftware 3.3.0/3.3.1. This affects the function xtc_display_banner of t… |
-| 2026-12-22 19:18:39 | [CVE-2026-156337](https://nvd.nist.gov/vuln/detail/CVE-2026-156337) | High | 8.5 | A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiRepeaterCo… |
-| 2026-12-22 19:18:39 | [CVE-2026-156340](https://nvd.nist.gov/vuln/detail/CVE-2026-156340) | High | 8.5 | A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected is the function setWiFiWdsAddC… |
-| 2026-12-22 19:18:40 | [CVE-2026-156343](https://nvd.nist.gov/vuln/detail/CVE-2026-156343) | Low | 1.9 | A weakness has been identified in RT-Thread up to 5.3.0. This affects the function ivshmem_pci_probe of the file compon… |
+| 2026-12-22 19:18:56 | [CVE-2026-71358](https://nvd.nist.gov/vuln/detail/CVE-2026-71358) | High | 8.6 | Adobe Experience Manager Forms is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in p… |
+| 2026-12-22 19:18:56 | [CVE-2026-71361](https://nvd.nist.gov/vuln/detail/CVE-2026-71361) | Medium | 5.4 | Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could e… |
+| 2026-12-22 20:19:11 | [CVE-2026-102690](https://nvd.nist.gov/vuln/detail/CVE-2026-102690) | Medium | 6.0 | A2A Mesh is an independent TypeScript runtime and toolkit for the Agent2Agent (A2A) protocol. In versions before 0.12.0… |
+| 2026-12-22 20:19:12 | [CVE-2026-129257](https://nvd.nist.gov/vuln/detail/CVE-2026-129257) | Medium | 6.2 | A flaw was found in dbus. A local attacker can cause a denial of service (DoS) by repeatedly sending unexpected control… |
+| 2026-12-22 20:19:14 | [CVE-2026-133866](https://nvd.nist.gov/vuln/detail/CVE-2026-133866) |  |  | The Netis MW5360 4G LTE router (firmware V1.0.1.7563) contains an OS command injection vulnerability in its LTE AT-comm… |
+| 2026-12-22 20:19:18 | [CVE-2026-149110](https://nvd.nist.gov/vuln/detail/CVE-2026-149110) | Critical | 9.3 | Perforce Helix Authentication Service (HAS) 2021.2 through 2026.1 uses a sample private key that ships with the product… |
+| 2026-12-22 20:19:25 | [CVE-2026-157081](https://nvd.nist.gov/vuln/detail/CVE-2026-157081) | Low | 2.1 | A security vulnerability has been detected in yangzongzhuan RuoYi up to 4.8.4. This impacts the function selectAuthUser… |
+| 2026-12-22 20:19:25 | [CVE-2026-157082](https://nvd.nist.gov/vuln/detail/CVE-2026-157082) | Medium | 5.3 | A vulnerability was detected in AllenAI AllenNLP up to 2.10.1. Affected is the function extracted_archive of the file a… |
+| 2026-12-22 20:19:25 | [CVE-2026-157088](https://nvd.nist.gov/vuln/detail/CVE-2026-157088) | High | 8.5 | A vulnerability was determined in Four-Faith F2A16 V4. This vulnerability affects unknown code of the component Serial… |
+| 2026-12-22 20:19:25 | [CVE-2026-157089](https://nvd.nist.gov/vuln/detail/CVE-2026-157089) | Critical | 9.3 | A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation… |
+| 2026-12-22 20:19:32 | [CVE-2026-158040](https://nvd.nist.gov/vuln/detail/CVE-2026-158040) | Critical | 9.3 | Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library… |
+| 2026-12-22 20:19:33 | [CVE-2026-158187](https://nvd.nist.gov/vuln/detail/CVE-2026-158187) | Medium | 4.3 | Source review identified potential unauthorized configuration changes in Trustee Operator. A KbsConfig in a tenant name… |
+| 2026-12-22 20:19:33 | [CVE-2026-158189](https://nvd.nist.gov/vuln/detail/CVE-2026-158189) | Critical | 9.9 | Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created… |
+| 2026-12-22 20:19:33 | [CVE-2026-158190](https://nvd.nist.gov/vuln/detail/CVE-2026-158190) | Medium | 6.3 | Source review identified potential privilege escalation in ExploitIQ Operator. A tenant-created ExploitIQStack can caus… |
+| 2026-12-22 20:19:33 | [CVE-2026-158224](https://nvd.nist.gov/vuln/detail/CVE-2026-158224) | High | 7.1 | AFFiNE through 0.27.4 contains an authorization bypass vulnerability in the REST document and history endpoints that al… |
+| 2026-12-22 20:19:33 | [CVE-2026-45110](https://nvd.nist.gov/vuln/detail/CVE-2026-45110) | Medium | 6.9 | libarchive is a C library that can read and write streaming archives in a variety of formats. A problem exists in versi… |
+| 2026-12-22 20:19:34 | [CVE-2026-71496](https://nvd.nist.gov/vuln/detail/CVE-2026-71496) | High | 8.1 | Poweradmin is a web-based DNS administration tool for PowerDNS server. In affected versions across release lines (from… |
+| 2026-12-22 20:19:34 | [CVE-2026-76129](https://nvd.nist.gov/vuln/detail/CVE-2026-76129) |  |  | Rejected reason: Not a valid issue. |
+| 2026-12-22 20:19:34 | [CVE-2026-77208](https://nvd.nist.gov/vuln/detail/CVE-2026-77208) | High | 8.7 | Flowable through 8.0.0 contains an insecure deserialization vulnerability in the process, case, and task variable REST… |
+| 2026-12-22 20:19:34 | [CVE-2026-77209](https://nvd.nist.gov/vuln/detail/CVE-2026-77209) | High | 8.7 | Flowable through 8.0.0 contains a SQL injection vulnerability in the management table data REST endpoint that concatena… |
+| 2026-12-22 20:19:34 | [CVE-2026-77210](https://nvd.nist.gov/vuln/detail/CVE-2026-77210) | High | 7.1 | Flowable through 8.0.0 contains a credential disclosure vulnerability in the management table data REST endpoint that r… |
+| 2026-12-22 20:19:34 | [CVE-2026-77211](https://nvd.nist.gov/vuln/detail/CVE-2026-77211) | High | 7.1 | Flowable through 8.0.0 contains a missing authorization vulnerability in the management table data REST endpoint that o… |
+| 2026-12-22 20:19:35 | [CVE-2026-77212](https://nvd.nist.gov/vuln/detail/CVE-2026-77212) | Medium | 5.3 | Flowable through 8.0.0 contains an authorization bypass vulnerability in the Flowable REST application where Spring Boo… |
+| 2026-12-22 20:19:35 | [CVE-2026-77229](https://nvd.nist.gov/vuln/detail/CVE-2026-77229) | Critical | 9.2 | Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability i… |
+| 2026-12-22 20:19:35 | [CVE-2026-77231](https://nvd.nist.gov/vuln/detail/CVE-2026-77231) | High | 7.1 | Camunda 8.10.0 before 8.10.11, 8.11.0-alpha1, and 8.11.0-alpha2 contain an authorization bypass vulnerability in job st… |
+| 2026-12-22 20:19:35 | [CVE-2026-77232](https://nvd.nist.gov/vuln/detail/CVE-2026-77232) | Medium | 6.3 | Camunda 8.8.0 before 8.8.49, 8.9.0 before 8.9.31, 8.10.0 before 8.10.13, 8.11.0-alpha1, and 8.11.0-alpha2 contain a mis… |
+| 2026-12-22 20:19:35 | [CVE-2026-77319](https://nvd.nist.gov/vuln/detail/CVE-2026-77319) | High | 8.1 | Poweradmin is a web-based DNS administration tool for PowerDNS server. In versions 4.1.0 to before 4.2.5 and from 4.3.0… |
 
 ## Data source
 
