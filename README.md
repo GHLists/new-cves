@@ -9,61 +9,69 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 20:23 UTC
+## Latest list — 2026-12-23 21:21 UTC
 
-New CVEs published between 2026-12-23 19:18 UTC and 2026-12-23 20:23 UTC.
+New CVEs published between 2026-12-23 20:23 UTC and 2026-12-23 21:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-23T20-23-16-511551Z.csv)
+[Full CSV](data/new-cves-2026-12-23T21-21-34-576949Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-23 20:19:32 | [CVE-2026-119151](https://nvd.nist.gov/vuln/detail/CVE-2026-119151) | Medium | 5.9 | A flaw was found in libvirt's SASL authentication handling. The SASL authentication RPCs are dispatched before client a… |
-| 2026-12-23 20:19:33 | [CVE-2026-120759](https://nvd.nist.gov/vuln/detail/CVE-2026-120759) | Medium | 6.8 | An out-of-bounds read in the h5str_render_bin_output() function in java/src-jni/jni/h5util.c of the Java Native Interfa… |
-| 2026-12-23 20:19:33 | [CVE-2026-128880](https://nvd.nist.gov/vuln/detail/CVE-2026-128880) | High | 8.1 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user holding a team-scoped API token to m… |
-| 2026-12-23 20:19:34 | [CVE-2026-128882](https://nvd.nist.gov/vuln/detail/CVE-2026-128882) | High | 7.4 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow an authenticated attacker with a pre-existing session toke… |
-| 2026-12-23 20:19:34 | [CVE-2026-129498](https://nvd.nist.gov/vuln/detail/CVE-2026-129498) |  |  | Lemonldap::NG::Portal versions from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow stored HTML injectio… |
-| 2026-12-23 20:19:34 | [CVE-2026-129499](https://nvd.nist.gov/vuln/detail/CVE-2026-129499) |  |  | Lemonldap::NG::Portal versions before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow serv… |
-| 2026-12-23 20:19:34 | [CVE-2026-130558](https://nvd.nist.gov/vuln/detail/CVE-2026-130558) | High | 7.1 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user with gateway management permission t… |
-| 2026-12-23 20:19:34 | [CVE-2026-130559](https://nvd.nist.gov/vuln/detail/CVE-2026-130559) | High | 7.2 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an authenticated user with te… |
-| 2026-12-23 20:19:34 | [CVE-2026-130568](https://nvd.nist.gov/vuln/detail/CVE-2026-130568) | High | 7.1 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an authenticated user to impe… |
-| 2026-12-23 20:19:34 | [CVE-2026-130570](https://nvd.nist.gov/vuln/detail/CVE-2026-130570) | High | 7.4 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 IBM ContextForge MCP Gateway could allow an attacker to forge or repla… |
-| 2026-12-23 20:19:35 | [CVE-2026-133123](https://nvd.nist.gov/vuln/detail/CVE-2026-133123) | High | 8.2 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 could allow an authenticated user to invoke another tenant's private A… |
-| 2026-12-23 20:19:35 | [CVE-2026-135672](https://nvd.nist.gov/vuln/detail/CVE-2026-135672) |  |  | Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl… |
-| 2026-12-23 20:19:35 | [CVE-2026-135680](https://nvd.nist.gov/vuln/detail/CVE-2026-135680) |  |  | Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl… |
-| 2026-12-23 20:19:35 | [CVE-2026-141359](https://nvd.nist.gov/vuln/detail/CVE-2026-141359) | Medium | 6.4 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.2 IBM ContextForge is vulnerable to stored cross-site scripting. This vu… |
-| 2026-12-23 20:19:36 | [CVE-2026-146780](https://nvd.nist.gov/vuln/detail/CVE-2026-146780) | Medium | 6.5 | IBM Db2 12.1.5 through 12.1.6 is vulnerable to a denial of service with a specially crafted TRIM query. |
-| 2026-12-23 20:19:36 | [CVE-2026-150022](https://nvd.nist.gov/vuln/detail/CVE-2026-150022) | Medium | 4.7 | IBM API Connect 10.0.8.0 through 10.0.8.14 and 12.1.0.0 through 12.1.1.4 CMS Portal is vulnerable to HTML injection, ca… |
-| 2026-12-23 20:19:36 | [CVE-2026-150023](https://nvd.nist.gov/vuln/detail/CVE-2026-150023) | Medium | 6.5 | IBM Db2 11.5.0 through 11.5.9 and 12.1.0 through 12.1.6 pureScale server is vulnerable to a denial of service with a sp… |
-| 2026-12-23 20:19:36 | [CVE-2026-154976](https://nvd.nist.gov/vuln/detail/CVE-2026-154976) | High | 7.3 | IBM Db2 Developer Extension 1.1.2 is impacted by Stored XSS in IBM Db2 Developer Extension Schema Tables view via unesc… |
-| 2026-12-23 20:19:37 | [CVE-2026-155829](https://nvd.nist.gov/vuln/detail/CVE-2026-155829) | High | 8.7 | homelab-diagram prior to 0.6.1 contains a missing authentication vulnerability in the /ws/lifetime WebSocket endpoint,… |
-| 2026-12-23 20:19:37 | [CVE-2026-155830](https://nvd.nist.gov/vuln/detail/CVE-2026-155830) | Medium | 5.1 | homelab-diagram prior to 0.6.1 contains a cross-site scripting vulnerability in the canvas selection overlay, where Ove… |
-| 2026-12-23 20:19:37 | [CVE-2026-156971](https://nvd.nist.gov/vuln/detail/CVE-2026-156971) |  |  | Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Per… |
-| 2026-12-23 20:19:37 | [CVE-2026-156972](https://nvd.nist.gov/vuln/detail/CVE-2026-156972) |  |  | Lemonldap::NG::Portal versions from 2.0.2 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl… |
-| 2026-12-23 20:19:38 | [CVE-2026-156973](https://nvd.nist.gov/vuln/detail/CVE-2026-156973) |  |  | Lemonldap::NG::Common versions from 2.0.7 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl… |
-| 2026-12-23 20:19:38 | [CVE-2026-156974](https://nvd.nist.gov/vuln/detail/CVE-2026-156974) |  |  | Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl… |
-| 2026-12-23 20:19:38 | [CVE-2026-156975](https://nvd.nist.gov/vuln/detail/CVE-2026-156975) |  |  | Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl… |
-| 2026-12-23 20:19:38 | [CVE-2026-156976](https://nvd.nist.gov/vuln/detail/CVE-2026-156976) |  |  | Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl… |
-| 2026-12-23 20:19:38 | [CVE-2026-156977](https://nvd.nist.gov/vuln/detail/CVE-2026-156977) |  |  | Lemonldap::NG::Portal versions from 2.0.4 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl… |
-| 2026-12-23 20:19:38 | [CVE-2026-156978](https://nvd.nist.gov/vuln/detail/CVE-2026-156978) |  |  | Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Per… |
-| 2026-12-23 20:19:38 | [CVE-2026-156979](https://nvd.nist.gov/vuln/detail/CVE-2026-156979) |  |  | Lemonldap::NG::Handler versions from 2.0.4 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Per… |
-| 2026-12-23 20:19:38 | [CVE-2026-156980](https://nvd.nist.gov/vuln/detail/CVE-2026-156980) |  |  | Lemonldap::NG::Manager versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Per… |
-| 2026-12-23 20:19:38 | [CVE-2026-156981](https://nvd.nist.gov/vuln/detail/CVE-2026-156981) |  |  | Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Per… |
-| 2026-12-23 20:19:39 | [CVE-2026-157200](https://nvd.nist.gov/vuln/detail/CVE-2026-157200) | High | 8.7 | In the N-able MailAssure ProSpamFilter add-on for cPanel from v3.0.1797600620 and before v3.0.1798026582, the setuid-ro… |
-| 2026-12-23 20:19:39 | [CVE-2026-157201](https://nvd.nist.gov/vuln/detail/CVE-2026-157201) | High | 8.7 | In the N-able MailAssure ProSpamFilter add-on for DirectAdmin from 4.0.1797661647 and before 4.0.1798041393, the setuid… |
-| 2026-12-23 20:19:39 | [CVE-2026-158426](https://nvd.nist.gov/vuln/detail/CVE-2026-158426) |  |  | Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename… |
-| 2026-12-23 20:19:39 | [CVE-2026-158555](https://nvd.nist.gov/vuln/detail/CVE-2026-158555) | Medium | 5.3 | A vulnerability was identified in elunez eladmin up to 2.9. The affected element is the function Update of the file Dep… |
-| 2026-12-23 20:19:39 | [CVE-2026-158559](https://nvd.nist.gov/vuln/detail/CVE-2026-158559) | Low | 2.1 | A vulnerability has been found in DefaultFuction Sales-and-Inventory-System up to 999bfdb3e1fec809e2db9d511cad13183ce04… |
-| 2026-12-23 20:19:40 | [CVE-2026-158560](https://nvd.nist.gov/vuln/detail/CVE-2026-158560) | Medium | 6.9 | A vulnerability was found in Infisical up to 0.161.0. This affects the function oauth2Login of the file backend/src/ser… |
-| 2026-12-23 20:19:40 | [CVE-2026-158635](https://nvd.nist.gov/vuln/detail/CVE-2026-158635) | Low | 2.1 | A weakness has been identified in Windmill up to 1.887.0. This affects the function authorizeToken of the file frontend… |
-| 2026-12-23 20:19:40 | [CVE-2026-159017](https://nvd.nist.gov/vuln/detail/CVE-2026-159017) | High | 7.1 | A missing authorization check in the MongoDB MCP Server HTTP transport lets one user read data that another user export… |
-| 2026-12-23 20:19:41 | [CVE-2026-17127](https://nvd.nist.gov/vuln/detail/CVE-2026-17127) | High | 8.5 | IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated attacker to obtain sensitive information f… |
-| 2026-12-23 20:19:41 | [CVE-2026-17224](https://nvd.nist.gov/vuln/detail/CVE-2026-17224) | Medium | 5.0 | IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated attacker to obtain sensitive information d… |
-| 2026-12-23 20:19:41 | [CVE-2026-17364](https://nvd.nist.gov/vuln/detail/CVE-2026-17364) | Medium | 4.6 | IBM API Connect 12.1.0.0 through 12.1.1.4 V12 OnPrem could allow a remote authenticated attacker to obtain sensitive in… |
-| 2026-12-23 20:19:41 | [CVE-2026-48730](https://nvd.nist.gov/vuln/detail/CVE-2026-48730) | High | 7.3 | The GLPI Inventory Plugin handles network discovery, inventory, software deployment, and data collection for GLPI agent… |
-| 2026-12-23 20:19:41 | [CVE-2026-4941](https://nvd.nist.gov/vuln/detail/CVE-2026-4941) | Medium | 5.4 | IBM Concert 1.0 through 3.0.0 is vulnerable to server-side request forgery (SSRF). This may allow an authenticated atta… |
-| 2026-12-23 20:19:42 | [CVE-2026-50531](https://nvd.nist.gov/vuln/detail/CVE-2026-50531) | High | 7.7 | Escalade GLPI plugin is a ticket escalation process helper for GLPI. In versions prior to 2.9.19 and 2.10.0 through 2.1… |
-| 2026-12-23 20:19:42 | [CVE-2026-50535](https://nvd.nist.gov/vuln/detail/CVE-2026-50535) | High | 7.3 | The Order GLPI plugin allows users to manage order management within GLPI. In version 2.12.7 and prior, the GLPI Orders… |
-| 2026-12-23 20:19:42 | [CVE-2026-6054](https://nvd.nist.gov/vuln/detail/CVE-2026-6054) | High | 7.5 | IBM Concert 1.0 through 3.0.0 constructs all or part of a code segment using externally-influenced input from an upstre… |
+| 2026-12-23 21:18:35 | [CVE-2026-102836](https://nvd.nist.gov/vuln/detail/CVE-2026-102836) | Medium | 5.9 | Pheditor is a single-file editor and file manager written in PHP. In versions 2.0.8 and earlier, Pheditor's file manage… |
+| 2026-12-23 21:18:36 | [CVE-2026-102838](https://nvd.nist.gov/vuln/detail/CVE-2026-102838) | High | 7.1 | mediasoup is a WebRTC video conferencing system. In the npm package mediasoup before 3.23.0, the Rust crate mediasoup b… |
+| 2026-12-23 21:18:36 | [CVE-2026-102839](https://nvd.nist.gov/vuln/detail/CVE-2026-102839) | High | 8.3 | vutuv is a social network featuring profiles of individuals and organizations. In versions before 7.141.2, when link sc… |
+| 2026-12-23 21:18:36 | [CVE-2026-107344](https://nvd.nist.gov/vuln/detail/CVE-2026-107344) | High | 7.5 | IBM Power Systems Firmware FW1120.00 through FW1120.02, and FW1110.00 through FW1110.32 is affected by a vulnerability… |
+| 2026-12-23 21:18:36 | [CVE-2026-107367](https://nvd.nist.gov/vuln/detail/CVE-2026-107367) |  |  | An authenticated attacker can cause excessive memory allocation via Openwire compressed message body encodings that whe… |
+| 2026-12-23 21:18:36 | [CVE-2026-107673](https://nvd.nist.gov/vuln/detail/CVE-2026-107673) | Medium | 6.8 | IBM Power Systems Firmware FW1120.00 through FW1120.02, FW1110.00 through FW1110.32, FW1060.00 through FW1060.82, and F… |
+| 2026-12-23 21:18:37 | [CVE-2026-110722](https://nvd.nist.gov/vuln/detail/CVE-2026-110722) |  |  | When an unauthenticated attacker sends an MQTT CONNECT packet with a known subscriber's client ID and fails authenticat… |
+| 2026-12-23 21:18:37 | [CVE-2026-111599](https://nvd.nist.gov/vuln/detail/CVE-2026-111599) |  |  | A low-privilege, authenticated client can escalate their privileges by using the Core protocol to capture cluster admin… |
+| 2026-12-23 21:18:37 | [CVE-2026-115500](https://nvd.nist.gov/vuln/detail/CVE-2026-115500) |  |  | Improper restriction of XML external entity reference in XPATH selectors allows SSRF and local file disclosure. This is… |
+| 2026-12-23 21:18:37 | [CVE-2026-118033](https://nvd.nist.gov/vuln/detail/CVE-2026-118033) |  |  | An unauthenticated MQTT client can cause the broker to buffer up to 256 MB of heap per connection before authentication… |
+| 2026-12-23 21:18:37 | [CVE-2026-118361](https://nvd.nist.gov/vuln/detail/CVE-2026-118361) | High | 8.0 | IBM Power Systems Firemware FW1120.00 through FW1120.02, FW1110.00 through FW1110.32, and FW1060.00 through FW1060.82 i… |
+| 2026-12-23 21:18:37 | [CVE-2026-119698](https://nvd.nist.gov/vuln/detail/CVE-2026-119698) |  |  | The broker does not redact password field values when returning the results of the following management operations: get… |
+| 2026-12-23 21:18:37 | [CVE-2026-119815](https://nvd.nist.gov/vuln/detail/CVE-2026-119815) |  |  | An authenticated user with no management permissions can create and invoke a javax.management.loading.MLet MBean via a… |
+| 2026-12-23 21:18:38 | [CVE-2026-120748](https://nvd.nist.gov/vuln/detail/CVE-2026-120748) |  |  | The broker decodes TypedProperties and Core SessionContinuationMessage packet fields using attacker-controlled length a… |
+| 2026-12-23 21:18:38 | [CVE-2026-120750](https://nvd.nist.gov/vuln/detail/CVE-2026-120750) |  |  | An authenticated client with no permissions on a target address can cause catastrophic backtracking in the address/secu… |
+| 2026-12-23 21:18:38 | [CVE-2026-120751](https://nvd.nist.gov/vuln/detail/CVE-2026-120751) |  |  | A race between an authorization check and a concurrent security-settings change can leave a revoked permission cached a… |
+| 2026-12-23 21:18:38 | [CVE-2026-120760](https://nvd.nist.gov/vuln/detail/CVE-2026-120760) | High | 8.5 | An integer overflow in the virtual dataset (VDS) layout decoder of HDF5 1.10.0 through 2.3.0 lets an attacker cause a h… |
+| 2026-12-23 21:18:38 | [CVE-2026-125305](https://nvd.nist.gov/vuln/detail/CVE-2026-125305) |  |  | An authenticated client with permission to send a message via any supported protocol to an address consumed by an MQTT… |
+| 2026-12-23 21:18:38 | [CVE-2026-126038](https://nvd.nist.gov/vuln/detail/CVE-2026-126038) |  |  | An unauthenticated client that sends only the beginning of an HTTP request can hold the connection open indefinitely, b… |
+| 2026-12-23 21:18:39 | [CVE-2026-127068](https://nvd.nist.gov/vuln/detail/CVE-2026-127068) | High | 8.5 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to bypass security restric… |
+| 2026-12-23 21:18:39 | [CVE-2026-128883](https://nvd.nist.gov/vuln/detail/CVE-2026-128883) | High | 8.1 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive inform… |
+| 2026-12-23 21:18:39 | [CVE-2026-130564](https://nvd.nist.gov/vuln/detail/CVE-2026-130564) | High | 7.4 | IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote attacker to take over an existing user account du… |
+| 2026-12-23 21:18:40 | [CVE-2026-146708](https://nvd.nist.gov/vuln/detail/CVE-2026-146708) | Medium | 6.9 | Function Call with Incorrectly Specified Arguments in DPExhaustiveReportHistogram (formerly DPClosedDomainHistogram) in… |
+| 2026-12-23 21:18:40 | [CVE-2026-146782](https://nvd.nist.gov/vuln/detail/CVE-2026-146782) |  |  | Improper neutralization of CRLF sequences ('CRLF injection') vulnerability in Apache Beam Java SDK ElasticsearchIO (org… |
+| 2026-12-23 21:18:40 | [CVE-2026-155831](https://nvd.nist.gov/vuln/detail/CVE-2026-155831) | High | 8.3 | WebP Convert prior to 2.10.3 contains an improper certificate validation vulnerability in the Wpc and Ewww converters,… |
+| 2026-12-23 21:18:40 | [CVE-2026-155832](https://nvd.nist.gov/vuln/detail/CVE-2026-155832) | Critical | 9.3 | NocoBase @nocobase/plugin-block-template from 1.7.0 prior to 2.2.59 contains a privilege escalation vulnerability in th… |
+| 2026-12-23 21:18:41 | [CVE-2026-155833](https://nvd.nist.gov/vuln/detail/CVE-2026-155833) | High | 8.6 | NocoBase @nocobase/plugin-collection-fdw 2.0.3 through 2.2.64 contains a code execution vulnerability in the databaseSe… |
+| 2026-12-23 21:18:41 | [CVE-2026-156869](https://nvd.nist.gov/vuln/detail/CVE-2026-156869) | High | 8.4 | Chainguard melange through version 0.59.0 allows an attacker to execute arbitrary commands on the host when a user or a… |
+| 2026-12-23 21:18:41 | [CVE-2026-156983](https://nvd.nist.gov/vuln/detail/CVE-2026-156983) |  |  | Lemonldap::NG::Common versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl… |
+| 2026-12-23 21:18:41 | [CVE-2026-158188](https://nvd.nist.gov/vuln/detail/CVE-2026-158188) | High | 7.6 | Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic,… |
+| 2026-12-23 21:18:42 | [CVE-2026-158226](https://nvd.nist.gov/vuln/detail/CVE-2026-158226) | High | 8.6 | Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement p… |
+| 2026-12-23 21:18:42 | [CVE-2026-158227](https://nvd.nist.gov/vuln/detail/CVE-2026-158227) | High | 7.6 | Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent Mesh (github.com/google/agentmesh) versio… |
+| 2026-12-23 21:18:42 | [CVE-2026-158228](https://nvd.nist.gov/vuln/detail/CVE-2026-158228) | High | 7.1 | Missing Authentication for Critical Function and Insufficiently Protected Credentials in the agentmesh-node sidecar in… |
+| 2026-12-23 21:18:42 | [CVE-2026-158229](https://nvd.nist.gov/vuln/detail/CVE-2026-158229) | High | 8.6 | Incorrect Authorization in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAudience in inter… |
+| 2026-12-23 21:18:42 | [CVE-2026-158230](https://nvd.nist.gov/vuln/detail/CVE-2026-158230) | High | 7.6 | Not Failing Securely ('Failing Open') in the control plane POST /sts/token handler (HandleSTSToken and resolveEgressAud… |
+| 2026-12-23 21:18:42 | [CVE-2026-158231](https://nvd.nist.gov/vuln/detail/CVE-2026-158231) | High | 7.5 | In libjxl versions 0.7.0 through 0.12.0 (fixed in 0.13.0), per-frame and per-decode output buffers, callbacks, and JPEG… |
+| 2026-12-23 21:18:42 | [CVE-2026-158636](https://nvd.nist.gov/vuln/detail/CVE-2026-158636) | Medium | 5.5 | A security vulnerability has been detected in whcmark laravel-angular-cms up to f19d4c3732c4557c84400ef4b5ec6ed17435926… |
+| 2026-12-23 21:18:43 | [CVE-2026-158637](https://nvd.nist.gov/vuln/detail/CVE-2026-158637) | Low | 2.0 | A vulnerability was detected in Xorux LPAR2RRD up to 8.07. This issue affects some unknown processing of the file /lpar… |
+| 2026-12-23 21:18:43 | [CVE-2026-158638](https://nvd.nist.gov/vuln/detail/CVE-2026-158638) | Low | 2.1 | A flaw has been found in agno-agi agno up to 3.3.5. Impacted is the function Toolkit.register of the file libs/agno/agn… |
+| 2026-12-23 21:18:43 | [CVE-2026-159030](https://nvd.nist.gov/vuln/detail/CVE-2026-159030) | Medium | 6.9 | An integer overflow in H5P__dcrt_layout_dec() in src/H5Pdcpl.c in HDF5 1.10.0 through 2.3.0 lets an attacker cause a he… |
+| 2026-12-23 21:18:43 | [CVE-2026-159040](https://nvd.nist.gov/vuln/detail/CVE-2026-159040) | Medium | 6.8 | A divide-by-zero and integer underflow in the H5B2__hdr_init() function in src/H5B2hdr.c in HDF5 through 2.3.0 allows a… |
+| 2026-12-23 21:18:44 | [CVE-2026-159041](https://nvd.nist.gov/vuln/detail/CVE-2026-159041) | High | 8.5 | An out-of-bounds read and write in the version 2 B-tree node cache callbacks H5B2__cache_leaf_verify_chksum(), H5B2__ca… |
+| 2026-12-23 21:18:44 | [CVE-2026-159042](https://nvd.nist.gov/vuln/detail/CVE-2026-159042) | High | 8.5 | A heap buffer overflow in H5G__dense_build_table() in src/H5Gdense.c and H5A__dense_build_table() in src/H5Aint.c in HD… |
+| 2026-12-23 21:18:44 | [CVE-2026-159043](https://nvd.nist.gov/vuln/detail/CVE-2026-159043) | Medium | 6.7 | H5HG__cache_heap_deserialize (src/H5HGcache.c) in the HDF5 library through 2.3.0 has a loop whose exit condition can be… |
+| 2026-12-23 21:18:44 | [CVE-2026-159044](https://nvd.nist.gov/vuln/detail/CVE-2026-159044) | Medium | 6.8 | The HDF5 library through 2.3.0 has several metadata-cache deserialization callbacks that decode file-supplied counts, s… |
+| 2026-12-23 21:18:44 | [CVE-2026-159080](https://nvd.nist.gov/vuln/detail/CVE-2026-159080) | Medium | 4.8 | In Mongoose before 9.13.5, own __proto__ keys in query and aggregate options inject inherited options. This can bypass… |
+| 2026-12-23 21:18:44 | [CVE-2026-46422](https://nvd.nist.gov/vuln/detail/CVE-2026-46422) | High | 7.3 | Formcreator is a GLPI plugin that facilitates creation of custom forms and tickets. In versions 2.9.0 up to but not inc… |
+| 2026-12-23 21:18:45 | [CVE-2026-61796](https://nvd.nist.gov/vuln/detail/CVE-2026-61796) | High | 7.3 | In versions 1.5.0 through 1.5.2, the GLPI Oauthimap plugin renders a stored OAuth authorization email field without HTM… |
+| 2026-12-23 21:18:45 | [CVE-2026-80100](https://nvd.nist.gov/vuln/detail/CVE-2026-80100) | Medium | 6.4 | IBM Power Systems Firmware FW1120.00 through FW1120.02, FW1110.00 through FW1110.32, FW1060.00 through FW1060.82, and F… |
+| 2026-12-23 21:18:46 | [CVE-2026-80111](https://nvd.nist.gov/vuln/detail/CVE-2026-80111) | Medium | 4.2 | IBM Power Systems Firmware FW1120.00 through FW1120.02, FW1110.00 through FW1110.32, FW1060.00 through FW1060.82, and F… |
+| 2026-12-23 21:18:46 | [CVE-2026-93392](https://nvd.nist.gov/vuln/detail/CVE-2026-93392) |  |  | An unauthenticated attacker can cause excessive memory allocation via excessive Openwire frame size encodings prior to… |
+| 2026-12-23 21:18:46 | [CVE-2026-96397](https://nvd.nist.gov/vuln/detail/CVE-2026-96397) |  |  | Artemis embeds an unescaped, attacker-controlled MQTT client ID into an internal filter selector allowing a low-privile… |
+| 2026-12-23 21:18:46 | [CVE-2026-96811](https://nvd.nist.gov/vuln/detail/CVE-2026-96811) |  |  | An authenticated MQTT client lacking CONSUME permission can delete another client's existing subscription queue, and al… |
+| 2026-12-23 21:18:46 | [CVE-2026-97153](https://nvd.nist.gov/vuln/detail/CVE-2026-97153) |  |  | The STOMP frame decoder is subject to denial-of-service attacks from an unauthenticated remote attacker. Attacks can ta… |
+| 2026-12-23 21:18:46 | [CVE-2026-97684](https://nvd.nist.gov/vuln/detail/CVE-2026-97684) |  |  | When a broker has automatic address creation enabled (the default) it is supposed to require the createAddress permissi… |
 
 ## Data source
 
