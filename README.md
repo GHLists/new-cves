@@ -9,40 +9,37 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 18:20 UTC
+## Latest list — 2026-12-23 19:18 UTC
 
-New CVEs published between 2026-12-23 17:18 UTC and 2026-12-23 18:20 UTC.
+New CVEs published between 2026-12-23 18:20 UTC and 2026-12-23 19:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-23T18-20-36-496715Z.csv)
+[Full CSV](data/new-cves-2026-12-23T19-18-46-690362Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-23 18:19:14 | [CVE-2026-102614](https://nvd.nist.gov/vuln/detail/CVE-2026-102614) | High | 8.4 | Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, Tcprew… |
-| 2026-12-23 18:19:15 | [CVE-2026-102749](https://nvd.nist.gov/vuln/detail/CVE-2026-102749) | High | 8.4 | Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, the ip… |
-| 2026-12-23 18:19:15 | [CVE-2026-102753](https://nvd.nist.gov/vuln/detail/CVE-2026-102753) | Medium | 4.6 | Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version 4.6.0-beta1, Tcprep… |
-| 2026-12-23 18:19:19 | [CVE-2026-153826](https://nvd.nist.gov/vuln/detail/CVE-2026-153826) |  |  | apiDoc through version 1.2.0 loads its configuration file with an unguarded require(), so a config path an attacker con… |
-| 2026-12-23 18:19:21 | [CVE-2026-156610](https://nvd.nist.gov/vuln/detail/CVE-2026-156610) | High | 7.1 | SolDevelo Worklogs 1.6.9-jira11 for Jira Data Center allows an authenticated user to request worklogs by issue ID throu… |
-| 2026-12-23 18:19:24 | [CVE-2026-158545](https://nvd.nist.gov/vuln/detail/CVE-2026-158545) | High | 8.6 | A vulnerability was identified in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. This affects the function parse_upgserv… |
-| 2026-12-23 18:19:24 | [CVE-2026-158548](https://nvd.nist.gov/vuln/detail/CVE-2026-158548) | Low | 2.1 | A weakness has been identified in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b74f. Affecte… |
-| 2026-12-23 18:19:24 | [CVE-2026-158549](https://nvd.nist.gov/vuln/detail/CVE-2026-158549) | Low | 2.1 | A security vulnerability has been detected in Hippyll StaffManagementSystem up to e86f42664ccfff9bcc515503ae68de28d811b… |
-| 2026-12-23 18:19:25 | [CVE-2026-158550](https://nvd.nist.gov/vuln/detail/CVE-2026-158550) | Medium | 5.5 | A vulnerability was detected in Renan Bastos image-to-base64 up to 2.2.0. Affected by this issue is the function imageT… |
-| 2026-12-23 18:19:25 | [CVE-2026-158641](https://nvd.nist.gov/vuln/detail/CVE-2026-158641) | High | 7.8 | A flaw was found in insights-core due to an incomplete fix for CVE-2026-85041. The validation of executable paths deriv… |
-| 2026-12-23 18:19:25 | [CVE-2026-158981](https://nvd.nist.gov/vuln/detail/CVE-2026-158981) | High | 7.1 | Apollo apollo-portal 3.0.0 through 3.1.0 contains an incorrect authorization vulnerability in UserTokenPermissionValida… |
-| 2026-12-23 18:19:25 | [CVE-2026-158982](https://nvd.nist.gov/vuln/detail/CVE-2026-158982) | Medium | 6.0 | django-allauth 65.10.0 before 65.23.3 contains an insufficient session expiration vulnerability in the OpenID Connect i… |
-| 2026-12-23 18:19:25 | [CVE-2026-158983](https://nvd.nist.gov/vuln/detail/CVE-2026-158983) | High | 8.7 | Webmin through 2.680 contains an incorrect authorization vulnerability in miniserv that allows local Unix users without… |
-| 2026-12-23 18:19:26 | [CVE-2026-158984](https://nvd.nist.gov/vuln/detail/CVE-2026-158984) | Medium | 6.9 | ntfy 2.20.0 before 2.35.0 contains an authorization bypass vulnerability in the Matrix push gateway that allows unauthe… |
-| 2026-12-23 18:19:26 | [CVE-2026-158985](https://nvd.nist.gov/vuln/detail/CVE-2026-158985) | High | 8.8 | AnQiCMS 3.5.2 before 3.8.1 contains a weak password recovery vulnerability in ApiResetUserPassword that allows unauthen… |
-| 2026-12-23 18:19:26 | [CVE-2026-158986](https://nvd.nist.gov/vuln/detail/CVE-2026-158986) | Critical | 9.1 | goshs 2.0.0 before 2.1.9 contains an authentication bypass vulnerability that allows unauthenticated attackers to log i… |
-| 2026-12-23 18:19:26 | [CVE-2026-158987](https://nvd.nist.gov/vuln/detail/CVE-2026-158987) | Critical | 9.3 | goshs 2.0.0 before 2.1.9 contains a missing authentication vulnerability in the Check() startup guard that allows unaut… |
-| 2026-12-23 18:19:26 | [CVE-2026-158988](https://nvd.nist.gov/vuln/detail/CVE-2026-158988) | Medium | 5.3 | Wiki.js 3.0.0 before 3.7.0 contains an incorrect authorization vulnerability in the GET /_api/sites/:siteId/watching ro… |
-| 2026-12-23 18:19:27 | [CVE-2026-158989](https://nvd.nist.gov/vuln/detail/CVE-2026-158989) | Medium | 6.8 | GNU LibreDWG 0.12 before 0.15 contains a heap use-after-free vulnerability in dwg_add_POLYLINE_2D, dwg_add_POLYLINE_3D,… |
-| 2026-12-23 18:19:27 | [CVE-2026-158990](https://nvd.nist.gov/vuln/detail/CVE-2026-158990) | Medium | 5.3 | Forgejo before 15.0.14, 16.0.0 through 16.0.7, and 17.0.0 before 17.0.4 contains an incorrect authorization vulnerabili… |
-| 2026-12-23 18:19:27 | [CVE-2026-158991](https://nvd.nist.gov/vuln/detail/CVE-2026-158991) | High | 8.3 | PriceBuddy 1.0.50 before 1.1.2 contains a server-side request forgery vulnerability in POST /api/meta-extraction that a… |
-| 2026-12-23 18:19:27 | [CVE-2026-158992](https://nvd.nist.gov/vuln/detail/CVE-2026-158992) | Medium | 6.8 | KMC through 3.2.4 contains a heap buffer overflow vulnerability in CKMCFile::ReadParamsFrom_prefix_file_buf() in kmc_ap… |
-| 2026-12-23 18:19:27 | [CVE-2026-158993](https://nvd.nist.gov/vuln/detail/CVE-2026-158993) | Medium | 6.8 | KMC through 3.2.4 contains an out-of-bounds write vulnerability in CFastqReader::PreparePartForSplitter() in kmc_core/f… |
-| 2026-12-23 18:19:28 | [CVE-2026-158994](https://nvd.nist.gov/vuln/detail/CVE-2026-158994) | Medium | 5.2 | U-Boot 2021.01-rc1 through 2027.01-rc5 contains a heap-based buffer overflow in get_path_in_subvol() and list_one_subvo… |
-| 2026-12-23 18:19:28 | [CVE-2026-158995](https://nvd.nist.gov/vuln/detail/CVE-2026-158995) | Medium | 5.2 | U-Boot through 2027.01-rc5 contains a heap-based buffer overflow in cramfs_uncompress_block() that allows attackers to… |
-| 2026-12-23 18:19:28 | [CVE-2026-158996](https://nvd.nist.gov/vuln/detail/CVE-2026-158996) | Medium | 5.2 | U-Boot 2020.10 through 2027.01-rc5 contains an invalid pointer free vulnerability in sqfs_clean_base_path() in fs/squas… |
+| 2026-12-23 19:18:05 | [CVE-2026-128861](https://nvd.nist.gov/vuln/detail/CVE-2026-128861) | Medium | 6.7 | A flaw was found in spice. A malicious guest using the QXL display path can submit a drawable with self_bitmap=1 and an… |
+| 2026-12-23 19:18:05 | [CVE-2026-129497](https://nvd.nist.gov/vuln/detail/CVE-2026-129497) |  |  | Lemonldap::NG::Portal versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl… |
+| 2026-12-23 19:18:07 | [CVE-2026-153512](https://nvd.nist.gov/vuln/detail/CVE-2026-153512) | Medium | 6.1 | A Cross-Site Scripting (XSS) vulnerability has been discovered in Redactror JS 4 and prior versions in the WYSIWYG edit… |
+| 2026-12-23 19:18:07 | [CVE-2026-153513](https://nvd.nist.gov/vuln/detail/CVE-2026-153513) |  |  | Rejected reason: DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: none. Reason: This candidate was withdrawn by its CNA. F… |
+| 2026-12-23 19:18:08 | [CVE-2026-154440](https://nvd.nist.gov/vuln/detail/CVE-2026-154440) |  |  | Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-149417. Reason: This candidate is… |
+| 2026-12-23 19:18:08 | [CVE-2026-154794](https://nvd.nist.gov/vuln/detail/CVE-2026-154794) |  |  | Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-134794. Reason: This candidate is… |
+| 2026-12-23 19:18:09 | [CVE-2026-155258](https://nvd.nist.gov/vuln/detail/CVE-2026-155258) | High | 8.5 | Affected Tapo robot vacuums contain an OS command injection vulnerability in the voice package configuration functional… |
+| 2026-12-23 19:18:09 | [CVE-2026-155259](https://nvd.nist.gov/vuln/detail/CVE-2026-155259) | High | 7.1 | Affected Tapo robot vacuums contain a NULL pointer dereference vulnerability in request parameter processing. A special… |
+| 2026-12-23 19:18:09 | [CVE-2026-155260](https://nvd.nist.gov/vuln/detail/CVE-2026-155260) | High | 7.1 | Affected Tapo robot vacuums contain an uncontrolled resource consumption vulnerability in firmware upload functionality… |
+| 2026-12-23 19:18:09 | [CVE-2026-155327](https://nvd.nist.gov/vuln/detail/CVE-2026-155327) |  |  | Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-149495. Reason: This candidate is… |
+| 2026-12-23 19:18:10 | [CVE-2026-155818](https://nvd.nist.gov/vuln/detail/CVE-2026-155818) | Critical | 9.3 | Zbtlink WG3526 firmware 26.08.08 and Zbtlink Z8103AX firmware 26.08.06 contain an unauthenticated OS command injection… |
+| 2026-12-23 19:18:10 | [CVE-2026-155945](https://nvd.nist.gov/vuln/detail/CVE-2026-155945) | High | 7.1 | A flaw was found in the Cryostat Operator. When a Cryostat custom resource is reconciled, a tenant-supplied externalHos… |
+| 2026-12-23 19:18:12 | [CVE-2026-156982](https://nvd.nist.gov/vuln/detail/CVE-2026-156982) |  |  | Lemonldap::NG::Portal versions from 2.21.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow HTML injection in th… |
+| 2026-12-23 19:18:17 | [CVE-2026-158119](https://nvd.nist.gov/vuln/detail/CVE-2026-158119) | High | 8.4 | A code injection weakness in the query parsing of MongoDB Compass allows specially crafted query text to bypass input v… |
+| 2026-12-23 19:18:23 | [CVE-2026-158551](https://nvd.nist.gov/vuln/detail/CVE-2026-158551) | Medium | 5.5 | A flaw has been found in sentientwaffle feed-read up to 0.0.1. This affects the function FeedRead.get of the file index… |
+| 2026-12-23 19:18:24 | [CVE-2026-158552](https://nvd.nist.gov/vuln/detail/CVE-2026-158552) | Medium | 5.5 | A vulnerability has been found in Xorux LPAR2RRD up to 8.07. This vulnerability affects unknown code of the file /lpar2… |
+| 2026-12-23 19:18:24 | [CVE-2026-158553](https://nvd.nist.gov/vuln/detail/CVE-2026-158553) | High | 7.7 | A vulnerability was found in Open5GS 2.6.6/2.7.7/2.8.0. This issue affects the function ogs_pfcp_parse_msg of the file… |
+| 2026-12-23 19:18:24 | [CVE-2026-158554](https://nvd.nist.gov/vuln/detail/CVE-2026-158554) | Medium | 5.5 | A vulnerability was determined in code-projects Car Rental 1.0. Impacted is an unknown function of the file /includes/f… |
+| 2026-12-23 19:18:30 | [CVE-2026-159003](https://nvd.nist.gov/vuln/detail/CVE-2026-159003) | High | 8.7 | Uptime Kuma is an open source, self-hosted monitoring tool. In versions 1.0.6 through 2.5.7, the Apprise notification p… |
+| 2026-12-23 19:18:30 | [CVE-2026-50533](https://nvd.nist.gov/vuln/detail/CVE-2026-50533) | High | 7.3 | TreeView is a GLPI plugin that lets users browse their inventory through a tree view. In version 1.20.1, the GLPI Treev… |
+| 2026-12-23 19:18:30 | [CVE-2026-50537](https://nvd.nist.gov/vuln/detail/CVE-2026-50537) | High | 7.3 | Fields is a GLPI plugin that allows users to add custom fields on GLPI items forms. In versions 1.24.0 and earlier, the… |
+| 2026-12-23 19:18:30 | [CVE-2026-52728](https://nvd.nist.gov/vuln/detail/CVE-2026-52728) | High | 8.9 | GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.1… |
+| 2026-12-23 19:18:31 | [CVE-2026-81752](https://nvd.nist.gov/vuln/detail/CVE-2026-81752) | High | 7.1 | ZITADEL 4.0.0 prior to 4.23.0 contains an improper neutralization of wildcards vulnerability in the organization domain… |
 
 ## Data source
 
