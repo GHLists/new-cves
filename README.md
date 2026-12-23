@@ -9,49 +9,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 09:19 UTC
+## Latest list — 2026-12-23 10:18 UTC
 
-New CVEs published between 2026-12-23 08:18 UTC and 2026-12-23 09:19 UTC.
+New CVEs published between 2026-12-23 09:19 UTC and 2026-12-23 10:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-23T09-19-23-565642Z.csv)
+[Full CSV](data/new-cves-2026-12-23T10-18-50-820701Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-23 08:20:03 | [CVE-2026-134969](https://nvd.nist.gov/vuln/detail/CVE-2026-134969) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in E4J srl VikRestau… |
-| 2026-12-23 08:20:04 | [CVE-2026-138756](https://nvd.nist.gov/vuln/detail/CVE-2026-138756) | Medium | 5.9 | Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerabili… |
-| 2026-12-23 08:20:04 | [CVE-2026-138757](https://nvd.nist.gov/vuln/detail/CVE-2026-138757) | High | 7.5 | Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerabili… |
-| 2026-12-23 08:20:04 | [CVE-2026-138758](https://nvd.nist.gov/vuln/detail/CVE-2026-138758) | Medium | 5.9 | Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerabili… |
-| 2026-12-23 08:20:04 | [CVE-2026-138759](https://nvd.nist.gov/vuln/detail/CVE-2026-138759) | High | 7.5 | Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerabili… |
-| 2026-12-23 08:20:04 | [CVE-2026-138760](https://nvd.nist.gov/vuln/detail/CVE-2026-138760) | Medium | 5.9 | Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerabili… |
-| 2026-12-23 08:20:05 | [CVE-2026-138761](https://nvd.nist.gov/vuln/detail/CVE-2026-138761) | High | 7.5 | Dell iDRAC Service Module (iSM), versions prior to 6.2.0.0, contains an Integer Overflow to Buffer Overflow vulnerabili… |
-| 2026-12-23 08:20:05 | [CVE-2026-141079](https://nvd.nist.gov/vuln/detail/CVE-2026-141079) | Medium | 5.3 | Missing Authorization vulnerability in E4J srl VikRestaurants vikrestaurants allows Exploiting Incorrectly Configured A… |
-| 2026-12-23 08:20:05 | [CVE-2026-152409](https://nvd.nist.gov/vuln/detail/CVE-2026-152409) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in YITH YITH Infinit… |
-| 2026-12-23 08:20:06 | [CVE-2026-157119](https://nvd.nist.gov/vuln/detail/CVE-2026-157119) | Medium | 6.9 | EFence developed by Thinking Software Technology has a Sensitive Data Exposure vulnerability, allowing unauthenticated… |
-| 2026-12-23 08:20:06 | [CVE-2026-157120](https://nvd.nist.gov/vuln/detail/CVE-2026-157120) | High | 8.7 | EFence developed by Thinking Software Technology has a Missing Authentication vulnerability, allowing unauthenticated r… |
-| 2026-12-23 08:20:06 | [CVE-2026-157121](https://nvd.nist.gov/vuln/detail/CVE-2026-157121) | Critical | 9.3 | EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote att… |
-| 2026-12-23 08:20:06 | [CVE-2026-157122](https://nvd.nist.gov/vuln/detail/CVE-2026-157122) | Critical | 9.3 | EFence developed by Thinking Software Technology has a SQL Injection vulnerability, allowing unauthenticated remote att… |
-| 2026-12-23 08:20:06 | [CVE-2026-157123](https://nvd.nist.gov/vuln/detail/CVE-2026-157123) | Medium | 6.9 | EFence developed by Thinking Software Technology has a XML External Entity Reference vulnerability, allowing unauthenti… |
-| 2026-12-23 08:20:07 | [CVE-2026-157174](https://nvd.nist.gov/vuln/detail/CVE-2026-157174) | Medium | 4.3 | Missing Authorization vulnerability in Haptiq picu picu allows Exploiting Incorrectly Configured Access Control Securit… |
-| 2026-12-23 08:20:07 | [CVE-2026-158181](https://nvd.nist.gov/vuln/detail/CVE-2026-158181) | Low | 1.9 | A flaw has been found in Tencent ncnn 20261020. This affects the function Slice::load_param/Slice::forward of the file… |
-| 2026-12-23 08:20:07 | [CVE-2026-158182](https://nvd.nist.gov/vuln/detail/CVE-2026-158182) | Low | 1.9 | A vulnerability has been found in Tencent ncnn 20260526/20261020. This impacts the function GroupNorm::load_param/Group… |
-| 2026-12-23 08:20:07 | [CVE-2026-158183](https://nvd.nist.gov/vuln/detail/CVE-2026-158183) | Low | 2.1 | A vulnerability was determined in Tencent TNN up to 0.3.0. Affected by this vulnerability is the function tnn::ncnn::De… |
-| 2026-12-23 08:20:08 | [CVE-2026-158513](https://nvd.nist.gov/vuln/detail/CVE-2026-158513) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Mamunur Rashid Testimoni… |
-| 2026-12-23 08:20:08 | [CVE-2026-158515](https://nvd.nist.gov/vuln/detail/CVE-2026-158515) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Te… |
-| 2026-12-23 08:20:08 | [CVE-2026-158516](https://nvd.nist.gov/vuln/detail/CVE-2026-158516) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Te… |
-| 2026-12-23 08:20:08 | [CVE-2026-158517](https://nvd.nist.gov/vuln/detail/CVE-2026-158517) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Te… |
-| 2026-12-23 08:20:08 | [CVE-2026-158518](https://nvd.nist.gov/vuln/detail/CVE-2026-158518) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Mamunur Rashid Testimoni… |
-| 2026-12-23 08:20:08 | [CVE-2026-158520](https://nvd.nist.gov/vuln/detail/CVE-2026-158520) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Shahidul Islam Sky Addon… |
-| 2026-12-23 08:20:09 | [CVE-2026-158572](https://nvd.nist.gov/vuln/detail/CVE-2026-158572) | Medium | 5.9 | In HAProxy before 3.5.2, when an error is reported on a frontend QUIC connection that is still waiting in the accept qu… |
-| 2026-12-23 08:20:09 | [CVE-2026-158573](https://nvd.nist.gov/vuln/detail/CVE-2026-158573) | Medium | 5.9 | In HAProxy before 3.5.2, when the idle timeout of a QUIC connection expires while the multiplexer still holds the conne… |
-| 2026-12-23 08:20:09 | [CVE-2026-158614](https://nvd.nist.gov/vuln/detail/CVE-2026-158614) | Medium | 5.9 | In HAProxy before 3.5.2, a QUIC listener can record the version negotiated by the client before the Initial TLS context… |
-| 2026-12-23 09:18:07 | [CVE-2026-132852](https://nvd.nist.gov/vuln/detail/CVE-2026-132852) | High | 7.5 | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Yordam Bilişim Teknoloj… |
-| 2026-12-23 09:18:08 | [CVE-2026-133008](https://nvd.nist.gov/vuln/detail/CVE-2026-133008) | Critical | 9.8 | Unrestricted upload of file with dangerous type vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. Sa… |
-| 2026-12-23 09:18:08 | [CVE-2026-133614](https://nvd.nist.gov/vuln/detail/CVE-2026-133614) | High | 8.2 | Missing authentication for critical function vulnerability in Yordam Bilişim Teknoloji Dan. Eğit. Ve Elekt. Sist. San.… |
-| 2026-12-23 09:18:09 | [CVE-2026-150881](https://nvd.nist.gov/vuln/detail/CVE-2026-150881) | Medium | 5.4 | Missing Authorization vulnerability in Datasolution AcyMailing SMTP Newsletter acymailing allows Exploiting Incorrectly… |
-| 2026-12-23 09:18:09 | [CVE-2026-156462](https://nvd.nist.gov/vuln/detail/CVE-2026-156462) | High | 8.6 | Missing Authentication for Critical Function vulnerability in Apache APISIX Ingress Controller. Any workload that can r… |
-| 2026-12-23 09:18:09 | [CVE-2026-156463](https://nvd.nist.gov/vuln/detail/CVE-2026-156463) | High | 8.5 | Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection') vulnerability in Apa… |
-| 2026-12-23 09:18:09 | [CVE-2026-158644](https://nvd.nist.gov/vuln/detail/CVE-2026-158644) | High | 7.5 | Crypto++ through 8.9.0 does not check that the x coordinate of a compressed point decoded by EC2N::DecodePoint (ec2n.cp… |
-| 2026-12-23 09:18:10 | [CVE-2026-8150](https://nvd.nist.gov/vuln/detail/CVE-2026-8150) | Medium | 5.3 | The Razorpay for WooCommerce plugin for WordPress is vulnerable to Improper Input Validation leading to financial fraud… |
+| 2026-12-23 10:18:28 | [CVE-2026-126058](https://nvd.nist.gov/vuln/detail/CVE-2026-126058) | High | 8.3 | A Missing Authorization vulnerability in Google Cloud Managed Service for Apache Spark prior to 2026-10-24 on Google Cl… |
+| 2026-12-23 10:18:31 | [CVE-2026-152524](https://nvd.nist.gov/vuln/detail/CVE-2026-152524) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ThemeGrill Magazi… |
+| 2026-12-23 10:18:31 | [CVE-2026-152526](https://nvd.nist.gov/vuln/detail/CVE-2026-152526) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in ThemeGrill Magazine Bloc… |
+| 2026-12-23 10:18:31 | [CVE-2026-152572](https://nvd.nist.gov/vuln/detail/CVE-2026-152572) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in IdeaBox Creations… |
+| 2026-12-23 10:18:32 | [CVE-2026-152579](https://nvd.nist.gov/vuln/detail/CVE-2026-152579) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Wp Directory Kit… |
+| 2026-12-23 10:18:32 | [CVE-2026-156999](https://nvd.nist.gov/vuln/detail/CVE-2026-156999) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP Travel Engine WP Trav… |
+| 2026-12-23 10:18:32 | [CVE-2026-157003](https://nvd.nist.gov/vuln/detail/CVE-2026-157003) | Medium | 5.3 | Insertion of Sensitive Information Into Sent Data vulnerability in jazzs3quence Book Review Library book-review-library… |
+| 2026-12-23 10:18:32 | [CVE-2026-157154](https://nvd.nist.gov/vuln/detail/CVE-2026-157154) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Patrick Posner Simply St… |
+| 2026-12-23 10:18:33 | [CVE-2026-157185](https://nvd.nist.gov/vuln/detail/CVE-2026-157185) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPFunnels Team WP… |
+| 2026-12-23 10:18:33 | [CVE-2026-157193](https://nvd.nist.gov/vuln/detail/CVE-2026-157193) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Untapwp Vidplex v… |
+| 2026-12-23 10:18:33 | [CVE-2026-157198](https://nvd.nist.gov/vuln/detail/CVE-2026-157198) | Medium | 5.3 | Missing Authorization vulnerability in WP Desk Autopay dla WooCommerce pay-wp allows Exploiting Incorrectly Configured… |
+| 2026-12-23 10:18:33 | [CVE-2026-157697](https://nvd.nist.gov/vuln/detail/CVE-2026-157697) |  |  | In the Linux kernel, the following vulnerability has been resolved: ovl: check ownership before changing system.* xattr… |
+| 2026-12-23 10:18:34 | [CVE-2026-158656](https://nvd.nist.gov/vuln/detail/CVE-2026-158656) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in FunnelKit Funnel Builder… |
+| 2026-12-23 10:18:35 | [CVE-2026-158657](https://nvd.nist.gov/vuln/detail/CVE-2026-158657) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in HivePress HivePre… |
+| 2026-12-23 10:18:35 | [CVE-2026-158658](https://nvd.nist.gov/vuln/detail/CVE-2026-158658) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Mamunur Rashid Team tlp-… |
+| 2026-12-23 10:18:36 | [CVE-2026-158659](https://nvd.nist.gov/vuln/detail/CVE-2026-158659) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Mamunur Rashid Testimoni… |
+| 2026-12-23 10:18:36 | [CVE-2026-158661](https://nvd.nist.gov/vuln/detail/CVE-2026-158661) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in HivePress HivePre… |
+| 2026-12-23 10:18:36 | [CVE-2026-158666](https://nvd.nist.gov/vuln/detail/CVE-2026-158666) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cool Plugins Cool Timeli… |
+| 2026-12-23 10:18:36 | [CVE-2026-158670](https://nvd.nist.gov/vuln/detail/CVE-2026-158670) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic BEAF bea… |
 
 ## Data source
 
