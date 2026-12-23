@@ -9,17 +9,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 02:20 UTC
+## Latest list — 2026-12-23 03:23 UTC
 
-New CVEs published between 2026-12-23 01:19 UTC and 2026-12-23 02:20 UTC.
+New CVEs published between 2026-12-23 02:20 UTC and 2026-12-23 03:23 UTC.
 
-[Full CSV](data/new-cves-2026-12-23T02-20-51-728473Z.csv)
+[Full CSV](data/new-cves-2026-12-23T03-23-27-32561Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-23 02:19:13 | [CVE-2026-137310](https://nvd.nist.gov/vuln/detail/CVE-2026-137310) | Medium | 4.3 | The Quiz and Survey Master (QSM) – Quiz Maker & Survey Maker plugin for WordPress is vulnerable to unauthorized access… |
-| 2026-12-23 02:19:13 | [CVE-2026-153412](https://nvd.nist.gov/vuln/detail/CVE-2026-153412) | High | 8.7 | Use of hard-coded cryptographic key in ASUS ProArt PA32UCX allows remote users to obtain an HDCP 2.x receiver private k… |
-| 2026-12-23 02:19:14 | [CVE-2026-158087](https://nvd.nist.gov/vuln/detail/CVE-2026-158087) | Low | 2.1 | A vulnerability has been found in NASA CryptoLib up to 1.5.2. This issue affects the function sa_create of the file src… |
+| 2026-12-23 03:18:18 | [CVE-2026-118520](https://nvd.nist.gov/vuln/detail/CVE-2026-118520) | High | 8.8 | The Bookster – Appointment Booking Management System plugin for WordPress is vulnerable to Remote Code Execution in all… |
+| 2026-12-23 03:18:18 | [CVE-2026-120682](https://nvd.nist.gov/vuln/detail/CVE-2026-120682) | Medium | 5.4 | The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'co… |
+| 2026-12-23 03:18:18 | [CVE-2026-126702](https://nvd.nist.gov/vuln/detail/CVE-2026-126702) | High | 7.2 | The Advanced Spoiler plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment (shortcode `sho… |
+| 2026-12-23 03:18:18 | [CVE-2026-135634](https://nvd.nist.gov/vuln/detail/CVE-2026-135634) | Medium | 6.4 | The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'am… |
+| 2026-12-23 03:18:19 | [CVE-2026-144256](https://nvd.nist.gov/vuln/detail/CVE-2026-144256) | High | 7.2 | The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'co… |
+| 2026-12-23 03:18:19 | [CVE-2026-144257](https://nvd.nist.gov/vuln/detail/CVE-2026-144257) | Medium | 5.4 | The AMP for WP – Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'co… |
+| 2026-12-23 03:18:19 | [CVE-2026-144396](https://nvd.nist.gov/vuln/detail/CVE-2026-144396) | High | 7.2 | The Breeze Cache plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all v… |
+| 2026-12-23 03:18:19 | [CVE-2026-146704](https://nvd.nist.gov/vuln/detail/CVE-2026-146704) | Medium | 6.4 | The Business Directory Plugin – Easy Listing & Member Directories for WordPress plugin for WordPress is vulnerable to S… |
+| 2026-12-23 03:18:20 | [CVE-2026-147575](https://nvd.nist.gov/vuln/detail/CVE-2026-147575) | Medium | 6.4 | The Booking and Rental Manager for Bike \| Car \| Resort \| Appointment \| Dress \| Equipment plugin for WordPress is vulner… |
+| 2026-12-23 03:18:20 | [CVE-2026-151954](https://nvd.nist.gov/vuln/detail/CVE-2026-151954) | High | 7.2 | The Subscriptions for WooCommerce – Membership & Recurring Billing plugin for WordPress is vulnerable to Stored Cross-S… |
+| 2026-12-23 03:18:20 | [CVE-2026-158088](https://nvd.nist.gov/vuln/detail/CVE-2026-158088) | Low | 2.1 | A vulnerability was found in NASA CryptoLib 1.5.0/1.5.1/1.5.2. Impacted is the function Crypto_Key_verify of the file s… |
+| 2026-12-23 03:18:21 | [CVE-2026-158120](https://nvd.nist.gov/vuln/detail/CVE-2026-158120) | Medium | 5.5 | A vulnerability has been found in kurtmckee feedparser up to 6.0.14. Affected is the function startElementNS/endElement… |
+| 2026-12-23 03:18:21 | [CVE-2026-158121](https://nvd.nist.gov/vuln/detail/CVE-2026-158121) | Low | 2.0 | A vulnerability was found in Opixido OCMS up to b7c15660aba83d96677c1a9abaa69c082a24f21c. Affected by this vulnerabilit… |
+| 2026-12-23 03:18:21 | [CVE-2026-158483](https://nvd.nist.gov/vuln/detail/CVE-2026-158483) | High | 8.8 | llama.cpp through b13638 contains a heap out-of-bounds read and write vulnerability in rpc_server::deserialize_tensor()… |
 
 ## Data source
 
