@@ -9,29 +9,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 00:19 UTC
+## Latest list — 2026-12-23 01:19 UTC
 
-New CVEs published between 2026-12-22 23:21 UTC and 2026-12-23 00:19 UTC.
+New CVEs published between 2026-12-23 00:19 UTC and 2026-12-23 01:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-23T00-19-42-036364Z.csv)
+[Full CSV](data/new-cves-2026-12-23T01-19-46-899291Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-23 00:19:01 | [CVE-2026-157166](https://nvd.nist.gov/vuln/detail/CVE-2026-157166) | Medium | 5.5 | A vulnerability was identified in makunet maku-boot 5.0.0. This vulnerability affects the function DataSourceController… |
-| 2026-12-23 00:19:01 | [CVE-2026-157167](https://nvd.nist.gov/vuln/detail/CVE-2026-157167) | Medium | 5.5 | A security flaw has been discovered in WeEngine up to 2.9.13. This issue affects some unknown processing of the file we… |
-| 2026-12-23 00:19:02 | [CVE-2026-157168](https://nvd.nist.gov/vuln/detail/CVE-2026-157168) | Medium | 5.5 | A weakness has been identified in WeEngine up to 2.9.13. Impacted is an unknown function of the file web/source/utility… |
-| 2026-12-23 00:19:02 | [CVE-2026-157169](https://nvd.nist.gov/vuln/detail/CVE-2026-157169) | Medium | 5.5 | A security vulnerability has been detected in WeEngine up to 1.7.7. The affected element is an unknown function of the… |
-| 2026-12-23 00:19:02 | [CVE-2026-157949](https://nvd.nist.gov/vuln/detail/CVE-2026-157949) | Medium | 6.5 | The Model Context Protocol (MCP) server in Quarkus allows the server to request information from clients. A flaw in how… |
-| 2026-12-23 00:19:03 | [CVE-2026-158314](https://nvd.nist.gov/vuln/detail/CVE-2026-158314) | High | 7.5 | Cube is a semantic layer for building data applications. Prior to versions 1.4.4, 1.6.70, and 1.7.11, when its PostgreS… |
-| 2026-12-23 00:19:03 | [CVE-2026-158315](https://nvd.nist.gov/vuln/detail/CVE-2026-158315) | High | 8.1 | Cube is a semantic layer for building data applications. The legacy SQL planner in versions prior to 1.4.5, 1.6.73, and… |
-| 2026-12-23 00:19:03 | [CVE-2026-158335](https://nvd.nist.gov/vuln/detail/CVE-2026-158335) | High | 8.7 | Gravitee API Management before 4.10.35, 4.11.x before 4.11.32, 4.12.x before 4.12.26, and 4.13.x before 4.13.2 contains… |
-| 2026-12-23 00:19:03 | [CVE-2026-158336](https://nvd.nist.gov/vuln/detail/CVE-2026-158336) | Critical | 9.1 | Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation handling that allows una… |
-| 2026-12-23 00:19:03 | [CVE-2026-158337](https://nvd.nist.gov/vuln/detail/CVE-2026-158337) | Medium | 6.9 | custom-merge through 1.0.0 contains a prototype pollution vulnerability in the merge() function of createMerger() that… |
-| 2026-12-23 00:19:04 | [CVE-2026-158338](https://nvd.nist.gov/vuln/detail/CVE-2026-158338) | High | 8.7 | zip-a-folder 2.0.0 before 7.0.1 contains a path traversal vulnerability in collectGlobEntries() that allows attackers c… |
-| 2026-12-23 00:19:04 | [CVE-2026-158339](https://nvd.nist.gov/vuln/detail/CVE-2026-158339) | High | 8.8 | NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path th… |
-| 2026-12-23 00:19:04 | [CVE-2026-158355](https://nvd.nist.gov/vuln/detail/CVE-2026-158355) | High | 7.1 | Forgejo before 15.0.14, through 16.0.7, and before 17.0.4 contains an incorrect authorization vulnerability in GetAffec… |
-| 2026-12-23 00:19:04 | [CVE-2026-158356](https://nvd.nist.gov/vuln/detail/CVE-2026-158356) | Medium | 6.8 | GNOME libgxps through 0.3.2 contains a memory allocation with excessive size vulnerability in gxps_archive_read_entry()… |
-| 2026-12-23 00:19:04 | [CVE-2026-158357](https://nvd.nist.gov/vuln/detail/CVE-2026-158357) | Medium | 6.8 | GNOME libgxps through 0.3.2 contains an integer overflow vulnerability in gxps_archive_read_entry() that allows attacke… |
+| 2026-12-23 01:18:02 | [CVE-2026-102750](https://nvd.nist.gov/vuln/detail/CVE-2026-102750) | Medium | 6.6 | Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, when T… |
+| 2026-12-23 01:18:02 | [CVE-2026-102751](https://nvd.nist.gov/vuln/detail/CVE-2026-102751) | Medium | 4.6 | Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, the options-saving code in bund… |
+| 2026-12-23 01:18:02 | [CVE-2026-102754](https://nvd.nist.gov/vuln/detail/CVE-2026-102754) | Medium | 4.6 | Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, Tcprew… |
+| 2026-12-23 01:18:04 | [CVE-2026-140322](https://nvd.nist.gov/vuln/detail/CVE-2026-140322) |  |  | CHI::Driver::File versions before 0.62 for Perl can return another key's cached value when forked processes write to th… |
+| 2026-12-23 01:18:04 | [CVE-2026-140323](https://nvd.nist.gov/vuln/detail/CVE-2026-140323) |  |  | CHI::Driver versions before 0.62 for Perl leave cache entries valid after expire when the key is a reference, contains… |
+| 2026-12-23 01:18:04 | [CVE-2026-140324](https://nvd.nist.gov/vuln/detail/CVE-2026-140324) |  |  | CHI::Driver::Memory versions before 0.62 for Perl allow memory exhaustion via lookups of missing keys in a size-limited… |
+| 2026-12-23 01:18:04 | [CVE-2026-140325](https://nvd.nist.gov/vuln/detail/CVE-2026-140325) |  |  | CHI::Driver::File versions before 0.62 for Perl allow local users to read or plant cached values via a shared default d… |
+| 2026-12-23 01:18:04 | [CVE-2026-140326](https://nvd.nist.gov/vuln/detail/CVE-2026-140326) |  |  | CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding i… |
+| 2026-12-23 01:18:05 | [CVE-2026-149784](https://nvd.nist.gov/vuln/detail/CVE-2026-149784) |  |  | Mail::Make versions from 0.23.0 before 0.24.0 for Perl attach local files and internal URLs named in HTML to outgoing m… |
+| 2026-12-23 01:18:06 | [CVE-2026-149785](https://nvd.nist.gov/vuln/detail/CVE-2026-149785) |  |  | Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend. Mail::Make is a… |
+| 2026-12-23 01:18:06 | [CVE-2026-149786](https://nvd.nist.gov/vuln/detail/CVE-2026-149786) |  |  | Mail::Make versions before 0.24.0 for Perl disclose the Bcc list to all recipients of mail signed or encrypted with smi… |
+| 2026-12-23 01:18:06 | [CVE-2026-149787](https://nvd.nist.gov/vuln/detail/CVE-2026-149787) |  |  | Mail::Make::GPG versions before 0.24.0 for Perl pass recipients starting with a dash to gpg as options when fetching ke… |
+| 2026-12-23 01:18:06 | [CVE-2026-149788](https://nvd.nist.gov/vuln/detail/CVE-2026-149788) |  |  | Mail::Make versions before 0.24.0 for Perl disclose the Bcc list in a nested MIME part when a single-part message is re… |
+| 2026-12-23 01:18:06 | [CVE-2026-149789](https://nvd.nist.gov/vuln/detail/CVE-2026-149789) |  |  | Mail::Make::Entity versions before 0.24.0 for Perl leave an encoded copy of every file attachment in the shared tempora… |
+| 2026-12-23 01:18:06 | [CVE-2026-149790](https://nvd.nist.gov/vuln/detail/CVE-2026-149790) |  |  | Mail::Make::Entity versions before 0.24.0 for Perl allow an attachment filename to add Content-Type parameters. Mail::M… |
+| 2026-12-23 01:18:06 | [CVE-2026-151777](https://nvd.nist.gov/vuln/detail/CVE-2026-151777) |  |  | CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an RSA public key modulus with all-ones low digits i… |
+| 2026-12-23 01:18:06 | [CVE-2026-156512](https://nvd.nist.gov/vuln/detail/CVE-2026-156512) |  |  | CryptX versions before 0.092_001 for Perl allow CPU exhaustion via an oversized RSA modulus in a DER, PEM or certificat… |
+| 2026-12-23 01:18:06 | [CVE-2026-157170](https://nvd.nist.gov/vuln/detail/CVE-2026-157170) | Medium | 5.5 | A vulnerability was detected in WeEngine up to 1.7.7. The impacted element is an unknown function of the file web/sourc… |
+| 2026-12-23 01:18:07 | [CVE-2026-157171](https://nvd.nist.gov/vuln/detail/CVE-2026-157171) | Medium | 5.5 | A flaw has been found in NASA CryptoLib up to 1.5.1. This affects the function Crypto_AOS_ProcessSecurity of the file s… |
+| 2026-12-23 01:18:07 | [CVE-2026-157172](https://nvd.nist.gov/vuln/detail/CVE-2026-157172) | Medium | 5.5 | A vulnerability has been found in NASA CryptoLib up to 1.5.1. This impacts the function Crypto_TM_Do_Decrypt of the fil… |
+| 2026-12-23 01:18:07 | [CVE-2026-157173](https://nvd.nist.gov/vuln/detail/CVE-2026-157173) | Low | 2.9 | A vulnerability was found in DrayTek Vigor2960 1.5.1.9. Affected is an unknown function. Performing a manipulation resu… |
 
 ## Data source
 
