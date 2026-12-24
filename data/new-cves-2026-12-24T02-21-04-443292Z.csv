@@ -1,0 +1,2 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-24T02:18:35.407Z,CVE-2026-159204,HIGH,7.1,Deferred,CWE-201,11,"n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in the NVIDIA, Azure AI Foundry, Custom Endpoint and Custom Model Endpoint nodes, which skip the withoutHostEnvHeaders and getOpenAiClientIdentity guards. Authenticated users who can…"
