@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 10:19 UTC
+## Latest list — 2026-12-24 11:18 UTC
 
-New CVEs published between 2026-12-24 09:18 UTC and 2026-12-24 10:19 UTC.
+New CVEs published between 2026-12-24 10:19 UTC and 2026-12-24 11:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-24T10-19-02-085449Z.csv)
+[Full CSV](data/new-cves-2026-12-24T11-18-50-422949Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-24 10:17:21 | [CVE-2026-159327](https://nvd.nist.gov/vuln/detail/CVE-2026-159327) | High | 7.8 | The pandora malware analysis framework's TAR extraction worker in pandora/workers/extractor.py records extracted file p… |
+| 2026-12-24 11:17:20 | [CVE-2026-110953](https://nvd.nist.gov/vuln/detail/CVE-2026-110953) | Low | 2.0 | A flaw has been found in 777genius agent-teams-ai up to 2.17.10. Affected by this vulnerability is an unknown functiona… |
+| 2026-12-24 11:17:21 | [CVE-2026-110954](https://nvd.nist.gov/vuln/detail/CVE-2026-110954) |  |  | Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-116228. Reason: This candidate is… |
 
 ## Data source
 
