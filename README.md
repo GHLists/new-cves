@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 04:18 UTC
+## Latest list — 2026-12-24 06:18 UTC
 
-New CVEs published between 2026-12-24 03:19 UTC and 2026-12-24 04:18 UTC.
+New CVEs published between 2026-12-24 05:18 UTC and 2026-12-24 06:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-24T04-18-45-375949Z.csv)
+[Full CSV](data/new-cves-2026-12-24T06-18-49-045783Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-24 04:18:04 | [CVE-2026-159219](https://nvd.nist.gov/vuln/detail/CVE-2026-159219) | High | 8.1 | dtSearch Engine before 2026.02 mishandles document parsing, aka a "potentially critical issue." This is used in the dtS… |
-| 2026-12-24 04:18:04 | [CVE-2026-159220](https://nvd.nist.gov/vuln/detail/CVE-2026-159220) | Medium | 5.9 | In NTFS-3G before 2026.9.18, there is an infinite loop in ntfs_inode_attach_all_extents() and ntfs_attrlist_need() when… |
+| 2026-12-24 06:18:06 | [CVE-2026-149253](https://nvd.nist.gov/vuln/detail/CVE-2026-149253) | Medium | 5.1 | A vulnerability exists in ASTEMPO SMART plus and in the ポニークリーニング applications for Android and iOS based on it, where c… |
+| 2026-12-24 06:18:07 | [CVE-2026-159231](https://nvd.nist.gov/vuln/detail/CVE-2026-159231) | High | 8.7 | Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflow. NOTE: ANT-2026-CGDTNDZ9… |
 
 ## Data source
 
