@@ -9,16 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 06:18 UTC
+## Latest list — 2026-12-24 07:22 UTC
 
-New CVEs published between 2026-12-24 05:18 UTC and 2026-12-24 06:18 UTC.
+New CVEs published between 2026-12-24 06:18 UTC and 2026-12-24 07:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-24T06-18-49-045783Z.csv)
+[Full CSV](data/new-cves-2026-12-24T07-22-48-315304Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-24 06:18:06 | [CVE-2026-149253](https://nvd.nist.gov/vuln/detail/CVE-2026-149253) | Medium | 5.1 | A vulnerability exists in ASTEMPO SMART plus and in the ポニークリーニング applications for Android and iOS based on it, where c… |
-| 2026-12-24 06:18:07 | [CVE-2026-159231](https://nvd.nist.gov/vuln/detail/CVE-2026-159231) | High | 8.7 | Osmocom libosmo-sigtran before 2.3.0 has an osmo_isup_party_parse stack-based buffer overflow. NOTE: ANT-2026-CGDTNDZ9… |
+| 2026-12-24 07:17:26 | [CVE-2026-146421](https://nvd.nist.gov/vuln/detail/CVE-2026-146421) | High | 7.2 | An OS command injection vulnerability in the ping diagnostic handler of the Boa web server in D-Link DIR-825M hardware… |
+| 2026-12-24 07:17:28 | [CVE-2026-146422](https://nvd.nist.gov/vuln/detail/CVE-2026-146422) | High | 7.2 | An OS command injection vulnerability in the traceroute diagnostic handler of the Boa web server in D-Link DIR-825M har… |
+| 2026-12-24 07:17:29 | [CVE-2026-146423](https://nvd.nist.gov/vuln/detail/CVE-2026-146423) | High | 7.4 | D-Link DIR-825M firmware IQ_V1.1.4 and IQ_V1.1.6 contains a hard-coded TLS private key for the HTTPS administration int… |
+| 2026-12-24 07:17:29 | [CVE-2026-154842](https://nvd.nist.gov/vuln/detail/CVE-2026-154842) | High | 8.3 | A path traversal vulnerability exists in Simple Scanner Utility v1.0.3.1 and earlier, which allows an attacker to write… |
+| 2026-12-24 07:17:29 | [CVE-2026-159107](https://nvd.nist.gov/vuln/detail/CVE-2026-159107) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Cool Plugins Linguator A… |
 
 ## Data source
 
