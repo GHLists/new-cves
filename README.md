@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 11:18 UTC
+## Latest list — 2026-12-24 12:20 UTC
 
-New CVEs published between 2026-12-24 10:19 UTC and 2026-12-24 11:18 UTC.
+New CVEs published between 2026-12-24 11:18 UTC and 2026-12-24 12:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-24T11-18-50-422949Z.csv)
+[Full CSV](data/new-cves-2026-12-24T12-20-34-395699Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-24 11:17:20 | [CVE-2026-110953](https://nvd.nist.gov/vuln/detail/CVE-2026-110953) | Low | 2.0 | A flaw has been found in 777genius agent-teams-ai up to 2.17.10. Affected by this vulnerability is an unknown functiona… |
-| 2026-12-24 11:17:21 | [CVE-2026-110954](https://nvd.nist.gov/vuln/detail/CVE-2026-110954) |  |  | Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: CVE-2026-116228. Reason: This candidate is… |
+| 2026-12-24 12:20:03 | [CVE-2026-155129](https://nvd.nist.gov/vuln/detail/CVE-2026-155129) | Medium | 5.3 | A use-after-free flaw was found in cockpit-ws, the web service component of the Cockpit web console. By making the web… |
 
 ## Data source
 

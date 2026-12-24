@@ -1,0 +1,2 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-24T12:20:03.627Z,CVE-2026-155129,MEDIUM,5.3,Awaiting Analysis,CWE-416,2,"A use-after-free flaw was found in cockpit-ws, the web service component of the Cockpit web console. By making the web console connect to an attacker-controlled SSH server through Cockpit's remote-login feature, a remote attacker can send a malformed sequence of control messages that causes the web…"
