@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 02:21 UTC
+## Latest list — 2026-12-24 03:19 UTC
 
-New CVEs published between 2026-12-24 01:20 UTC and 2026-12-24 02:21 UTC.
+New CVEs published between 2026-12-24 02:21 UTC and 2026-12-24 03:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-24T02-21-04-443292Z.csv)
+[Full CSV](data/new-cves-2026-12-24T03-19-54-78252Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-24 02:18:35 | [CVE-2026-159204](https://nvd.nist.gov/vuln/detail/CVE-2026-159204) | High | 7.1 | n8n 2.22.0 before 2.50.19, 3.x before 3.7.5 and 3.8.0 before 3.8.1 contains an information disclosure vulnerability in… |
+| 2026-12-24 03:17:41 | [CVE-2026-159094](https://nvd.nist.gov/vuln/detail/CVE-2026-159094) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic Hydra Bo… |
+| 2026-12-24 03:17:41 | [CVE-2026-159095](https://nvd.nist.gov/vuln/detail/CVE-2026-159095) | Medium | 6.5 | Missing Authorization vulnerability in Themefic Hydra Booking hydra-booking allows Exploiting Incorrectly Configured Ac… |
+| 2026-12-24 03:17:41 | [CVE-2026-159096](https://nvd.nist.gov/vuln/detail/CVE-2026-159096) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic Tourfic… |
+| 2026-12-24 03:17:42 | [CVE-2026-159097](https://nvd.nist.gov/vuln/detail/CVE-2026-159097) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic Tourfic… |
 
 ## Data source
 

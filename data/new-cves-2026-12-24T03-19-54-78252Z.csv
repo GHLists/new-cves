@@ -1,0 +1,5 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-24T03:17:41.153Z,CVE-2026-159094,MEDIUM,6.5,Deferred,CWE-79,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic Hydra Booking hydra-booking allows Stored XSS.This issue affects Hydra Booking: from n/a before 1.2.13.
+2026-12-24T03:17:41.693Z,CVE-2026-159095,MEDIUM,6.5,Deferred,CWE-862,1,Missing Authorization vulnerability in Themefic Hydra Booking hydra-booking allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Hydra Booking: from n/a before 1.2.13.
+2026-12-24T03:17:41.873Z,CVE-2026-159096,MEDIUM,6.5,Deferred,CWE-79,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic Tourfic tourfic allows Stored XSS.This issue affects Tourfic: from n/a before 3.0.7.
+2026-12-24T03:17:42.06Z,CVE-2026-159097,MEDIUM,6.5,Deferred,CWE-79,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic Tourfic tourfic allows Stored XSS.This issue affects Tourfic: from n/a before 3.0.7.
