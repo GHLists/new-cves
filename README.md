@@ -9,19 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 18:22 UTC
+## Latest list — 2026-12-24 19:18 UTC
 
-New CVEs published between 2026-12-24 17:19 UTC and 2026-12-24 18:22 UTC.
+New CVEs published between 2026-12-24 18:22 UTC and 2026-12-24 19:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-24T18-22-56-059934Z.csv)
+[Full CSV](data/new-cves-2026-12-24T19-18-46-333686Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-24 18:19:06 | [CVE-2026-159272](https://nvd.nist.gov/vuln/detail/CVE-2026-159272) | Medium | 5.5 | A security vulnerability has been detected in bensonarts GalleryCMS 2.0. Impacted is an unknown function of the file ap… |
-| 2026-12-24 18:19:06 | [CVE-2026-159548](https://nvd.nist.gov/vuln/detail/CVE-2026-159548) | High | 8.8 | A flaw was found in the OpenShift PTP Operator. When OLMv0 role aggregation is enabled, a user with namespace edit or a… |
-| 2026-12-24 18:19:06 | [CVE-2026-159550](https://nvd.nist.gov/vuln/detail/CVE-2026-159550) | Medium | 4.3 | In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unbounded recursion occurs: a recursive directory listing (L… |
-| 2026-12-24 18:19:06 | [CVE-2026-159551](https://nvd.nist.gov/vuln/detail/CVE-2026-159551) | Medium | 4.3 | In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, pr_netio_write() (src/netio.c) loops without progress when i… |
-| 2026-12-24 18:19:06 | [CVE-2026-159552](https://nvd.nist.gov/vuln/detail/CVE-2026-159552) | High | 7.5 | In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unauthenticated clients can cause a service outage related t… |
+| 2026-12-24 19:18:24 | [CVE-2026-159273](https://nvd.nist.gov/vuln/detail/CVE-2026-159273) | Medium | 5.5 | A vulnerability was detected in Lwl-Erp Jj-Erp up to 486b0f7d5359c213d702eedb0f2d11f954d6d396. The affected element is… |
+| 2026-12-24 19:18:25 | [CVE-2026-159274](https://nvd.nist.gov/vuln/detail/CVE-2026-159274) | Medium | 5.5 | A flaw has been found in alldatacenter alldata up to 0.7.1. The impacted element is the function getColumnsByQuerySql/g… |
+| 2026-12-24 19:18:31 | [CVE-2026-159597](https://nvd.nist.gov/vuln/detail/CVE-2026-159597) | Medium | 5.3 | A missing authorization check in the agent monitoring data ingestion component of MongoDB Ops Manager allows a party ho… |
+| 2026-12-24 19:18:31 | [CVE-2026-159599](https://nvd.nist.gov/vuln/detail/CVE-2026-159599) | High | 7.1 | Ops Manager's webhook alert templating does not limit the CPU time, iterations, or output a user-supplied notification… |
 
 ## Data source
 
