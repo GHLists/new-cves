@@ -9,33 +9,40 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 15:18 UTC
+## Latest list — 2026-12-24 17:19 UTC
 
-New CVEs published between 2026-12-24 14:20 UTC and 2026-12-24 15:18 UTC.
+New CVEs published between 2026-12-24 16:18 UTC and 2026-12-24 17:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-24T15-18-57-396091Z.csv)
+[Full CSV](data/new-cves-2026-12-24T17-19-08-313507Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-24 15:18:03 | [CVE-2026-111512](https://nvd.nist.gov/vuln/detail/CVE-2026-111512) | Medium | 5.5 | Dell OpenManage Ansible Modules version prior to 11.0.0, contains an Insertion of Sensitive Information into Log File v… |
-| 2026-12-24 15:18:04 | [CVE-2026-128930](https://nvd.nist.gov/vuln/detail/CVE-2026-128930) | High | 8.1 | Dell System Update, versions prior to 2.3.0.2, contains an Improper Verification of Cryptographic Signature vulnerabili… |
-| 2026-12-24 15:18:04 | [CVE-2026-128932](https://nvd.nist.gov/vuln/detail/CVE-2026-128932) | High | 8.0 | Dell System Update, versions prior to 2.3.0.2, contains an Incorrect Permission Assignment for Critical Resource vulner… |
-| 2026-12-24 15:18:04 | [CVE-2026-128937](https://nvd.nist.gov/vuln/detail/CVE-2026-128937) | Medium | 6.5 | Dell System Update, versions prior to 2.3.0.2, contains a Heap-based Buffer Overflow vulnerability. A low privileged at… |
-| 2026-12-24 15:18:05 | [CVE-2026-128940](https://nvd.nist.gov/vuln/detail/CVE-2026-128940) | High | 8.1 | Dell System Update, versions prior to 2.3.0.2, contains an Integer Overflow or Wraparound vulnerability. An unauthentic… |
-| 2026-12-24 15:18:05 | [CVE-2026-128946](https://nvd.nist.gov/vuln/detail/CVE-2026-128946) | High | 7.7 | Dell System Update, versions prior to 2.3.0.2, contains a Heap-based Buffer Overflow vulnerability. An unauthenticated… |
-| 2026-12-24 15:18:05 | [CVE-2026-143922](https://nvd.nist.gov/vuln/detail/CVE-2026-143922) | High | 7.2 | Dell Unisphere for PowerMax contains a path traversal vulnerability in the performance database backup restore function… |
-| 2026-12-24 15:18:05 | [CVE-2026-143923](https://nvd.nist.gov/vuln/detail/CVE-2026-143923) | High | 8.8 | Dell Unisphere for PowerMax contains an SQL injection vulnerability in the system database backup REST API. An authenti… |
-| 2026-12-24 15:18:05 | [CVE-2026-152239](https://nvd.nist.gov/vuln/detail/CVE-2026-152239) | High | 7.6 | Dell System Update, versions prior to 2.3.0.2, contains an Improper Neutralization of Special Elements used in an OS Co… |
-| 2026-12-24 15:18:06 | [CVE-2026-155451](https://nvd.nist.gov/vuln/detail/CVE-2026-155451) | High | 8.3 | Netskope is notified about the Broken Object Level Authorization (BOLA) issue on Netskope Private Access (NPA) enrollme… |
-| 2026-12-24 15:18:06 | [CVE-2026-157950](https://nvd.nist.gov/vuln/detail/CVE-2026-157950) | High | 8.8 | A flaw was found in the Model Context Protocol (MCP) server implementation within the Quarkus MCP extension. The issue… |
-| 2026-12-24 15:18:06 | [CVE-2026-159032](https://nvd.nist.gov/vuln/detail/CVE-2026-159032) | Medium | 4.8 | SQLSetPos and SQLBulkOperations update or delete the row that the application shows at a given position in its rowset.… |
-| 2026-12-24 15:18:07 | [CVE-2026-159033](https://nvd.nist.gov/vuln/detail/CVE-2026-159033) | Medium | 6.8 | In the cases below the driver dropped or cut a connection setting without an error, or wrote a secret into its debug lo… |
-| 2026-12-24 15:18:07 | [CVE-2026-159034](https://nvd.nist.gov/vuln/detail/CVE-2026-159034) | Medium | 6.8 | In the cases below a row referred to a large object other than the one the application sent, or a large object was read… |
-| 2026-12-24 15:18:07 | [CVE-2026-159035](https://nvd.nist.gov/vuln/detail/CVE-2026-159035) | Medium | 6.4 | In the cases below a very long or an unexpected input crashed the application, made it hang, filled the disk that holds… |
-| 2026-12-24 15:18:07 | [CVE-2026-159036](https://nvd.nist.gov/vuln/detail/CVE-2026-159036) | High | 7.0 | These cases affect Windows. The first group concerns two things: connections enlisted in an MSDTC distributed transacti… |
-| 2026-12-24 15:18:07 | [CVE-2026-159037](https://nvd.nist.gov/vuln/detail/CVE-2026-159037) | High | 7.5 | An application that binds a result column as SQL_C_DEFAULT sizes its buffer from the type the driver described for the… |
-| 2026-12-24 15:18:08 | [CVE-2026-159038](https://nvd.nist.gov/vuln/detail/CVE-2026-159038) | High | 7.5 | An application may use one connection from several threads, each with its own statement handle. In the cases below the… |
-| 2026-12-24 15:18:08 | [CVE-2026-159039](https://nvd.nist.gov/vuln/detail/CVE-2026-159039) | High | 8.1 | The driver keeps the rows and the keys of a scrollable or updatable cursor in caches of its own. In the cases below it… |
+| 2026-12-24 16:19:03 | [CVE-2026-158904](https://nvd.nist.gov/vuln/detail/CVE-2026-158904) | Medium | 5.9 | A flaw was found on rsyslog's TCP input modules. A malformed frames may lead to one or two error messages being generat… |
+| 2026-12-24 16:19:03 | [CVE-2026-159266](https://nvd.nist.gov/vuln/detail/CVE-2026-159266) | Medium | 6.9 | A flaw has been found in grommunio grommunio-archive 1.4.9-lp160.5.14. This impacts the function parse_line of the file… |
+| 2026-12-24 16:19:04 | [CVE-2026-159267](https://nvd.nist.gov/vuln/detail/CVE-2026-159267) | Medium | 5.3 | A vulnerability has been found in grommunio admin-api up to 1.20. Affected is the function resetPasswd of the file endp… |
+| 2026-12-24 16:19:04 | [CVE-2026-159397](https://nvd.nist.gov/vuln/detail/CVE-2026-159397) | Medium | 4.3 | Missing Authorization vulnerability in RelyWP Simple Points and Rewards simple-points-and-rewards allows Exploiting Inc… |
+| 2026-12-24 16:19:04 | [CVE-2026-159502](https://nvd.nist.gov/vuln/detail/CVE-2026-159502) | Medium | 6.8 | SQLite before 3.55.0 contains a stack exhaustion vulnerability in selectExpander() because FROM-clause subqueries withi… |
+| 2026-12-24 16:19:05 | [CVE-2026-159503](https://nvd.nist.gov/vuln/detail/CVE-2026-159503) | Medium | 5.8 | SQLite 3.13.0 before 3.55.0 built with the session extension contains a heap buffer over-read in sqlite3changeset_final… |
+| 2026-12-24 16:19:05 | [CVE-2026-159504](https://nvd.nist.gov/vuln/detail/CVE-2026-159504) | Medium | 6.8 | SQLite before 3.55.0 built with FTS5 contains an out-of-bounds read vulnerability that allows attackers able to execute… |
+| 2026-12-24 16:19:05 | [CVE-2026-159505](https://nvd.nist.gov/vuln/detail/CVE-2026-159505) | Medium | 6.3 | Teable before 2026-12-08T14-03-22Z.4257 contains an authorization bypass vulnerability in ShareSocketService.validRecor… |
+| 2026-12-24 16:19:05 | [CVE-2026-159506](https://nvd.nist.gov/vuln/detail/CVE-2026-159506) | Medium | 5.3 | snac2 through 2.97 contains an HTML injection vulnerability in html_entry() and html_notifications() that renders unsan… |
+| 2026-12-24 16:19:05 | [CVE-2026-159507](https://nvd.nist.gov/vuln/detail/CVE-2026-159507) | Low | 2.3 | thc-ipv6 through 3.8 contains a buffer underwrite vulnerability in check_packets() in trace6.c that allows remote attac… |
+| 2026-12-24 16:19:06 | [CVE-2026-159508](https://nvd.nist.gov/vuln/detail/CVE-2026-159508) | High | 8.7 | RuView wifi-densepose-sensing-server 0.3.1 through 0.3.4 contains a missing authentication vulnerability in the require… |
+| 2026-12-24 16:19:06 | [CVE-2026-159509](https://nvd.nist.gov/vuln/detail/CVE-2026-159509) | Medium | 5.1 | qm 0.1.2 before 0.1.15 contains an incorrect authorization vulnerability in isAdminContentRead() that fails to restrict… |
+| 2026-12-24 16:19:06 | [CVE-2026-159510](https://nvd.nist.gov/vuln/detail/CVE-2026-159510) | High | 8.7 | treg (tools-registry) 0.1.0 before 0.28.0 contains an argument injection vulnerability in run_tool_server() that allows… |
+| 2026-12-24 16:19:06 | [CVE-2026-159511](https://nvd.nist.gov/vuln/detail/CVE-2026-159511) | High | 7.1 | Rebacklogs before 4.3.5 contains a missing authorization vulnerability in TicketsController, SprintsController, Project… |
+| 2026-12-24 17:18:01 | [CVE-2026-147464](https://nvd.nist.gov/vuln/detail/CVE-2026-147464) | Medium | 5.9 | ### Summary An untrusted server can cause excessive memory and CPU use in a client streaming a `gzip` or `deflate` resp… |
+| 2026-12-24 17:18:03 | [CVE-2026-154865](https://nvd.nist.gov/vuln/detail/CVE-2026-154865) | Medium | 5.3 | Sonatype Nexus Repository 3 versions 3.18.0 through 3.70.5 that use the OrientDB database contain an authorization bypa… |
+| 2026-12-24 17:18:03 | [CVE-2026-157059](https://nvd.nist.gov/vuln/detail/CVE-2026-157059) | Medium | 5.9 | ### Summary An untrusted server can exhaust client resources when an application accepts the response charset and strea… |
+| 2026-12-24 17:18:03 | [CVE-2026-158905](https://nvd.nist.gov/vuln/detail/CVE-2026-158905) | Medium | 4.8 | A vulnerability was found in rsyslog package. When handling a received timestamp rsyslog doesn't limit the fractional s… |
+| 2026-12-24 17:18:04 | [CVE-2026-158906](https://nvd.nist.gov/vuln/detail/CVE-2026-158906) | Medium | 5.3 | A flaw was found in the imptcp module from the rsyslog package. The imptcp ignores the legacy `$AllowedSender` directiv… |
+| 2026-12-24 17:18:04 | [CVE-2026-158907](https://nvd.nist.gov/vuln/detail/CVE-2026-158907) | Medium | 5.9 | A use-after-free flaw was discovered in the RainerScript code of rsyslog package. When rsyslog is loading its configura… |
+| 2026-12-24 17:18:05 | [CVE-2026-159269](https://nvd.nist.gov/vuln/detail/CVE-2026-159269) | Medium | 5.5 | A vulnerability was identified in SepineTam mcp-for-stata up to 1.22.0. This affects the function _execute_windows/_exe… |
+| 2026-12-24 17:18:05 | [CVE-2026-159270](https://nvd.nist.gov/vuln/detail/CVE-2026-159270) | Medium | 5.5 | A security flaw has been discovered in alldatacenter alldata up to 0.7.1. This vulnerability affects the function add/e… |
+| 2026-12-24 17:18:06 | [CVE-2026-159271](https://nvd.nist.gov/vuln/detail/CVE-2026-159271) | Medium | 5.5 | A weakness has been identified in the-book-group_admin edu_mall_java_api up to 20261211. This issue affects some unknow… |
+| 2026-12-24 17:18:06 | [CVE-2026-159399](https://nvd.nist.gov/vuln/detail/CVE-2026-159399) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in RelyWP AI Text to… |
+| 2026-12-24 17:18:06 | [CVE-2026-159537](https://nvd.nist.gov/vuln/detail/CVE-2026-159537) | High | 8.5 | Argo CD 2.8.0 before 3.4.15, 3.5.0 before 3.5.9 and 3.6.0 before 3.6.3 contains a stored cross-site scripting vulnerabi… |
+| 2026-12-24 17:18:06 | [CVE-2026-159549](https://nvd.nist.gov/vuln/detail/CVE-2026-159549) | Low | 3.1 | In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, mod_sftp's SCP download (send_data() in contrib/mod_sftp/scp… |
 
 ## Data source
 
