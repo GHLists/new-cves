@@ -9,17 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 19:18 UTC
+## Latest list — 2026-12-25 20:22 UTC
 
-New CVEs published between 2026-12-25 18:18 UTC and 2026-12-25 19:18 UTC.
+New CVEs published between 2026-12-25 19:18 UTC and 2026-12-25 20:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-25T19-18-45-224845Z.csv)
+[Full CSV](data/new-cves-2026-12-25T20-22-17-55468Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-25 18:18:58 | [CVE-2026-159724](https://nvd.nist.gov/vuln/detail/CVE-2026-159724) | Medium | 6.5 | Missing Authorization vulnerability in Groundhogg Groundhogg groundhogg allows Exploiting Incorrectly Configured Access… |
-| 2026-12-25 18:18:58 | [CVE-2026-159726](https://nvd.nist.gov/vuln/detail/CVE-2026-159726) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Groundhogg Groundhogg gr… |
-| 2026-12-25 18:18:59 | [CVE-2026-160039](https://nvd.nist.gov/vuln/detail/CVE-2026-160039) | High | 8.8 | The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because,… |
+| 2026-12-25 20:18:17 | [CVE-2026-132811](https://nvd.nist.gov/vuln/detail/CVE-2026-132811) | Medium | 6.8 | In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH… |
+| 2026-12-25 20:18:17 | [CVE-2026-132812](https://nvd.nist.gov/vuln/detail/CVE-2026-132812) | Low | 3.1 | In strongSwan before 6.2.0, a vulnerability in libcharon, libstrongswan, and the revocation plugin related to the handl… |
+| 2026-12-25 20:18:17 | [CVE-2026-132813](https://nvd.nist.gov/vuln/detail/CVE-2026-132813) | High | 7.5 | In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a deni… |
+| 2026-12-25 20:18:17 | [CVE-2026-132815](https://nvd.nist.gov/vuln/detail/CVE-2026-132815) | Medium | 6.5 | In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the handling of certificate payloads in hash-an… |
+| 2026-12-25 20:18:18 | [CVE-2026-132816](https://nvd.nist.gov/vuln/detail/CVE-2026-132816) | Medium | 5.3 | In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKEv1 fragments of the initial mess… |
+| 2026-12-25 20:18:18 | [CVE-2026-132817](https://nvd.nist.gov/vuln/detail/CVE-2026-132817) | High | 7.5 | In strongSwan through 6.2.0, a vulnerability in libcharon related to the handling of an INFORMATIONAL request containin… |
+| 2026-12-25 20:18:18 | [CVE-2026-132818](https://nvd.nist.gov/vuln/detail/CVE-2026-132818) | Medium | 5.3 | In strongSwan before 6.2.0, a vulnerability in the gmp and botan plugins related to the handling of very large RSA publ… |
+| 2026-12-25 20:18:18 | [CVE-2026-132819](https://nvd.nist.gov/vuln/detail/CVE-2026-132819) | Medium | 5.3 | In strongSwan through 6.2.0, a vulnerability in the ha plugin related to the handling of long IKE and EAP identities ca… |
+| 2026-12-25 20:18:18 | [CVE-2026-132820](https://nvd.nist.gov/vuln/detail/CVE-2026-132820) | High | 8.2 | In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for X.509 extensions can re… |
+| 2026-12-25 20:18:18 | [CVE-2026-132821](https://nvd.nist.gov/vuln/detail/CVE-2026-132821) | Medium | 6.5 | In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of unprotected IKEv1 INFORMATIONAL mes… |
 
 ## Data source
 
