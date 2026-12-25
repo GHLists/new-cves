@@ -9,28 +9,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 07:18 UTC
+## Latest list — 2026-12-25 09:18 UTC
 
-New CVEs published between 2026-12-25 06:20 UTC and 2026-12-25 07:18 UTC.
+New CVEs published between 2026-12-25 08:18 UTC and 2026-12-25 09:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-25T07-18-59-746879Z.csv)
+[Full CSV](data/new-cves-2026-12-25T09-18-45-43268Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-25 07:18:27 | [CVE-2026-143802](https://nvd.nist.gov/vuln/detail/CVE-2026-143802) | Critical | 9.3 | Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted… |
-| 2026-12-25 07:18:30 | [CVE-2026-144099](https://nvd.nist.gov/vuln/detail/CVE-2026-144099) | Medium | 4.3 | Missing Authorization vulnerability in Kings Plugins B2BKing b2bking-wholesale-for-woocommerce allows Exploiting Incorr… |
-| 2026-12-25 07:18:30 | [CVE-2026-152555](https://nvd.nist.gov/vuln/detail/CVE-2026-152555) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Brainstorm Force SureDas… |
-| 2026-12-25 07:18:31 | [CVE-2026-158620](https://nvd.nist.gov/vuln/detail/CVE-2026-158620) | High | 8.6 | This vulnerability exists in the UX4G Select component due to improper sanitization of option labels extracted using th… |
-| 2026-12-25 07:18:31 | [CVE-2026-158621](https://nvd.nist.gov/vuln/detail/CVE-2026-158621) | High | 8.6 | This vulnerability exists in the UX4G context alert component due to improper sanitization of untrusted input supplied… |
-| 2026-12-25 07:18:31 | [CVE-2026-158622](https://nvd.nist.gov/vuln/detail/CVE-2026-158622) | High | 8.6 | This vulnerability exists in the UX4G popover components due to inadequate sanitization of content supplied through com… |
-| 2026-12-25 07:18:31 | [CVE-2026-158623](https://nvd.nist.gov/vuln/detail/CVE-2026-158623) | High | 8.6 | This vulnerability exists in the UX4G Search, Dropdown and Combobox components due to improper sanitization of option l… |
-| 2026-12-25 07:18:32 | [CVE-2026-158624](https://nvd.nist.gov/vuln/detail/CVE-2026-158624) | Medium | 5.3 | This vulnerability exists in UX4G context alert component due to improper validation of values supplied through compone… |
-| 2026-12-25 07:18:32 | [CVE-2026-158625](https://nvd.nist.gov/vuln/detail/CVE-2026-158625) | Medium | 6.9 | This vulnerability exists in UX4G OTP component due to inadequate re-evaluation of the lockout state when it changes at… |
-| 2026-12-25 07:18:32 | [CVE-2026-159360](https://nvd.nist.gov/vuln/detail/CVE-2026-159360) | Medium | 5.5 | A security flaw has been discovered in GuMengYu music-you up to 3.0.1. The impacted element is an unknown function of t… |
-| 2026-12-25 07:18:33 | [CVE-2026-159363](https://nvd.nist.gov/vuln/detail/CVE-2026-159363) | High | 8.7 | A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_tr… |
-| 2026-12-25 07:18:33 | [CVE-2026-159364](https://nvd.nist.gov/vuln/detail/CVE-2026-159364) | High | 8.7 | A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n… |
-| 2026-12-25 07:18:34 | [CVE-2026-159365](https://nvd.nist.gov/vuln/detail/CVE-2026-159365) | Medium | 5.5 | A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_ser… |
-| 2026-12-25 07:18:34 | [CVE-2026-159666](https://nvd.nist.gov/vuln/detail/CVE-2026-159666) | Medium | 4.3 | Cross-Site Request Forgery (CSRF) vulnerability in Getsitecontrol Getsitecontrol — Email Marketing Plugin \| Popup Maker… |
+| 2026-12-25 08:19:03 | [CVE-2026-108508](https://nvd.nist.gov/vuln/detail/CVE-2026-108508) | Medium | 4.2 | An improper access control vulnerability exists in the telephony service module of the ZTE Z80 Ultra product. Successfu… |
+| 2026-12-25 08:19:03 | [CVE-2026-152553](https://nvd.nist.gov/vuln/detail/CVE-2026-152553) | Medium | 5.3 | Missing Authorization vulnerability in Brainstorm Force SureDash suredash allows Exploiting Incorrectly Configured Acce… |
+| 2026-12-25 08:19:03 | [CVE-2026-152557](https://nvd.nist.gov/vuln/detail/CVE-2026-152557) | Medium | 4.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Brainstorm Force SureDas… |
+| 2026-12-25 08:19:04 | [CVE-2026-158846](https://nvd.nist.gov/vuln/detail/CVE-2026-158846) | Medium | 5.1 | Sleipnir Mobile for iPhone / iPad and Sleipnir Mobile for iPhone / iPad Black Edition are affected by a vulnerability i… |
+| 2026-12-25 08:19:04 | [CVE-2026-159105](https://nvd.nist.gov/vuln/detail/CVE-2026-159105) | Medium | 4.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Brainstorm Force SureDas… |
+| 2026-12-25 08:19:04 | [CVE-2026-159312](https://nvd.nist.gov/vuln/detail/CVE-2026-159312) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Brainstorm Force… |
+| 2026-12-25 08:19:04 | [CVE-2026-159390](https://nvd.nist.gov/vuln/detail/CVE-2026-159390) | Medium | 4.3 | Missing Authorization vulnerability in Webba Plugins Webba Booking webba-booking-lite allows Exploiting Incorrectly Con… |
+| 2026-12-25 08:19:04 | [CVE-2026-159538](https://nvd.nist.gov/vuln/detail/CVE-2026-159538) | Medium | 5.5 | A weakness has been identified in OpenAirInterface oai-cn5g-nef up to 1.5.1/2.2.1. The affected element is an unknown f… |
+| 2026-12-25 08:19:05 | [CVE-2026-159539](https://nvd.nist.gov/vuln/detail/CVE-2026-159539) | Medium | 5.5 | A security vulnerability has been detected in OpenAirInterface oai-cn5g-nef up to 2.2.1. The impacted element is the fu… |
+| 2026-12-25 08:19:05 | [CVE-2026-159540](https://nvd.nist.gov/vuln/detail/CVE-2026-159540) | Medium | 5.5 | A vulnerability was detected in OpenAirInterface oai-cn5g-nef up to 2.2.1. This affects the function send_event_exposur… |
+| 2026-12-25 08:19:05 | [CVE-2026-159542](https://nvd.nist.gov/vuln/detail/CVE-2026-159542) | Medium | 5.5 | A vulnerability was found in D-Link DIR-1260 up to 4.0.7. Affected by this vulnerability is an unknown functionality of… |
+| 2026-12-25 08:19:06 | [CVE-2026-159668](https://nvd.nist.gov/vuln/detail/CVE-2026-159668) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Podlove org Podlo… |
+| 2026-12-25 08:19:06 | [CVE-2026-159669](https://nvd.nist.gov/vuln/detail/CVE-2026-159669) | Medium | 5.3 | Missing Authorization vulnerability in Podlove org Podlove Podcast Publisher podlove-podcasting-plugin-for-wordpress al… |
+| 2026-12-25 08:19:06 | [CVE-2026-159670](https://nvd.nist.gov/vuln/detail/CVE-2026-159670) | Medium | 4.3 | Missing Authorization vulnerability in Podlove org Podlove Podcast Publisher podlove-podcasting-plugin-for-wordpress al… |
+| 2026-12-25 08:19:06 | [CVE-2026-159710](https://nvd.nist.gov/vuln/detail/CVE-2026-159710) | Medium | 6.9 | An authorization bypass in the getNotes WebSocket command handler (meshuser.js) in MeshCentral before 1.3.3 allows a re… |
+| 2026-12-25 09:18:00 | [CVE-2026-159313](https://nvd.nist.gov/vuln/detail/CVE-2026-159313) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in AtlasAiDev MCP Se… |
+| 2026-12-25 09:18:00 | [CVE-2026-159543](https://nvd.nist.gov/vuln/detail/CVE-2026-159543) | High | 7.7 | A vulnerability was determined in D-Link DIR-1260 4.0.1. Affected by this issue is some unknown functionality of the co… |
+| 2026-12-25 09:18:00 | [CVE-2026-159544](https://nvd.nist.gov/vuln/detail/CVE-2026-159544) | Low | 2.1 | A vulnerability was identified in D-Link DIR-1260 4.0.1. This affects the function Download of the component anweb. Suc… |
+| 2026-12-25 09:18:01 | [CVE-2026-159545](https://nvd.nist.gov/vuln/detail/CVE-2026-159545) | High | 7.7 | A security flaw has been discovered in D-Link DIR-X3000Z 1.0.3.250716. This vulnerability affects the function urldecod… |
+| 2026-12-25 09:18:01 | [CVE-2026-159653](https://nvd.nist.gov/vuln/detail/CVE-2026-159653) | Medium | 5.5 | A flaw has been found in OpenAirInterface oai-cn5g-amf up to 2.2.2. The affected element is the function handle_itti_me… |
+| 2026-12-25 09:18:02 | [CVE-2026-159677](https://nvd.nist.gov/vuln/detail/CVE-2026-159677) | Medium | 5.3 | Missing Authorization vulnerability in Podlove org Podlove Podcast Publisher podlove-podcasting-plugin-for-wordpress al… |
+| 2026-12-25 09:18:02 | [CVE-2026-94234](https://nvd.nist.gov/vuln/detail/CVE-2026-94234) | High | 8.7 | The EMMA APP has an identity authentication bypass vulnerability. Successful exploitation of this vulnerability may all… |
 
 ## Data source
 
