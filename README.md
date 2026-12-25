@@ -9,24 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 20:22 UTC
+## Latest list — 2026-12-25 23:22 UTC
 
-New CVEs published between 2026-12-25 19:18 UTC and 2026-12-25 20:22 UTC.
+New CVEs published between 2026-12-25 22:20 UTC and 2026-12-25 23:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-25T20-22-17-55468Z.csv)
+[Full CSV](data/new-cves-2026-12-25T23-22-18-080148Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-25 20:18:17 | [CVE-2026-132811](https://nvd.nist.gov/vuln/detail/CVE-2026-132811) | Medium | 6.8 | In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH… |
-| 2026-12-25 20:18:17 | [CVE-2026-132812](https://nvd.nist.gov/vuln/detail/CVE-2026-132812) | Low | 3.1 | In strongSwan before 6.2.0, a vulnerability in libcharon, libstrongswan, and the revocation plugin related to the handl… |
-| 2026-12-25 20:18:17 | [CVE-2026-132813](https://nvd.nist.gov/vuln/detail/CVE-2026-132813) | High | 7.5 | In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a deni… |
-| 2026-12-25 20:18:17 | [CVE-2026-132815](https://nvd.nist.gov/vuln/detail/CVE-2026-132815) | Medium | 6.5 | In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the handling of certificate payloads in hash-an… |
-| 2026-12-25 20:18:18 | [CVE-2026-132816](https://nvd.nist.gov/vuln/detail/CVE-2026-132816) | Medium | 5.3 | In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKEv1 fragments of the initial mess… |
-| 2026-12-25 20:18:18 | [CVE-2026-132817](https://nvd.nist.gov/vuln/detail/CVE-2026-132817) | High | 7.5 | In strongSwan through 6.2.0, a vulnerability in libcharon related to the handling of an INFORMATIONAL request containin… |
-| 2026-12-25 20:18:18 | [CVE-2026-132818](https://nvd.nist.gov/vuln/detail/CVE-2026-132818) | Medium | 5.3 | In strongSwan before 6.2.0, a vulnerability in the gmp and botan plugins related to the handling of very large RSA publ… |
-| 2026-12-25 20:18:18 | [CVE-2026-132819](https://nvd.nist.gov/vuln/detail/CVE-2026-132819) | Medium | 5.3 | In strongSwan through 6.2.0, a vulnerability in the ha plugin related to the handling of long IKE and EAP identities ca… |
-| 2026-12-25 20:18:18 | [CVE-2026-132820](https://nvd.nist.gov/vuln/detail/CVE-2026-132820) | High | 8.2 | In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for X.509 extensions can re… |
-| 2026-12-25 20:18:18 | [CVE-2026-132821](https://nvd.nist.gov/vuln/detail/CVE-2026-132821) | Medium | 6.5 | In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of unprotected IKEv1 INFORMATIONAL mes… |
+| 2026-12-25 23:18:12 | [CVE-2026-108172](https://nvd.nist.gov/vuln/detail/CVE-2026-108172) | Critical | 9.6 | Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplie… |
+| 2026-12-25 23:18:13 | [CVE-2026-111426](https://nvd.nist.gov/vuln/detail/CVE-2026-111426) | Low | 3.1 | In KDE Connect before 26.0.3, malformed packets can flood the D-Bus and freeze the desktop. KDE Connect would emit a D-… |
+| 2026-12-25 23:18:13 | [CVE-2026-111431](https://nvd.nist.gov/vuln/detail/CVE-2026-111431) | Medium | 6.5 | In KDE Connect before 1.37.0 on Android, malformed packets can crash the app, causing a denial of service. It is possib… |
+| 2026-12-25 23:18:13 | [CVE-2026-131961](https://nvd.nist.gov/vuln/detail/CVE-2026-131961) | Low | 2.5 | In KDE Ark before 26.08.3, a crafted archive can write files outside the extraction directory. Ark passes archive entry… |
+| 2026-12-25 23:18:13 | [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | High | 8.0 | In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmind memory corruption when… |
 
 ## Data source
 
