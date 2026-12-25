@@ -9,36 +9,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 06:20 UTC
+## Latest list — 2026-12-25 07:18 UTC
 
-New CVEs published between 2026-12-25 05:19 UTC and 2026-12-25 06:20 UTC.
+New CVEs published between 2026-12-25 06:20 UTC and 2026-12-25 07:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-25T06-20-45-452587Z.csv)
+[Full CSV](data/new-cves-2026-12-25T07-18-59-746879Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-25 05:19:32 | [CVE-2026-159352](https://nvd.nist.gov/vuln/detail/CVE-2026-159352) | Low | 2.1 | A weakness has been identified in OSGeo GDAL up to 3.13.4. Affected is the function NCDFGet1DVar of the file frmts/netc… |
-| 2026-12-25 05:19:34 | [CVE-2026-159353](https://nvd.nist.gov/vuln/detail/CVE-2026-159353) | Medium | 5.5 | A security vulnerability has been detected in ngzxing IntellectKindergarten_Managamenet_System up to e01c2d383d08e78a4b… |
-| 2026-12-25 05:19:34 | [CVE-2026-159354](https://nvd.nist.gov/vuln/detail/CVE-2026-159354) | Low | 1.9 | A vulnerability was detected in GPAC up to 26.07.0. Affected by this issue is the function gf_png_write of the file src… |
-| 2026-12-25 05:19:35 | [CVE-2026-159355](https://nvd.nist.gov/vuln/detail/CVE-2026-159355) | Low | 2.1 | A flaw has been found in libsndfile up to 1.2.2. This affects the function caf_write_header of the file src/caf.c of th… |
-| 2026-12-25 06:18:19 | [CVE-2026-105952](https://nvd.nist.gov/vuln/detail/CVE-2026-105952) |  |  | The Pods WordPress plugin before 3.3.9.3 does not correctly enforce its per-field capability checks on one of its front… |
-| 2026-12-25 06:18:20 | [CVE-2026-105954](https://nvd.nist.gov/vuln/detail/CVE-2026-105954) |  |  | The Pods WordPress plugin before 3.3.9.3 does not perform object-level authorization when saving its front-end form sub… |
-| 2026-12-25 06:18:20 | [CVE-2026-113346](https://nvd.nist.gov/vuln/detail/CVE-2026-113346) | Critical | 9.3 | Missing Critical Step in Authentication in NEC Platforms,Ltd UNIVERGE SV9100 UC Suite V7.7.3 and earlier allows an unau… |
-| 2026-12-25 06:18:21 | [CVE-2026-115737](https://nvd.nist.gov/vuln/detail/CVE-2026-115737) |  |  | The Bigship REST API WordPress plugin before 1.0.11 does not correctly restrict access to several of its REST API route… |
-| 2026-12-25 06:18:21 | [CVE-2026-132059](https://nvd.nist.gov/vuln/detail/CVE-2026-132059) |  |  | The Webcomic WordPress plugin through 5.0.8 does not validate user-supplied request values before unserializing them, a… |
-| 2026-12-25 06:18:21 | [CVE-2026-132066](https://nvd.nist.gov/vuln/detail/CVE-2026-132066) |  |  | The Amazon Product in a Post Plugin WordPress plugin through 5.2.2 does not check authorisation or a nonce before creat… |
-| 2026-12-25 06:18:21 | [CVE-2026-137780](https://nvd.nist.gov/vuln/detail/CVE-2026-137780) |  |  | The Migrate Guru WordPress plugin before 6.86 does not use a network-level capability check on its multisite network ad… |
-| 2026-12-25 06:18:21 | [CVE-2026-141466](https://nvd.nist.gov/vuln/detail/CVE-2026-141466) |  |  | The Ultimate Addons for WPBakery Page Builder WordPress plugin before 3.21.7 does not sanitise and escape the responsiv… |
-| 2026-12-25 06:18:21 | [CVE-2026-141467](https://nvd.nist.gov/vuln/detail/CVE-2026-141467) |  |  | The Ultimate Addons for WPBakery Page Builder WordPress plugin before 3.21.7 does not sanitise and escape the title and… |
-| 2026-12-25 06:18:21 | [CVE-2026-141473](https://nvd.nist.gov/vuln/detail/CVE-2026-141473) |  |  | The Ultimate Addons for WPBakery Page Builder WordPress plugin before 3.21.7 does not validate and escape an attribute… |
-| 2026-12-25 06:18:21 | [CVE-2026-146976](https://nvd.nist.gov/vuln/detail/CVE-2026-146976) |  |  | The Gravity Forms Zero Spam WordPress plugin before 1.10.3 does not sanitise email values that match its email rejectio… |
-| 2026-12-25 06:18:21 | [CVE-2026-152200](https://nvd.nist.gov/vuln/detail/CVE-2026-152200) |  |  | The Kadence Blocks — Page Builder Toolkit for Gutenberg Editor WordPress plugin before 3.9.5 does not check that a form… |
-| 2026-12-25 06:18:21 | [CVE-2026-152202](https://nvd.nist.gov/vuln/detail/CVE-2026-152202) |  |  | The Kadence Blocks — Page Builder Toolkit for Gutenberg Editor WordPress plugin before 3.9.5 does not sanitise and esca… |
-| 2026-12-25 06:18:22 | [CVE-2026-155922](https://nvd.nist.gov/vuln/detail/CVE-2026-155922) |  |  | The WP Database Backup WordPress plugin before 7.18 does not restrict its database backup, download, restore and deleti… |
-| 2026-12-25 06:18:22 | [CVE-2026-159356](https://nvd.nist.gov/vuln/detail/CVE-2026-159356) | Medium | 4.8 | A vulnerability has been found in libsndfile up to 1.2.2. This vulnerability affects the function aiff_rewrite_header o… |
-| 2026-12-25 06:18:22 | [CVE-2026-159357](https://nvd.nist.gov/vuln/detail/CVE-2026-159357) | Medium | 5.5 | A vulnerability was found in ExpressLRS ExpressLRS-Configurator up to 1.8.3. This issue affects the function logFile of… |
-| 2026-12-25 06:18:22 | [CVE-2026-159358](https://nvd.nist.gov/vuln/detail/CVE-2026-159358) | Medium | 5.5 | A vulnerability was determined in ExpressLRS ExpressLRS-Configurator up to 1.8.3. Impacted is an unknown function of th… |
-| 2026-12-25 06:18:22 | [CVE-2026-159359](https://nvd.nist.gov/vuln/detail/CVE-2026-159359) | Medium | 6.9 | A vulnerability was identified in GuMengYu music-you up to 3.0.1. The affected element is an unknown function of the fi… |
+| 2026-12-25 07:18:27 | [CVE-2026-143802](https://nvd.nist.gov/vuln/detail/CVE-2026-143802) | Critical | 9.3 | Authorization Bypass Through User-Controlled Key vulnerability in the Vestel Smart Life API, part of the vendor-hosted… |
+| 2026-12-25 07:18:30 | [CVE-2026-144099](https://nvd.nist.gov/vuln/detail/CVE-2026-144099) | Medium | 4.3 | Missing Authorization vulnerability in Kings Plugins B2BKing b2bking-wholesale-for-woocommerce allows Exploiting Incorr… |
+| 2026-12-25 07:18:30 | [CVE-2026-152555](https://nvd.nist.gov/vuln/detail/CVE-2026-152555) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Brainstorm Force SureDas… |
+| 2026-12-25 07:18:31 | [CVE-2026-158620](https://nvd.nist.gov/vuln/detail/CVE-2026-158620) | High | 8.6 | This vulnerability exists in the UX4G Select component due to improper sanitization of option labels extracted using th… |
+| 2026-12-25 07:18:31 | [CVE-2026-158621](https://nvd.nist.gov/vuln/detail/CVE-2026-158621) | High | 8.6 | This vulnerability exists in the UX4G context alert component due to improper sanitization of untrusted input supplied… |
+| 2026-12-25 07:18:31 | [CVE-2026-158622](https://nvd.nist.gov/vuln/detail/CVE-2026-158622) | High | 8.6 | This vulnerability exists in the UX4G popover components due to inadequate sanitization of content supplied through com… |
+| 2026-12-25 07:18:31 | [CVE-2026-158623](https://nvd.nist.gov/vuln/detail/CVE-2026-158623) | High | 8.6 | This vulnerability exists in the UX4G Search, Dropdown and Combobox components due to improper sanitization of option l… |
+| 2026-12-25 07:18:32 | [CVE-2026-158624](https://nvd.nist.gov/vuln/detail/CVE-2026-158624) | Medium | 5.3 | This vulnerability exists in UX4G context alert component due to improper validation of values supplied through compone… |
+| 2026-12-25 07:18:32 | [CVE-2026-158625](https://nvd.nist.gov/vuln/detail/CVE-2026-158625) | Medium | 6.9 | This vulnerability exists in UX4G OTP component due to inadequate re-evaluation of the lockout state when it changes at… |
+| 2026-12-25 07:18:32 | [CVE-2026-159360](https://nvd.nist.gov/vuln/detail/CVE-2026-159360) | Medium | 5.5 | A security flaw has been discovered in GuMengYu music-you up to 3.0.1. The impacted element is an unknown function of t… |
+| 2026-12-25 07:18:33 | [CVE-2026-159363](https://nvd.nist.gov/vuln/detail/CVE-2026-159363) | High | 8.7 | A weakness has been identified in OpenAirInterface oai-cn5g-amf up to 2.2.2. This affects the function n1_n2_message_tr… |
+| 2026-12-25 07:18:33 | [CVE-2026-159364](https://nvd.nist.gov/vuln/detail/CVE-2026-159364) | High | 8.7 | A security vulnerability has been detected in OpenAirInterface oai-cn5g-amf up to 2.2.1. This impacts the function n1_n… |
+| 2026-12-25 07:18:34 | [CVE-2026-159365](https://nvd.nist.gov/vuln/detail/CVE-2026-159365) | Medium | 5.5 | A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. Affected is the function udr_http2_ser… |
+| 2026-12-25 07:18:34 | [CVE-2026-159666](https://nvd.nist.gov/vuln/detail/CVE-2026-159666) | Medium | 4.3 | Cross-Site Request Forgery (CSRF) vulnerability in Getsitecontrol Getsitecontrol — Email Marketing Plugin \| Popup Maker… |
 
 ## Data source
 
