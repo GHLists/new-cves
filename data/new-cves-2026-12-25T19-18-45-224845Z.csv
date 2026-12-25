@@ -1,0 +1,4 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-25T18:18:58.79Z,CVE-2026-159724,MEDIUM,6.5,Deferred,CWE-862,1,Missing Authorization vulnerability in Groundhogg Groundhogg groundhogg allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Groundhogg: from n/a before 4.14.4.
+2026-12-25T18:18:58.97Z,CVE-2026-159726,MEDIUM,5.3,Deferred,CWE-80,1,Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Groundhogg Groundhogg groundhogg allows Code Injection.This issue affects Groundhogg: from n/a before 4.14.4.
+2026-12-25T18:18:59.153Z,CVE-2026-160039,HIGH,8.8,Received,CWE-271,2,"The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser execution of SQL."
