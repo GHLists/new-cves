@@ -9,46 +9,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 15:18 UTC
+## Latest list — 2026-12-25 16:21 UTC
 
-New CVEs published between 2026-12-25 14:18 UTC and 2026-12-25 15:18 UTC.
+New CVEs published between 2026-12-25 15:18 UTC and 2026-12-25 16:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-25T15-18-48-939993Z.csv)
+[Full CSV](data/new-cves-2026-12-25T16-21-34-045896Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-25 14:19:00 | [CVE-2026-146950](https://nvd.nist.gov/vuln/detail/CVE-2026-146950) | Medium | 6.0 | Time-of-check time-of-use (TOCTOU) race condition vulnerability in TÜBİTAK BİLGEM Pardus Certificate Manager allows Lev… |
-| 2026-12-25 14:19:00 | [CVE-2026-150978](https://nvd.nist.gov/vuln/detail/CVE-2026-150978) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. C… |
-| 2026-12-25 14:19:00 | [CVE-2026-152469](https://nvd.nist.gov/vuln/detail/CVE-2026-152469) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Tyche software Abandoned Cart Lite for WooCommerce woocommerce-aband… |
-| 2026-12-25 14:19:00 | [CVE-2026-152474](https://nvd.nist.gov/vuln/detail/CVE-2026-152474) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ThimPress Thim El… |
-| 2026-12-25 14:19:00 | [CVE-2026-152525](https://nvd.nist.gov/vuln/detail/CVE-2026-152525) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Everestthemes Eve… |
-| 2026-12-25 14:19:01 | [CVE-2026-152531](https://nvd.nist.gov/vuln/detail/CVE-2026-152531) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Noptin Newsletter Team Noptin newsletter-optin-box allows Cross Site… |
-| 2026-12-25 14:19:01 | [CVE-2026-152540](https://nvd.nist.gov/vuln/detail/CVE-2026-152540) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Patrick Posner Si… |
-| 2026-12-25 14:19:01 | [CVE-2026-152554](https://nvd.nist.gov/vuln/detail/CVE-2026-152554) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in KA3 Intelligent D… |
-| 2026-12-25 14:19:01 | [CVE-2026-152559](https://nvd.nist.gov/vuln/detail/CVE-2026-152559) | Medium | 6.5 | Missing Authorization vulnerability in WP Desk Custom Price for WooCommerce custom-price-for-woocommerce allows Exploit… |
-| 2026-12-25 14:19:01 | [CVE-2026-152560](https://nvd.nist.gov/vuln/detail/CVE-2026-152560) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ahmad Majestic Su… |
-| 2026-12-25 14:19:02 | [CVE-2026-152561](https://nvd.nist.gov/vuln/detail/CVE-2026-152561) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Desk Flexible… |
-| 2026-12-25 14:19:02 | [CVE-2026-152573](https://nvd.nist.gov/vuln/detail/CVE-2026-152573) | Medium | 6.5 | Missing Authorization vulnerability in WP Desk Flexible PDF Coupons flexible-coupons allows Exploiting Incorrectly Conf… |
-| 2026-12-25 14:19:02 | [CVE-2026-152578](https://nvd.nist.gov/vuln/detail/CVE-2026-152578) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Webba Plugins Web… |
-| 2026-12-25 14:19:02 | [CVE-2026-152580](https://nvd.nist.gov/vuln/detail/CVE-2026-152580) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Codepeople Appoin… |
-| 2026-12-25 14:19:02 | [CVE-2026-156995](https://nvd.nist.gov/vuln/detail/CVE-2026-156995) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in g5theme Essential… |
-| 2026-12-25 14:19:02 | [CVE-2026-157138](https://nvd.nist.gov/vuln/detail/CVE-2026-157138) | Medium | 6.5 | Missing Authorization vulnerability in Rometheme RomethemeForm For Elementor romethemeform allows Exploiting Incorrectl… |
-| 2026-12-25 14:19:03 | [CVE-2026-157142](https://nvd.nist.gov/vuln/detail/CVE-2026-157142) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in nuagelab Automati… |
-| 2026-12-25 14:19:03 | [CVE-2026-157153](https://nvd.nist.gov/vuln/detail/CVE-2026-157153) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in LeadConnector LeadConnector leadconnector allows Cross Site Request… |
-| 2026-12-25 14:19:03 | [CVE-2026-157189](https://nvd.nist.gov/vuln/detail/CVE-2026-157189) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Conversios Conver… |
-| 2026-12-25 14:19:03 | [CVE-2026-157194](https://nvd.nist.gov/vuln/detail/CVE-2026-157194) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Wp Directory Kit… |
-| 2026-12-25 14:19:03 | [CVE-2026-158153](https://nvd.nist.gov/vuln/detail/CVE-2026-158153) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Jose Mortellaro F… |
-| 2026-12-25 14:19:04 | [CVE-2026-158503](https://nvd.nist.gov/vuln/detail/CVE-2026-158503) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic Ultra Ad… |
-| 2026-12-25 14:19:04 | [CVE-2026-158508](https://nvd.nist.gov/vuln/detail/CVE-2026-158508) | Medium | 6.5 | Missing Authorization vulnerability in BAKKBONE Australia FloristPress bakkbone-florist-companion allows Exploiting Inc… |
-| 2026-12-25 14:19:04 | [CVE-2026-158523](https://nvd.nist.gov/vuln/detail/CVE-2026-158523) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in SEO Squirrly Star… |
-| 2026-12-25 14:19:04 | [CVE-2026-158654](https://nvd.nist.gov/vuln/detail/CVE-2026-158654) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Te… |
-| 2026-12-25 14:19:04 | [CVE-2026-158660](https://nvd.nist.gov/vuln/detail/CVE-2026-158660) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in HivePress HivePre… |
-| 2026-12-25 14:19:05 | [CVE-2026-158662](https://nvd.nist.gov/vuln/detail/CVE-2026-158662) | High | 7.2 | Server-Side Request Forgery (SSRF) vulnerability in bPlugins MailChimp Block block-for-mailchimp allows Server Side Req… |
-| 2026-12-25 14:19:05 | [CVE-2026-158754](https://nvd.nist.gov/vuln/detail/CVE-2026-158754) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BdThemes Ultimate… |
-| 2026-12-25 14:19:05 | [CVE-2026-159712](https://nvd.nist.gov/vuln/detail/CVE-2026-159712) | Low | 2.0 | A vulnerability was identified in Starling Home Hub SHH-01 up to 2025.9.13. This vulnerability affects unknown code. Su… |
-| 2026-12-25 14:19:05 | [CVE-2026-159721](https://nvd.nist.gov/vuln/detail/CVE-2026-159721) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cusmin Absolutely… |
-| 2026-12-25 15:17:58 | [CVE-2026-155565](https://nvd.nist.gov/vuln/detail/CVE-2026-155565) | Medium | 6.6 | Interpretation Conflict vulnerability in TÜBİTAK BİLGEM Pardus Certificate Manager allows Malicious Root Certificate. T… |
-| 2026-12-25 15:17:59 | [CVE-2026-157196](https://nvd.nist.gov/vuln/detail/CVE-2026-157196) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Amauri.IO WPMobil… |
+| 2026-12-25 16:18:29 | [CVE-2026-160020](https://nvd.nist.gov/vuln/detail/CVE-2026-160020) | High | 8.6 | ai-jail 3.8.0 before 3.10.2 contains a protection mechanism failure in --protect-git-metadata that allows sandboxed pro… |
+| 2026-12-25 16:18:29 | [CVE-2026-160021](https://nvd.nist.gov/vuln/detail/CVE-2026-160021) | High | 8.7 | Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that allows authenticated user… |
+| 2026-12-25 16:18:29 | [CVE-2026-160022](https://nvd.nist.gov/vuln/detail/CVE-2026-160022) | High | 7.2 | Taskosaur before 0.1.4 contains an incorrect authorization vulnerability in RolesGuard that allows authenticated users… |
+| 2026-12-25 16:18:29 | [CVE-2026-160023](https://nvd.nist.gov/vuln/detail/CVE-2026-160023) | High | 8.7 | Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in isAllowedCorsOrigin() of the ACN… |
+| 2026-12-25 16:18:30 | [CVE-2026-160024](https://nvd.nist.gov/vuln/detail/CVE-2026-160024) | High | 8.7 | Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API ke… |
+| 2026-12-25 16:18:30 | [CVE-2026-160025](https://nvd.nist.gov/vuln/detail/CVE-2026-160025) | High | 8.7 | Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attackers to authenticate to the apphu… |
+| 2026-12-25 16:18:30 | [CVE-2026-160026](https://nvd.nist.gov/vuln/detail/CVE-2026-160026) | Medium | 6.0 | IoTSharp through 3.6.1 contains an authorization bypass vulnerability in RulesController.SaveDiagram and SaveDiagramV t… |
+| 2026-12-25 16:18:30 | [CVE-2026-160027](https://nvd.nist.gov/vuln/detail/CVE-2026-160027) | High | 7.1 | FastapiAdmin before 3.5.3 contains an authorization bypass vulnerability in CRUDBase.delete that omits the role data_sc… |
+| 2026-12-25 16:18:30 | [CVE-2026-160028](https://nvd.nist.gov/vuln/detail/CVE-2026-160028) | High | 7.0 | barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 contains an out-of-bounds write vulnerability in usb_parse_conf… |
+| 2026-12-25 16:18:30 | [CVE-2026-160029](https://nvd.nist.gov/vuln/detail/CVE-2026-160029) | Medium | 6.9 | Arcjet Python SDK before 1.1.0 contains an uncontrolled recursion vulnerability in its WebAssembly sensitive informatio… |
+| 2026-12-25 16:18:31 | [CVE-2026-160030](https://nvd.nist.gov/vuln/detail/CVE-2026-160030) | Medium | 6.9 | Arcjet Go SDK before 1.0.0-rc.2 contains an incomplete redaction vulnerability in redact.Redact() that applies incorrec… |
+| 2026-12-25 16:18:31 | [CVE-2026-160031](https://nvd.nist.gov/vuln/detail/CVE-2026-160031) | Medium | 6.9 | Arcjet Go SDK before 1.0.0-rc.2 contains an uncontrolled recursion vulnerability in the bundled WebAssembly sensitive i… |
 
 ## Data source
 
