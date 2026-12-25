@@ -9,28 +9,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 11:19 UTC
+## Latest list — 2026-12-25 13:18 UTC
 
-New CVEs published between 2026-12-25 10:19 UTC and 2026-12-25 11:19 UTC.
+New CVEs published between 2026-12-25 12:18 UTC and 2026-12-25 13:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-25T11-19-26-148222Z.csv)
+[Full CSV](data/new-cves-2026-12-25T13-18-45-288755Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-25 11:17:59 | [CVE-2022-51037](https://nvd.nist.gov/vuln/detail/CVE-2022-51037) | High | 8.7 | node-fetch 3.0.0 through 3.3.2 and 4.0.0-beta.1 through 4.0.0-beta.4 contains an uncaught exception vulnerability in th… |
-| 2026-12-25 11:18:00 | [CVE-2023-54429](https://nvd.nist.gov/vuln/detail/CVE-2023-54429) | High | 8.7 | http-proxy 0.5.10 through 1.18.1 contains an uncaught exception vulnerability in setupOutgoing() in lib/http-proxy/comm… |
-| 2026-12-25 11:18:01 | [CVE-2026-108509](https://nvd.nist.gov/vuln/detail/CVE-2026-108509) | Medium | 4.8 | An improper access control vulnerability exists in the multi-screen collaboration module of the ZTE Z80 Ultra product.… |
-| 2026-12-25 11:18:01 | [CVE-2026-159658](https://nvd.nist.gov/vuln/detail/CVE-2026-159658) | Medium | 6.9 | A security flaw has been discovered in emqx neuron 2.13.0/2.13.1/2.14.0/2.14.1/2.15.0. Affected by this vulnerability i… |
-| 2026-12-25 11:18:01 | [CVE-2026-159659](https://nvd.nist.gov/vuln/detail/CVE-2026-159659) | Medium | 5.1 | A weakness has been identified in emqx neuron up to 2.15.0. Affected by this issue is some unknown functionality of the… |
-| 2026-12-25 11:18:02 | [CVE-2026-159660](https://nvd.nist.gov/vuln/detail/CVE-2026-159660) | Medium | 6.9 | A security vulnerability has been detected in COROS APEX 2 Pro up to 3.1808.0. This affects an unknown part of the comp… |
-| 2026-12-25 11:18:02 | [CVE-2026-159661](https://nvd.nist.gov/vuln/detail/CVE-2026-159661) | Medium | 6.9 | A vulnerability was detected in COROS APEX 2 Pro up to 3.1808.0. This vulnerability affects unknown code of the compone… |
-| 2026-12-25 11:18:02 | [CVE-2026-159683](https://nvd.nist.gov/vuln/detail/CVE-2026-159683) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cool Plugins Cryp… |
-| 2026-12-25 11:18:02 | [CVE-2026-159697](https://nvd.nist.gov/vuln/detail/CVE-2026-159697) | High | 8.7 | NocoBase @nocobase/plugin-file-manager before 2.2.65 contains an incorrect authorization vulnerability in the attachmen… |
-| 2026-12-25 11:18:03 | [CVE-2026-159698](https://nvd.nist.gov/vuln/detail/CVE-2026-159698) | High | 8.7 | TastyIgniter ti-theme-orange 4.1.5 before 4.6.2 contains an improper workflow enforcement vulnerability in Checkout::on… |
-| 2026-12-25 11:18:03 | [CVE-2026-159699](https://nvd.nist.gov/vuln/detail/CVE-2026-159699) | Medium | 6.9 | TastyIgniter core 4.0.0 before 4.6.5 contains an authorization bypass vulnerability in ListController::index_onDelete()… |
-| 2026-12-25 11:18:03 | [CVE-2026-159700](https://nvd.nist.gov/vuln/detail/CVE-2026-159700) | Critical | 9.3 | TastyIgniter core 4.0.0 before 4.6.5 contains a stored cross-site scripting vulnerability in the admin Table widget tha… |
-| 2026-12-25 11:18:03 | [CVE-2026-159701](https://nvd.nist.gov/vuln/detail/CVE-2026-159701) | High | 8.6 | TastyIgniter ti-ext-api 4.0.0 before 4.6.6 contains a missing authorization vulnerability in AbstractRepository::setMod… |
-| 2026-12-25 11:18:03 | [CVE-2026-159702](https://nvd.nist.gov/vuln/detail/CVE-2026-159702) | High | 8.7 | TastyIgniter ti-ext-user 4.0.0 before 4.4.3 and core 4.0.0 before 4.6.5 contain a mass assignment privilege escalation… |
+| 2026-12-25 12:19:40 | [CVE-2026-159662](https://nvd.nist.gov/vuln/detail/CVE-2026-159662) | Medium | 5.3 | A flaw has been found in OpenAirInterface oai-cn5g-amf up to 2.1.9/2.2.2. This issue affects the function FiveGSTmsi::e… |
+| 2026-12-25 12:19:40 | [CVE-2026-159684](https://nvd.nist.gov/vuln/detail/CVE-2026-159684) | Medium | 5.3 | Missing Authorization vulnerability in Cool Plugins Cool Formkit Lite extensions-for-elementor-form allows Exploiting I… |
+| 2026-12-25 12:19:40 | [CVE-2026-159713](https://nvd.nist.gov/vuln/detail/CVE-2026-159713) | High | 7.5 | In JetBrains Hub before 2026.3.2121 an unauthenticated DoS attack was possible via recursive field expansion in the RES… |
+| 2026-12-25 12:19:40 | [CVE-2026-159714](https://nvd.nist.gov/vuln/detail/CVE-2026-159714) | High | 8.8 | In JetBrains Hub before 2026.3.2121 group synchronization identified Google Workspace groups by name instead of ID, ena… |
+| 2026-12-25 13:18:08 | [CVE-2026-127070](https://nvd.nist.gov/vuln/detail/CVE-2026-127070) | Medium | 5.5 | Out-of-bounds read vulnerability in TÜBİTAK BİLGEM pardus-pen allows Overread Buffers. This issue affects pardus-pen: b… |
+| 2026-12-25 13:18:08 | [CVE-2026-132134](https://nvd.nist.gov/vuln/detail/CVE-2026-132134) | Low | 3.3 | Out-of-bounds read vulnerability in TÜBİTAK BİLGEM pardus-pen allows Overread Buffers. This issue affects pardus-pen: b… |
+| 2026-12-25 13:18:10 | [CVE-2026-150905](https://nvd.nist.gov/vuln/detail/CVE-2026-150905) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in ThimPress Thim Elementor Kit thim-elementor-kit allows Cross Site Re… |
+| 2026-12-25 13:18:10 | [CVE-2026-152581](https://nvd.nist.gov/vuln/detail/CVE-2026-152581) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Bold Grid weForms… |
+| 2026-12-25 13:18:10 | [CVE-2026-152587](https://nvd.nist.gov/vuln/detail/CVE-2026-152587) | High | 7.5 | Missing Authorization vulnerability in WPIndeed Development Ultimate Membership Pro indeed-membership-pro allows Exploi… |
+| 2026-12-25 13:18:11 | [CVE-2026-157001](https://nvd.nist.gov/vuln/detail/CVE-2026-157001) | Medium | 6.5 | Authorization Bypass Through User-Controlled Key vulnerability in xnau webdesign Participants Database participants-dat… |
+| 2026-12-25 13:18:11 | [CVE-2026-157007](https://nvd.nist.gov/vuln/detail/CVE-2026-157007) | Medium | 6.5 | Missing Authorization vulnerability in Patterns In The Cloud Autoship Cloud for WooCommerce Subscription Products autos… |
+| 2026-12-25 13:18:11 | [CVE-2026-157009](https://nvd.nist.gov/vuln/detail/CVE-2026-157009) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Archetyped Favico… |
+| 2026-12-25 13:18:11 | [CVE-2026-158663](https://nvd.nist.gov/vuln/detail/CVE-2026-158663) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in g5theme Essential… |
 
 ## Data source
 
