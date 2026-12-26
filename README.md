@@ -9,21 +9,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 04:18 UTC
+## Latest list — 2026-12-26 06:18 UTC
 
-New CVEs published between 2026-12-26 03:20 UTC and 2026-12-26 04:18 UTC.
+New CVEs published between 2026-12-26 05:18 UTC and 2026-12-26 06:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-26T04-18-48-16992Z.csv)
+[Full CSV](data/new-cves-2026-12-26T06-18-45-982091Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-26 04:18:12 | [CVE-2026-131919](https://nvd.nist.gov/vuln/detail/CVE-2026-131919) | High | 7.5 | OpenStack Networking-Generic-Switch through 10.2.0 does not sanitize all inputs. By setting crafted network metadata, a… |
-| 2026-12-26 04:18:13 | [CVE-2026-160127](https://nvd.nist.gov/vuln/detail/CVE-2026-160127) | High | 8.7 | wvp-GB28181-pro through v2.7.4-20260107 contains a missing authorization vulnerability in UserApiKeyController that all… |
-| 2026-12-26 04:18:13 | [CVE-2026-160128](https://nvd.nist.gov/vuln/detail/CVE-2026-160128) | High | 8.7 | llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that al… |
-| 2026-12-26 04:18:14 | [CVE-2026-160130](https://nvd.nist.gov/vuln/detail/CVE-2026-160130) | Medium | 5.3 | COROS Sport Watch and Bike Computer Firmware before 3.2108.0 contains a hard-coded credentials vulnerability in the Blu… |
-| 2026-12-26 04:18:14 | [CVE-2026-160131](https://nvd.nist.gov/vuln/detail/CVE-2026-160131) | Critical | 9.3 | @smenikdov/libreoffice-convert before 1.0.6 contains an OS command injection vulnerability in convertWordFiles() that a… |
-| 2026-12-26 04:18:14 | [CVE-2026-160132](https://nvd.nist.gov/vuln/detail/CVE-2026-160132) | High | 8.7 | css-select through 7.0.0 contains an inefficient algorithmic complexity vulnerability in the sibling() matcher in src/g… |
-| 2026-12-26 04:18:14 | [CVE-2026-90666](https://nvd.nist.gov/vuln/detail/CVE-2026-90666) | Medium | 5.5 | Incorrect permission assignment for a critical resource in the Stellar Cyber Agent Sensor for Windows before 6.5.0 allo… |
+| 2026-12-26 05:19:56 | [CVE-2026-100226](https://nvd.nist.gov/vuln/detail/CVE-2026-100226) | High | 7.8 | In Input Leap (aka input-leap) through 3.0.3 on Windows, local users can execute commands as NT AUTHORITY\SYSTEM becaus… |
+| 2026-12-26 05:19:59 | [CVE-2026-50319](https://nvd.nist.gov/vuln/detail/CVE-2026-50319) | Medium | 6.1 | A missing authentication vulnerability in the Stellar Cyber Agent Sensor before 6.4.0 allows a local low-privileged use… |
+| 2026-12-26 05:19:59 | [CVE-2026-50320](https://nvd.nist.gov/vuln/detail/CVE-2026-50320) | Low | 3.3 | Insecure storage of sensor registration metadata in the Stellar Cyber Agent Sensor for Windows before 6.4.0 allows a lo… |
+| 2026-12-26 05:19:59 | [CVE-2026-71196](https://nvd.nist.gov/vuln/detail/CVE-2026-71196) | High | 8.3 | In OpenStack Glance before 32.0.1, the web-download image import method does not restrict destination hosts by default.… |
+| 2026-12-26 05:20:00 | [CVE-2026-78120](https://nvd.nist.gov/vuln/detail/CVE-2026-78120) | High | 7.5 | In HAProxy through 3.4.2, an out-of-bounds write occurs because sample converters advance the sample's data pointer (sm… |
+| 2026-12-26 05:20:00 | [CVE-2026-90661](https://nvd.nist.gov/vuln/detail/CVE-2026-90661) | Low | 3.3 | An "Insertion of sensitive information into a log file" issue in the Stellar Cyber Agent Sensor for Windows before 6.6.… |
+| 2026-12-26 05:20:00 | [CVE-2026-90662](https://nvd.nist.gov/vuln/detail/CVE-2026-90662) | Medium | 6.1 | Incorrect permission assignment on the sensor configuration directory in the Stellar Cyber Agent Sensor for Windows bef… |
+| 2026-12-26 05:20:01 | [CVE-2026-90663](https://nvd.nist.gov/vuln/detail/CVE-2026-90663) | Medium | 5.5 | A protection mechanism failure in the local management and control channel of the Stellar Cyber Agent Sensor for Window… |
+| 2026-12-26 05:20:01 | [CVE-2026-90664](https://nvd.nist.gov/vuln/detail/CVE-2026-90664) | Medium | 5.5 | An "exposure of sensitive information to an unauthorized actor" issue in the Stellar Cyber Agent Sensor for Windows bef… |
+| 2026-12-26 05:20:01 | [CVE-2026-90665](https://nvd.nist.gov/vuln/detail/CVE-2026-90665) | High | 8.2 | OS command injection in the Stellar Cyber Agent Sensor for Windows before 6.6.0 allows a local attacker who can modify… |
+| 2026-12-26 06:17:20 | [CVE-2026-105084](https://nvd.nist.gov/vuln/detail/CVE-2026-105084) | Critical | 9.1 | translate5 before 7.40.6 enables an obsolete worker API endpoint for background processing. |
+| 2026-12-26 06:17:27 | [CVE-2026-71197](https://nvd.nist.gov/vuln/detail/CVE-2026-71197) | High | 7.0 | In OpenStack Glance before 32.0.1, the web-download URI validator does not resolve hostnames before checking them again… |
 
 ## Data source
 
