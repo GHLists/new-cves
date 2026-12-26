@@ -1,0 +1,4 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-26T07:17:19.557Z,CVE-2026-159731,MEDIUM,4.3,Deferred,CWE-862,1,Missing Authorization vulnerability in Designinvento DirectoryPress directorypress allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects DirectoryPress: from n/a before 3.7.2.
+2026-12-26T07:17:21.37Z,CVE-2026-159736,MEDIUM,6.5,Deferred,CWE-79,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Designinvento DirectoryPress directorypress allows Stored XSS.This issue affects DirectoryPress: from n/a before 3.7.2.
+2026-12-26T07:17:21.72Z,CVE-2026-159738,MEDIUM,6.5,Deferred,CWE-79,1,Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Speedo Team Members wps-team allows Stored XSS.This issue affects Team Members: from n/a before 5.0.0.
