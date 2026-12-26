@@ -9,33 +9,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 17:18 UTC
+## Latest list — 2026-12-26 18:22 UTC
 
-New CVEs published between 2026-12-26 16:22 UTC and 2026-12-26 17:18 UTC.
+New CVEs published between 2026-12-26 17:18 UTC and 2026-12-26 18:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-26T17-18-46-567537Z.csv)
+[Full CSV](data/new-cves-2026-12-26T18-22-34-041307Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-26 17:17:21 | [CVE-2026-155584](https://nvd.nist.gov/vuln/detail/CVE-2026-155584) | High | 8.8 | Joomla Extension - stackideas.com - Unauthenticated access to administrator controllers through the AJAX endpoint in Ea… |
-| 2026-12-26 17:17:22 | [CVE-2026-155701](https://nvd.nist.gov/vuln/detail/CVE-2026-155701) | Medium | 5.3 | Joomla Extension - stackideas.com - Unauthenticated stored XSS in the BBCode parser and attachment names in EasyDiscuss… |
-| 2026-12-26 17:17:22 | [CVE-2026-155702](https://nvd.nist.gov/vuln/detail/CVE-2026-155702) | High | 7.2 | Joomla Extension - stackideas.com - Arbitrary file deletion through the profile avatar in EasyDiscuss extension 1.0.0-5… |
-| 2026-12-26 17:17:22 | [CVE-2026-156679](https://nvd.nist.gov/vuln/detail/CVE-2026-156679) | Medium | 6.9 | Joomla Extension - stackideas.com - Missing authorization for editing replies and approving pending posts in EasyDiscus… |
-| 2026-12-26 17:17:22 | [CVE-2026-156680](https://nvd.nist.gov/vuln/detail/CVE-2026-156680) | Medium | 6.9 | Joomla Extension - stackideas.com - Disclosure of private and password-protected posts in EasyDiscuss extension 1.0.0-5… |
-| 2026-12-26 17:17:23 | [CVE-2026-156681](https://nvd.nist.gov/vuln/detail/CVE-2026-156681) | Medium | 6.9 | Joomla Extension - stackideas.com - Disclosure of attachment thumbnails of restricted posts in EasyDiscuss extension 1.… |
-| 2026-12-26 17:17:23 | [CVE-2026-156682](https://nvd.nist.gov/vuln/detail/CVE-2026-156682) | Medium | 6.3 | Joomla Extension - stackideas.com - Disclosure of attachments of restricted posts stored on Amazon S3 in EasyDiscuss ex… |
-| 2026-12-26 17:17:23 | [CVE-2026-156683](https://nvd.nist.gov/vuln/detail/CVE-2026-156683) | Medium | 5.3 | Joomla Extension - stackideas.com - Missing ownership check in the profile form in EasyDiscuss extension 1.0.0-5.0.20 -… |
-| 2026-12-26 17:17:23 | [CVE-2026-156684](https://nvd.nist.gov/vuln/detail/CVE-2026-156684) | Medium | 5.9 | Joomla Extension - stackideas.com - Plaintext storage of passwords changed through the profile form in EasyDiscuss exte… |
-| 2026-12-26 17:17:23 | [CVE-2026-156686](https://nvd.nist.gov/vuln/detail/CVE-2026-156686) | High | 8.6 | Joomla Extension - joomsky.com - Resume takeover through the submitted user id in JS Jobs extension 1.0.0-1.5.9 - The r… |
-| 2026-12-26 17:17:23 | [CVE-2026-156688](https://nvd.nist.gov/vuln/detail/CVE-2026-156688) | Medium | 5.1 | Joomla Extension - joomsky.com - Reflected XSS in the job list in JS Jobs extension 1.4.8-1.5.9 - The cat and cd reques… |
-| 2026-12-26 17:17:23 | [CVE-2026-156689](https://nvd.nist.gov/vuln/detail/CVE-2026-156689) | Medium | 5.1 | Joomla Extension - joomsky.com - Data erasure request in the name of another user in JS Jobs extension 1.0.0-1.5.9 - An… |
-| 2026-12-26 17:17:23 | [CVE-2026-156690](https://nvd.nist.gov/vuln/detail/CVE-2026-156690) | Medium | 6.9 | Joomla Extension - joomsky.com - User enumeration through the user detail check in JS Jobs extension 1.5.9-1.5.9 - The… |
-| 2026-12-26 17:17:24 | [CVE-2026-156692](https://nvd.nist.gov/vuln/detail/CVE-2026-156692) | Critical | 9.3 | Joomla Extension - stackideas.com - Unauthenticated SQL injection in comment loading in EasyDiscuss extension 1.0.0-5.0… |
-| 2026-12-26 17:17:24 | [CVE-2026-156694](https://nvd.nist.gov/vuln/detail/CVE-2026-156694) | High | 8.6 | Joomla Extension - vcmb.fr - PHP code injection through element values in the QuickMode form editor in BreezingForms NG… |
-| 2026-12-26 17:17:24 | [CVE-2026-156695](https://nvd.nist.gov/vuln/detail/CVE-2026-156695) | High | 8.2 | Joomla Extension - vcmb.fr - Unprotected storage of files uploaded through the HTML5 uploader in BreezingForms NG exten… |
-| 2026-12-26 17:17:24 | [CVE-2026-156696](https://nvd.nist.gov/vuln/detail/CVE-2026-156696) | Medium | 6.9 | Joomla Extension - vcmb.fr - Arbitrary file disclosure through the mailback attachment of the QuickMode form editor in… |
-| 2026-12-26 17:17:24 | [CVE-2026-156699](https://nvd.nist.gov/vuln/detail/CVE-2026-156699) | High | 8.8 | Joomla Extension - boldt-webservice.de - Unauthenticated modification and deletion of subscriber records in BwPostman e… |
-| 2026-12-26 17:17:24 | [CVE-2026-160079](https://nvd.nist.gov/vuln/detail/CVE-2026-160079) | Medium | 5.5 | A vulnerability was determined in langgenius dify 1.20.0/1.21.0. This issue affects the function resolve_binding_path o… |
+| 2026-12-26 18:18:58 | [CVE-2026-156685](https://nvd.nist.gov/vuln/detail/CVE-2026-156685) | High | 8.7 | Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 -… |
+| 2026-12-26 18:18:59 | [CVE-2026-156687](https://nvd.nist.gov/vuln/detail/CVE-2026-156687) | High | 8.7 | Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, l… |
+| 2026-12-26 18:18:59 | [CVE-2026-156691](https://nvd.nist.gov/vuln/detail/CVE-2026-156691) | Critical | 9.2 | Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs… |
+| 2026-12-26 18:18:59 | [CVE-2026-156700](https://nvd.nist.gov/vuln/detail/CVE-2026-156700) | High | 8.3 | Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extens… |
+| 2026-12-26 18:18:59 | [CVE-2026-156701](https://nvd.nist.gov/vuln/detail/CVE-2026-156701) | Medium | 6.3 | Joomla Extension - hikashop.com - Guest orders attached to registered customers in the PayPal Express payment plugin in… |
+| 2026-12-26 18:18:59 | [CVE-2026-157922](https://nvd.nist.gov/vuln/detail/CVE-2026-157922) | High | 8.6 | Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6… |
+| 2026-12-26 18:19:00 | [CVE-2026-160329](https://nvd.nist.gov/vuln/detail/CVE-2026-160329) | High | 7.1 | Django-CRM through 3.1.1 contains a server-side template injection vulnerability in signature_preview() that renders us… |
+| 2026-12-26 18:19:00 | [CVE-2026-160330](https://nvd.nist.gov/vuln/detail/CVE-2026-160330) | High | 7.1 | Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render… |
+| 2026-12-26 18:19:00 | [CVE-2026-160331](https://nvd.nist.gov/vuln/detail/CVE-2026-160331) | Low | 2.3 | Shelf.nu before 2.5.1 contains an authorization bypass vulnerability in the createAsset and updateAsset services that a… |
+| 2026-12-26 18:19:00 | [CVE-2026-160332](https://nvd.nist.gov/vuln/detail/CVE-2026-160332) | High | 7.7 | Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket… |
+| 2026-12-26 18:19:00 | [CVE-2026-160333](https://nvd.nist.gov/vuln/detail/CVE-2026-160333) | High | 7.2 | Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook… |
 
 ## Data source
 
