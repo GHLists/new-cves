@@ -9,20 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 10:20 UTC
+## Latest list — 2026-12-26 11:20 UTC
 
-New CVEs published between 2026-12-26 09:18 UTC and 2026-12-26 10:20 UTC.
+New CVEs published between 2026-12-26 10:20 UTC and 2026-12-26 11:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-26T10-20-22-401532Z.csv)
+[Full CSV](data/new-cves-2026-12-26T11-20-46-462351Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-26 10:17:50 | [CVE-2026-152341](https://nvd.nist.gov/vuln/detail/CVE-2026-152341) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in ThemeGrill Masteriyo - LMS learning-management-system allows Cross S… |
-| 2026-12-26 10:17:51 | [CVE-2026-158751](https://nvd.nist.gov/vuln/detail/CVE-2026-158751) | Medium | 6.5 | Missing Authorization vulnerability in Jose Mortellaro Freesoul Deactivate Plugins – Plugin manager and cleanup freesou… |
-| 2026-12-26 10:17:51 | [CVE-2026-158772](https://nvd.nist.gov/vuln/detail/CVE-2026-158772) | High | 8.8 | Deserialization of Untrusted Data vulnerability in AtlasAiDev Text To Speech TTS Accessibility text-to-audio allows Obj… |
-| 2026-12-26 10:17:52 | [CVE-2026-159106](https://nvd.nist.gov/vuln/detail/CVE-2026-159106) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Muralidharan Rama… |
-| 2026-12-26 10:17:52 | [CVE-2026-159300](https://nvd.nist.gov/vuln/detail/CVE-2026-159300) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Rymera Web Co WC… |
-| 2026-12-26 10:17:52 | [CVE-2026-159307](https://nvd.nist.gov/vuln/detail/CVE-2026-159307) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Rymera Web Co WC… |
+| 2026-12-26 11:17:25 | [CVE-2026-105063](https://nvd.nist.gov/vuln/detail/CVE-2026-105063) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in yalla ya! Simple… |
+| 2026-12-26 11:17:26 | [CVE-2026-156663](https://nvd.nist.gov/vuln/detail/CVE-2026-156663) | High | 8.7 | Improper Validation of Specified Quantity in Input (CWE-1284) in go-parsesyslog, in rfc5424/rfc5424.go, from 0.3.0 befo… |
+| 2026-12-26 11:17:26 | [CVE-2026-157195](https://nvd.nist.gov/vuln/detail/CVE-2026-157195) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Stiofan UsersWP u… |
+| 2026-12-26 11:17:26 | [CVE-2026-158522](https://nvd.nist.gov/vuln/detail/CVE-2026-158522) | Medium | 5.3 | Insufficient Verification of Data Authenticity vulnerability in yalla ya! Simple Payment simple-payment allows Manipula… |
+| 2026-12-26 11:17:27 | [CVE-2026-159303](https://nvd.nist.gov/vuln/detail/CVE-2026-159303) | Medium | 6.5 | Missing Authorization vulnerability in WEN Solutions WP Travel wp-travel allows Exploiting Incorrectly Configured Acces… |
+| 2026-12-26 11:17:27 | [CVE-2026-160075](https://nvd.nist.gov/vuln/detail/CVE-2026-160075) | Medium | 5.5 | A vulnerability was detected in ThinkCMF up to 8.0.1. Affected by this vulnerability is the function userInfo of the fi… |
 
 ## Data source
 
