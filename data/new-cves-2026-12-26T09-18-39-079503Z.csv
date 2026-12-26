@@ -1,0 +1,2 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-26T09:17:19.173Z,CVE-2026-159023,HIGH,8.8,Deferred,CWE-352,1,Cross-Site Request Forgery (CSRF) vulnerability in Xfinitysoft Order Limit for WooCommerce wc-order-limit-lite allows Cross Site Request Forgery.This issue affects Order Limit for WooCommerce: from n/a before 4.0.2.
