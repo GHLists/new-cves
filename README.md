@@ -9,19 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 23:22 UTC
+## Latest list — 2026-12-26 00:20 UTC
 
-New CVEs published between 2026-12-25 22:20 UTC and 2026-12-25 23:22 UTC.
+New CVEs published between 2026-12-25 23:22 UTC and 2026-12-26 00:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-25T23-22-18-080148Z.csv)
+[Full CSV](data/new-cves-2026-12-26T00-20-49-872979Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-25 23:18:12 | [CVE-2026-108172](https://nvd.nist.gov/vuln/detail/CVE-2026-108172) | Critical | 9.6 | Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplie… |
-| 2026-12-25 23:18:13 | [CVE-2026-111426](https://nvd.nist.gov/vuln/detail/CVE-2026-111426) | Low | 3.1 | In KDE Connect before 26.0.3, malformed packets can flood the D-Bus and freeze the desktop. KDE Connect would emit a D-… |
-| 2026-12-25 23:18:13 | [CVE-2026-111431](https://nvd.nist.gov/vuln/detail/CVE-2026-111431) | Medium | 6.5 | In KDE Connect before 1.37.0 on Android, malformed packets can crash the app, causing a denial of service. It is possib… |
-| 2026-12-25 23:18:13 | [CVE-2026-131961](https://nvd.nist.gov/vuln/detail/CVE-2026-131961) | Low | 2.5 | In KDE Ark before 26.08.3, a crafted archive can write files outside the extraction directory. Ark passes archive entry… |
-| 2026-12-25 23:18:13 | [CVE-2026-144715](https://nvd.nist.gov/vuln/detail/CVE-2026-144715) | High | 8.0 | In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmind memory corruption when… |
+| 2026-12-26 00:18:26 | [CVE-2026-110355](https://nvd.nist.gov/vuln/detail/CVE-2026-110355) | Critical | 9.2 | In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly in… |
+| 2026-12-26 00:18:27 | [CVE-2026-112890](https://nvd.nist.gov/vuln/detail/CVE-2026-112890) | Critical | 9.3 | InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection. |
+| 2026-12-26 00:18:27 | [CVE-2026-124454](https://nvd.nist.gov/vuln/detail/CVE-2026-124454) | High | 8.1 | KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document because of a use-after-free. |
+| 2026-12-26 00:18:27 | [CVE-2026-150061](https://nvd.nist.gov/vuln/detail/CVE-2026-150061) | Critical | 9.1 | Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an inpu… |
+| 2026-12-26 00:18:27 | [CVE-2026-150062](https://nvd.nist.gov/vuln/detail/CVE-2026-150062) | Critical | 9.8 | Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT,… |
+| 2026-12-26 00:18:28 | [CVE-2026-90649](https://nvd.nist.gov/vuln/detail/CVE-2026-90649) | Medium | 5.3 | YoSmart Raedius 2.0.6 through 2.2.x before 2.2.5.4 mishandles authorization for the "GET /api/project/{projectId}/plan"… |
 
 ## Data source
 
