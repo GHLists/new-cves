@@ -9,20 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 00:20 UTC
+## Latest list — 2026-12-26 01:21 UTC
 
-New CVEs published between 2026-12-25 23:22 UTC and 2026-12-26 00:20 UTC.
+New CVEs published between 2026-12-26 00:20 UTC and 2026-12-26 01:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-26T00-20-49-872979Z.csv)
+[Full CSV](data/new-cves-2026-12-26T01-21-25-25511Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-26 00:18:26 | [CVE-2026-110355](https://nvd.nist.gov/vuln/detail/CVE-2026-110355) | Critical | 9.2 | In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly in… |
-| 2026-12-26 00:18:27 | [CVE-2026-112890](https://nvd.nist.gov/vuln/detail/CVE-2026-112890) | Critical | 9.3 | InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection. |
-| 2026-12-26 00:18:27 | [CVE-2026-124454](https://nvd.nist.gov/vuln/detail/CVE-2026-124454) | High | 8.1 | KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document because of a use-after-free. |
-| 2026-12-26 00:18:27 | [CVE-2026-150061](https://nvd.nist.gov/vuln/detail/CVE-2026-150061) | Critical | 9.1 | Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an inpu… |
-| 2026-12-26 00:18:27 | [CVE-2026-150062](https://nvd.nist.gov/vuln/detail/CVE-2026-150062) | Critical | 9.8 | Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT,… |
-| 2026-12-26 00:18:28 | [CVE-2026-90649](https://nvd.nist.gov/vuln/detail/CVE-2026-90649) | Medium | 5.3 | YoSmart Raedius 2.0.6 through 2.2.x before 2.2.5.4 mishandles authorization for the "GET /api/project/{projectId}/plan"… |
+| 2026-12-26 01:18:00 | [CVE-2026-103052](https://nvd.nist.gov/vuln/detail/CVE-2026-103052) | Critical | 9.8 | In RSA Authentication Manager before 8.9 P4, there is an unauthenticated remote code execution chain in the CT-KIP web… |
+| 2026-12-26 01:18:00 | [CVE-2026-109079](https://nvd.nist.gov/vuln/detail/CVE-2026-109079) | High | 7.1 | Samsung Magician 8.1 through 9.0.1 improperly exposes privileged IPC functionality to untrusted web content, which may… |
+| 2026-12-26 01:18:00 | [CVE-2026-111437](https://nvd.nist.gov/vuln/detail/CVE-2026-111437) | Medium | 6.5 | IntegerWidget.clean() in import_export/widgets.py in django-import-export 2.7.0 through 4.x before 4.4.3 processes nume… |
+| 2026-12-26 01:18:00 | [CVE-2026-111796](https://nvd.nist.gov/vuln/detail/CVE-2026-111796) | High | 8.9 | SPIP 4.4.25 contains an unauthenticated stored (persistent) cross-site scripting (XSS) vulnerability in its forum compo… |
+| 2026-12-26 01:18:01 | [CVE-2026-159082](https://nvd.nist.gov/vuln/detail/CVE-2026-159082) | Medium | 6.7 | CVE Lite CLI is a command-line tool that scans JavaScript, TypeScript, and Python projects for vulnerable dependencies.… |
 
 ## Data source
 
