@@ -9,25 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 18:22 UTC
+## Latest list — 2026-12-26 19:20 UTC
 
-New CVEs published between 2026-12-26 17:18 UTC and 2026-12-26 18:22 UTC.
+New CVEs published between 2026-12-26 18:22 UTC and 2026-12-26 19:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-26T18-22-34-041307Z.csv)
+[Full CSV](data/new-cves-2026-12-26T19-20-47-748428Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-26 18:18:58 | [CVE-2026-156685](https://nvd.nist.gov/vuln/detail/CVE-2026-156685) | High | 8.7 | Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 -… |
-| 2026-12-26 18:18:59 | [CVE-2026-156687](https://nvd.nist.gov/vuln/detail/CVE-2026-156687) | High | 8.7 | Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, l… |
-| 2026-12-26 18:18:59 | [CVE-2026-156691](https://nvd.nist.gov/vuln/detail/CVE-2026-156691) | Critical | 9.2 | Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs… |
-| 2026-12-26 18:18:59 | [CVE-2026-156700](https://nvd.nist.gov/vuln/detail/CVE-2026-156700) | High | 8.3 | Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extens… |
-| 2026-12-26 18:18:59 | [CVE-2026-156701](https://nvd.nist.gov/vuln/detail/CVE-2026-156701) | Medium | 6.3 | Joomla Extension - hikashop.com - Guest orders attached to registered customers in the PayPal Express payment plugin in… |
-| 2026-12-26 18:18:59 | [CVE-2026-157922](https://nvd.nist.gov/vuln/detail/CVE-2026-157922) | High | 8.6 | Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6… |
-| 2026-12-26 18:19:00 | [CVE-2026-160329](https://nvd.nist.gov/vuln/detail/CVE-2026-160329) | High | 7.1 | Django-CRM through 3.1.1 contains a server-side template injection vulnerability in signature_preview() that renders us… |
-| 2026-12-26 18:19:00 | [CVE-2026-160330](https://nvd.nist.gov/vuln/detail/CVE-2026-160330) | High | 7.1 | Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render… |
-| 2026-12-26 18:19:00 | [CVE-2026-160331](https://nvd.nist.gov/vuln/detail/CVE-2026-160331) | Low | 2.3 | Shelf.nu before 2.5.1 contains an authorization bypass vulnerability in the createAsset and updateAsset services that a… |
-| 2026-12-26 18:19:00 | [CVE-2026-160332](https://nvd.nist.gov/vuln/detail/CVE-2026-160332) | High | 7.7 | Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket… |
-| 2026-12-26 18:19:00 | [CVE-2026-160333](https://nvd.nist.gov/vuln/detail/CVE-2026-160333) | High | 7.2 | Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook… |
+| 2026-12-26 19:17:59 | [CVE-2026-158706](https://nvd.nist.gov/vuln/detail/CVE-2026-158706) | Medium | 6.9 | Joomla Extension - extensionsforjoomla.com - Unauthenticated creation and overwriting of text files in E4J - Monetico C… |
 
 ## Data source
 
