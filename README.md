@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 19:20 UTC
+## Latest list — 2026-12-26 20:20 UTC
 
-New CVEs published between 2026-12-26 18:22 UTC and 2026-12-26 19:20 UTC.
+New CVEs published between 2026-12-26 19:20 UTC and 2026-12-26 20:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-26T19-20-47-748428Z.csv)
+[Full CSV](data/new-cves-2026-12-26T20-20-55-49552Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-26 19:17:59 | [CVE-2026-158706](https://nvd.nist.gov/vuln/detail/CVE-2026-158706) | Medium | 6.9 | Joomla Extension - extensionsforjoomla.com - Unauthenticated creation and overwriting of text files in E4J - Monetico C… |
+| 2026-12-26 20:18:31 | [CVE-2026-160384](https://nvd.nist.gov/vuln/detail/CVE-2026-160384) | Medium | 5.3 | Pandora generates document previews by opening uploaded documents with LibreOffice through the unoserver launcher (bin/… |
 
 ## Data source
 
