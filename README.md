@@ -9,19 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 09:19 UTC
+## Latest list — 2026-12-27 10:22 UTC
 
-New CVEs published between 2026-12-27 08:19 UTC and 2026-12-27 09:19 UTC.
+New CVEs published between 2026-12-27 09:19 UTC and 2026-12-27 10:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-27T09-19-56-155696Z.csv)
+[Full CSV](data/new-cves-2026-12-27T10-22-30-420843Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-27 09:18:05 | [CVE-2026-159405](https://nvd.nist.gov/vuln/detail/CVE-2026-159405) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Supsystic Contact… |
-| 2026-12-27 09:18:05 | [CVE-2026-160159](https://nvd.nist.gov/vuln/detail/CVE-2026-160159) | Medium | 5.5 | A vulnerability was determined in BrodyGaudel bank up to 7998b9b18c4be74fb1058eb545cbbec4893158a1. The impacted element… |
-| 2026-12-27 09:18:06 | [CVE-2026-160160](https://nvd.nist.gov/vuln/detail/CVE-2026-160160) | Medium | 5.5 | A vulnerability was identified in geekape geek-navigation up to f5b0bcbe1d8f3ff12e454f7e5858554999a203c7. This affects… |
-| 2026-12-27 09:18:06 | [CVE-2026-160161](https://nvd.nist.gov/vuln/detail/CVE-2026-160161) | Medium | 5.5 | A security flaw has been discovered in DJWOMS blog_FastAPI up to f584634a2cd410904df6a7d9478044d269737a91. This impacts… |
-| 2026-12-27 09:18:06 | [CVE-2026-160162](https://nvd.nist.gov/vuln/detail/CVE-2026-160162) | Medium | 5.5 | A weakness has been identified in DJWOMS useful up to 051e1c0b676e241d143d1b17ab119b916ca00384. Affected is an unknown… |
+| 2026-12-27 10:18:01 | [CVE-2026-159316](https://nvd.nist.gov/vuln/detail/CVE-2026-159316) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Patrick Posner Si… |
+| 2026-12-27 10:18:01 | [CVE-2026-160163](https://nvd.nist.gov/vuln/detail/CVE-2026-160163) | Medium | 5.5 | A security vulnerability has been detected in DEENUU1 property-aggregator up to 87f67c9ed9572bad3a58fb6153fa890b2585641… |
+| 2026-12-27 10:18:01 | [CVE-2026-160164](https://nvd.nist.gov/vuln/detail/CVE-2026-160164) | Medium | 5.5 | A vulnerability was detected in go-eagle eagle up to b1301b093ebe53e2e12040e1c83f3a65e5b1ab4a. Affected by this issue i… |
+| 2026-12-27 10:18:02 | [CVE-2026-160165](https://nvd.nist.gov/vuln/detail/CVE-2026-160165) | Medium | 5.5 | A flaw has been found in fantasticit think up to d620a02623d6d3ae39ee9ee7295f8c10dad9a3e2. This affects an unknown part… |
+| 2026-12-27 10:18:02 | [CVE-2026-160166](https://nvd.nist.gov/vuln/detail/CVE-2026-160166) | Medium | 5.5 | A vulnerability has been found in blackholll loonflow up to 3.2.3. This vulnerability affects unknown code of the file… |
 
 ## Data source
 
