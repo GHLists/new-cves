@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 11:22 UTC
+## Latest list — 2026-12-27 12:22 UTC
 
-New CVEs published between 2026-12-27 10:22 UTC and 2026-12-27 11:22 UTC.
+New CVEs published between 2026-12-27 11:22 UTC and 2026-12-27 12:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-27T11-22-07-455344Z.csv)
+[Full CSV](data/new-cves-2026-12-27T12-22-43-008242Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-27 11:17:58 | [CVE-2026-160167](https://nvd.nist.gov/vuln/detail/CVE-2026-160167) | Medium | 5.5 | A vulnerability was found in TastSong CrazyCar up to 9.6.0. This issue affects some unknown processing of the file Craz… |
-| 2026-12-27 11:18:02 | [CVE-2026-160168](https://nvd.nist.gov/vuln/detail/CVE-2026-160168) | Medium | 5.5 | A vulnerability was determined in lfb nodejs-koa-blog up to da843d1e6a8fbb741f559884dc19d6b293d3fc64. Impacted is an un… |
-| 2026-12-27 11:18:03 | [CVE-2026-160170](https://nvd.nist.gov/vuln/detail/CVE-2026-160170) | Low | 2.1 | A security flaw has been discovered in JeecgBoot up to 3.9.6. The impacted element is the function setImportSysUserMap/… |
-| 2026-12-27 11:18:03 | [CVE-2026-160169](https://nvd.nist.gov/vuln/detail/CVE-2026-160169) | Low | 2.1 | A vulnerability was identified in itsourcecode Online Accreditation Management System 1.0. The affected element is an u… |
+| 2026-12-27 12:19:13 | [CVE-2026-160171](https://nvd.nist.gov/vuln/detail/CVE-2026-160171) | Low | 2.1 | A weakness has been identified in Open5GS 2.7.7/2.8.0. This affects the function ogs_sbi_bitrate_from_string of the fil… |
+| 2026-12-27 12:19:13 | [CVE-2026-160172](https://nvd.nist.gov/vuln/detail/CVE-2026-160172) | Medium | 5.5 | A security vulnerability has been detected in koala-framework up to 5.4. This impacts the function getFileContents of t… |
+| 2026-12-27 12:19:13 | [CVE-2026-160173](https://nvd.nist.gov/vuln/detail/CVE-2026-160173) | Low | 2.1 | A vulnerability was detected in koala-framework up to 5.4. Affected is the function __get of the file Kwf/Model/Db/Row.… |
+| 2026-12-27 12:19:14 | [CVE-2026-160174](https://nvd.nist.gov/vuln/detail/CVE-2026-160174) | Low | 2.9 | A flaw has been found in D-Link DCS-1100 and DCS-1130L 1.08.8707. Affected by this vulnerability is an unknown function… |
 
 ## Data source
 
