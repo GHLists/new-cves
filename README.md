@@ -9,18 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 15:21 UTC
+## Latest list — 2026-12-27 17:22 UTC
 
-New CVEs published between 2026-12-27 14:20 UTC and 2026-12-27 15:21 UTC.
+New CVEs published between 2026-12-27 16:19 UTC and 2026-12-27 17:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-27T15-21-21-800555Z.csv)
+[Full CSV](data/new-cves-2026-12-27T17-22-11-8845Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-27 15:18:07 | [CVE-2026-160183](https://nvd.nist.gov/vuln/detail/CVE-2026-160183) | Medium | 5.5 | A vulnerability has been found in StacklokLabs model-context-shell up to 0.0.8. Affected is the function validate_comma… |
-| 2026-12-27 15:18:07 | [CVE-2026-160184](https://nvd.nist.gov/vuln/detail/CVE-2026-160184) | High | 7.4 | A vulnerability was found in HestiaCP up to 1.10.5. Affected by this vulnerability is an unknown functionality of the f… |
-| 2026-12-27 15:18:08 | [CVE-2026-160185](https://nvd.nist.gov/vuln/detail/CVE-2026-160185) | High | 8.6 | A vulnerability was determined in HestiaCP up to 1.10.5. Affected by this issue is some unknown functionality of the fi… |
-| 2026-12-27 15:18:08 | [CVE-2026-160588](https://nvd.nist.gov/vuln/detail/CVE-2026-160588) | Medium | 6.9 | OverblogGraphQLBundle 1.0.0 before 1.11.0 contains an access control vulnerability that allows GraphQL clients to query… |
+| 2026-12-27 16:19:03 | [CVE-2026-160186](https://nvd.nist.gov/vuln/detail/CVE-2026-160186) | Low | 2.1 | A vulnerability was identified in yaagl yet-another-anime-game-launcher up to 0.4.1. This affects the function download… |
+| 2026-12-27 16:19:03 | [CVE-2026-160187](https://nvd.nist.gov/vuln/detail/CVE-2026-160187) | Medium | 5.5 | A security flaw has been discovered in enricoros big-AGI up to 2.1.1. This vulnerability affects the function openAIAcc… |
+| 2026-12-27 16:19:03 | [CVE-2026-160188](https://nvd.nist.gov/vuln/detail/CVE-2026-160188) | Medium | 6.9 | A weakness has been identified in appleboy Gorush up to 1.23.0. This issue affects the function routerEngine of the fil… |
+| 2026-12-27 16:19:04 | [CVE-2026-160192](https://nvd.nist.gov/vuln/detail/CVE-2026-160192) | Medium | 6.9 | A security vulnerability has been detected in WonderCMS up to 3.7.1. Impacted is the function createDb of the file inde… |
+| 2026-12-27 17:17:59 | [CVE-2026-160193](https://nvd.nist.gov/vuln/detail/CVE-2026-160193) | Low | 2.9 | A vulnerability was detected in Ylianst MeshCentral up to 1.3.1. The affected element is the function PerformWSSessionI… |
+| 2026-12-27 17:17:59 | [CVE-2026-160194](https://nvd.nist.gov/vuln/detail/CVE-2026-160194) | Low | 2.1 | A flaw has been found in koala-framework up to 5.4. The impacted element is the function redirect of the file Kwf/Util/… |
+| 2026-12-27 17:17:59 | [CVE-2026-160195](https://nvd.nist.gov/vuln/detail/CVE-2026-160195) | Low | 2.0 | A vulnerability has been found in matrix-org matrix-rust-sdk up to 0.19.x. This affects the function MatrixDriver::send… |
+| 2026-12-27 17:18:00 | [CVE-2026-160196](https://nvd.nist.gov/vuln/detail/CVE-2026-160196) | High | 8.6 | A vulnerability was found in OrchestratorInc agent-orchestrator up to 0.14.5. This impacts the function terminalMuxHand… |
 
 ## Data source
 
