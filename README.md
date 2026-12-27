@@ -9,23 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 08:19 UTC
+## Latest list — 2026-12-27 09:19 UTC
 
-New CVEs published between 2026-12-27 07:22 UTC and 2026-12-27 08:19 UTC.
+New CVEs published between 2026-12-27 08:19 UTC and 2026-12-27 09:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-27T08-19-07-031889Z.csv)
+[Full CSV](data/new-cves-2026-12-27T09-19-56-155696Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-27 08:18:30 | [CVE-2026-150896](https://nvd.nist.gov/vuln/detail/CVE-2026-150896) | Medium | 4.3 | Missing Authorization vulnerability in Mehul Gohil Aculect AI Companion aculect-ai-companion allows Exploiting Incorrec… |
-| 2026-12-27 08:18:31 | [CVE-2026-152549](https://nvd.nist.gov/vuln/detail/CVE-2026-152549) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in tychesoftwares Order Delivery Date for WooCommerce order-delivery-da… |
-| 2026-12-27 08:18:31 | [CVE-2026-159667](https://nvd.nist.gov/vuln/detail/CVE-2026-159667) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themify Themify E… |
-| 2026-12-27 08:18:31 | [CVE-2026-159753](https://nvd.nist.gov/vuln/detail/CVE-2026-159753) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Mamunur Rashid ShopBuild… |
-| 2026-12-27 08:18:32 | [CVE-2026-159754](https://nvd.nist.gov/vuln/detail/CVE-2026-159754) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Sh… |
-| 2026-12-27 08:18:32 | [CVE-2026-160155](https://nvd.nist.gov/vuln/detail/CVE-2026-160155) | Medium | 5.5 | A vulnerability was detected in GACWR OpenUBA 0.0.2-r1. This vulnerability affects unknown code of the file core/auth.p… |
-| 2026-12-27 08:18:32 | [CVE-2026-160156](https://nvd.nist.gov/vuln/detail/CVE-2026-160156) | Medium | 6.9 | A flaw has been found in daydreamdev MeetingFilm up to 0bd94431756726c5b01cd252cdb33165b24ab276. This issue affects som… |
-| 2026-12-27 08:18:32 | [CVE-2026-160157](https://nvd.nist.gov/vuln/detail/CVE-2026-160157) | Medium | 5.5 | A vulnerability has been found in C-176 LeoBlog up to ba880b63b3b58c841a5da804be7c716cab1e2960. Impacted is an unknown… |
-| 2026-12-27 08:18:33 | [CVE-2026-160158](https://nvd.nist.gov/vuln/detail/CVE-2026-160158) | Medium | 5.5 | A vulnerability was found in Caoyongqi912 case_auto_hub up to 561ea0f9fbed47108ba7191e799085cd81ed495f. The affected el… |
+| 2026-12-27 09:18:05 | [CVE-2026-159405](https://nvd.nist.gov/vuln/detail/CVE-2026-159405) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Supsystic Contact… |
+| 2026-12-27 09:18:05 | [CVE-2026-160159](https://nvd.nist.gov/vuln/detail/CVE-2026-160159) | Medium | 5.5 | A vulnerability was determined in BrodyGaudel bank up to 7998b9b18c4be74fb1058eb545cbbec4893158a1. The impacted element… |
+| 2026-12-27 09:18:06 | [CVE-2026-160160](https://nvd.nist.gov/vuln/detail/CVE-2026-160160) | Medium | 5.5 | A vulnerability was identified in geekape geek-navigation up to f5b0bcbe1d8f3ff12e454f7e5858554999a203c7. This affects… |
+| 2026-12-27 09:18:06 | [CVE-2026-160161](https://nvd.nist.gov/vuln/detail/CVE-2026-160161) | Medium | 5.5 | A security flaw has been discovered in DJWOMS blog_FastAPI up to f584634a2cd410904df6a7d9478044d269737a91. This impacts… |
+| 2026-12-27 09:18:06 | [CVE-2026-160162](https://nvd.nist.gov/vuln/detail/CVE-2026-160162) | Medium | 5.5 | A weakness has been identified in DJWOMS useful up to 051e1c0b676e241d143d1b17ab119b916ca00384. Affected is an unknown… |
 
 ## Data source
 
