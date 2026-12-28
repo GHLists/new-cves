@@ -9,20 +9,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 10:21 UTC
+## Latest list — 2026-12-28 11:21 UTC
 
-New CVEs published between 2026-12-28 09:18 UTC and 2026-12-28 10:21 UTC.
+New CVEs published between 2026-12-28 10:21 UTC and 2026-12-28 11:21 UTC.
 
-[Full CSV](data/new-cves-2026-12-28T10-21-54-722084Z.csv)
+[Full CSV](data/new-cves-2026-12-28T11-21-58-314807Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-28 10:18:02 | [CVE-2026-157148](https://nvd.nist.gov/vuln/detail/CVE-2026-157148) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Brainstorm Force SureFor… |
-| 2026-12-28 10:18:02 | [CVE-2026-160041](https://nvd.nist.gov/vuln/detail/CVE-2026-160041) | Medium | 5.3 | A flaw has been found in jamebal jmal-cloud-server up to 2.16.10. This impacts the function MultipartUpload.resumeCache… |
-| 2026-12-28 10:18:02 | [CVE-2026-61393](https://nvd.nist.gov/vuln/detail/CVE-2026-61393) |  |  | An improper privilege management vulnerability was discovered in CMM versions prior to 26.3.0.3 / 25.7.0.14. Successful… |
-| 2026-12-28 10:18:02 | [CVE-2026-61394](https://nvd.nist.gov/vuln/detail/CVE-2026-61394) |  |  | An insufficiently protected credential vulnerability was discovered in CMM versions prior to 25.7.0.14 / CMM26.3.0.6. S… |
-| 2026-12-28 10:18:02 | [CVE-2026-61395](https://nvd.nist.gov/vuln/detail/CVE-2026-61395) |  |  | A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7.0.4. Successful explo… |
-| 2026-12-28 10:18:03 | [CVE-2026-89170](https://nvd.nist.gov/vuln/detail/CVE-2026-89170) |  |  | A remote code execution vulnerability was discovered in NCOM version NCOM 24 FP3. A user with low privileges could pote… |
+| 2026-12-28 11:18:02 | [CVE-2026-107919](https://nvd.nist.gov/vuln/detail/CVE-2026-107919) |  |  | Authorization bypass through User-Controlled key vulnerability in Apache Answer. This issue affects Apache Answer: thro… |
+| 2026-12-28 11:18:04 | [CVE-2026-108040](https://nvd.nist.gov/vuln/detail/CVE-2026-108040) |  |  | Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: th… |
+| 2026-12-28 11:18:04 | [CVE-2026-108513](https://nvd.nist.gov/vuln/detail/CVE-2026-108513) |  |  | Authorization bypass through User-Controlled key vulnerability in Apache Answer. This issue affects Apache Answer: thro… |
+| 2026-12-28 11:18:05 | [CVE-2026-113376](https://nvd.nist.gov/vuln/detail/CVE-2026-113376) |  |  | Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: fr… |
+| 2026-12-28 11:18:05 | [CVE-2026-113462](https://nvd.nist.gov/vuln/detail/CVE-2026-113462) |  |  | Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: th… |
+| 2026-12-28 11:18:06 | [CVE-2026-115681](https://nvd.nist.gov/vuln/detail/CVE-2026-115681) |  |  | Authorization bypass through User-Controlled key vulnerability in Apache Answer. This issue affects Apache Answer: thro… |
+| 2026-12-28 11:18:06 | [CVE-2026-119463](https://nvd.nist.gov/vuln/detail/CVE-2026-119463) |  |  | Use of GET request method with sensitive query strings vulnerability in Apache Answer. This issue affects Apache Answer… |
+| 2026-12-28 11:18:06 | [CVE-2026-119530](https://nvd.nist.gov/vuln/detail/CVE-2026-119530) |  |  | Authorization bypass through User-Controlled key vulnerability in Apache Answer. This issue affects Apache Answer: thro… |
+| 2026-12-28 11:18:06 | [CVE-2026-120402](https://nvd.nist.gov/vuln/detail/CVE-2026-120402) |  |  | Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: th… |
+| 2026-12-28 11:18:06 | [CVE-2026-123643](https://nvd.nist.gov/vuln/detail/CVE-2026-123643) |  |  | Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: th… |
+| 2026-12-28 11:18:06 | [CVE-2026-124670](https://nvd.nist.gov/vuln/detail/CVE-2026-124670) | Medium | 4.0 | An out-of-bounds read vulnerability in the Qt font handling functionality of the Qt GUI module, when using the GDI font… |
+| 2026-12-28 11:18:06 | [CVE-2026-128823](https://nvd.nist.gov/vuln/detail/CVE-2026-128823) |  |  | Missing synchronization vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. An authenticat… |
+| 2026-12-28 11:18:07 | [CVE-2026-128840](https://nvd.nist.gov/vuln/detail/CVE-2026-128840) |  |  | Server-Side request forgery (SSRF) vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3. An… |
+| 2026-12-28 11:18:07 | [CVE-2026-134938](https://nvd.nist.gov/vuln/detail/CVE-2026-134938) |  |  | Authorization bypass through User-Controlled key vulnerability in Apache Answer. This issue affects Apache Answer: thro… |
+| 2026-12-28 11:18:07 | [CVE-2026-135274](https://nvd.nist.gov/vuln/detail/CVE-2026-135274) |  |  | An authorization bypass in the Apache Karaf shell allows an authenticated console user holding only the viewer (and ssh… |
+| 2026-12-28 11:18:07 | [CVE-2026-136737](https://nvd.nist.gov/vuln/detail/CVE-2026-136737) |  |  | Exposure of sensitive information through metadata vulnerability in Apache Answer. This issue affects Apache Answer: th… |
+| 2026-12-28 11:18:07 | [CVE-2026-137361](https://nvd.nist.gov/vuln/detail/CVE-2026-137361) |  |  | Exposure of sensitive information through data queries vulnerability in Apache Answer. This issue affects Apache Answer… |
+| 2026-12-28 11:18:07 | [CVE-2026-139910](https://nvd.nist.gov/vuln/detail/CVE-2026-139910) |  |  | Apache Karaf registers a number of Gogo shell "POSIX" and built-in commands (cat, grep, sort, head, tail, wc, less, ls,… |
+| 2026-12-28 11:18:09 | [CVE-2026-146959](https://nvd.nist.gov/vuln/detail/CVE-2026-146959) |  |  | The shell:alias command has no entry in the default shell command ACL. Its --persist option appends the given text, unc… |
+| 2026-12-28 11:18:10 | [CVE-2026-149663](https://nvd.nist.gov/vuln/detail/CVE-2026-149663) | Critical | 9.4 | Wing FTP Server is vulnerable to Privilege Escalation. The web panel stores its session files in Lua format and loads t… |
+| 2026-12-28 11:18:10 | [CVE-2026-149701](https://nvd.nist.gov/vuln/detail/CVE-2026-149701) |  |  | The default ACL for the feature console commands lets users with the viewer role run feature:repo-add, and doesn't rest… |
+| 2026-12-28 11:18:20 | [CVE-2026-156475](https://nvd.nist.gov/vuln/detail/CVE-2026-156475) |  |  | Missing critical step in authentication vulnerability in Apache Answer. This issue affects Apache Answer: through 2.0.3… |
 
 ## Data source
 
