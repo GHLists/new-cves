@@ -9,24 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 06:20 UTC
+## Latest list — 2026-12-29 07:18 UTC
 
-New CVEs published between 2026-12-29 05:18 UTC and 2026-12-29 06:20 UTC.
+New CVEs published between 2026-12-29 06:20 UTC and 2026-12-29 07:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-29T06-20-59-555824Z.csv)
+[Full CSV](data/new-cves-2026-12-29T07-18-42-374821Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-29 05:20:00 | [CVE-2026-156987](https://nvd.nist.gov/vuln/detail/CVE-2026-156987) | Medium | 4.9 | Velociraptor allows for managed secrets to be shared with users. Users should not be able to see the content of the sec… |
-| 2026-12-29 05:20:00 | [CVE-2026-156988](https://nvd.nist.gov/vuln/detail/CVE-2026-156988) | Medium | 6.5 | The VQL query() plugin allows a user to run a query as another user given they have the impersonation permission. By im… |
-| 2026-12-29 05:20:01 | [CVE-2026-156989](https://nvd.nist.gov/vuln/detail/CVE-2026-156989) | Medium | 4.3 | The timeline_add() VQL function writes a child timeline into a notebook’s super timeline. It only requires the READ_RES… |
-| 2026-12-29 05:20:03 | [CVE-2026-161408](https://nvd.nist.gov/vuln/detail/CVE-2026-161408) | High | 8.7 | Koillection before 1.9.0 allows stored cross-site scripting (XSS) in lightbox captions on shared item and signature pag… |
-| 2026-12-29 05:20:04 | [CVE-2026-161409](https://nvd.nist.gov/vuln/detail/CVE-2026-161409) | High | 7.7 | Koillection before 1.9.0 allows server-side request forgery (SSRF) through redirects in the browser-based item scraper.… |
-| 2026-12-29 06:18:35 | [CVE-2026-103103](https://nvd.nist.gov/vuln/detail/CVE-2026-103103) | Medium | 4.1 | A flaw was found in shim. A local attacker with administrative privileges can exploit this vulnerability to achieve arb… |
-| 2026-12-29 06:18:36 | [CVE-2026-132050](https://nvd.nist.gov/vuln/detail/CVE-2026-132050) |  |  | The WCFM WordPress plugin through 1.6.3 does not check that a user is a vendor who owns the product before letting them… |
-| 2026-12-29 06:18:36 | [CVE-2026-132051](https://nvd.nist.gov/vuln/detail/CVE-2026-132051) |  |  | The WCFM WordPress plugin through 1.6.3 does not check that the user requesting a product enquiry through its REST API… |
-| 2026-12-29 06:18:36 | [CVE-2026-132053](https://nvd.nist.gov/vuln/detail/CVE-2026-132053) |  |  | The WCFM WordPress plugin through 1.6.3 does not verify that a product belongs to the requesting vendor before returnin… |
-| 2026-12-29 06:18:36 | [CVE-2026-87982](https://nvd.nist.gov/vuln/detail/CVE-2026-87982) |  |  | The Social Login WordPress plugin through 5.10.0 does not validate that its social login callback was initiated by the… |
+| 2026-12-29 07:18:06 | [CVE-2026-149248](https://nvd.nist.gov/vuln/detail/CVE-2026-149248) | Medium | 4.9 | A memory corruption vulnerability in the Qt Framework QIfPagingModel and QIfFilterAndBrowseModel classes of the Qt Inte… |
+| 2026-12-29 07:18:07 | [CVE-2026-159800](https://nvd.nist.gov/vuln/detail/CVE-2026-159800) | Medium | 4.3 | Missing Authorization vulnerability in StylemixThemes Motors motors-car-dealership-classified-listings allows Exploitin… |
+| 2026-12-29 07:18:07 | [CVE-2026-161380](https://nvd.nist.gov/vuln/detail/CVE-2026-161380) | Medium | 4.2 | ZTE Z80 Ultra has an improper access control vulnerability in its push service. Successful exploitation of this vulnera… |
 
 ## Data source
 

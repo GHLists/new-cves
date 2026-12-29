@@ -1,0 +1,4 @@
+published_at,cve,severity,score,status,cwe,references,description
+2026-12-29T07:18:06.42Z,CVE-2026-149248,MEDIUM,4.9,Received,CWE-787,2,A memory corruption vulnerability in the Qt Framework QIfPagingModel and QIfFilterAndBrowseModel classes of the Qt Interface Framework module
+2026-12-29T07:18:07.123Z,CVE-2026-159800,MEDIUM,4.3,Deferred,CWE-862,1,Missing Authorization vulnerability in StylemixThemes Motors motors-car-dealership-classified-listings allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Motors: from n/a before 1.4.132.
+2026-12-29T07:18:07.467Z,CVE-2026-161380,MEDIUM,4.2,Received,CWE-862,1,ZTE Z80 Ultra has an improper access control vulnerability in its push service. Successful exploitation of this vulnerability may compromise integrity.
