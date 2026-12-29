@@ -9,43 +9,48 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 21:18 UTC
+## Latest list — 2026-12-29 22:18 UTC
 
-New CVEs published between 2026-12-29 20:18 UTC and 2026-12-29 21:18 UTC.
+New CVEs published between 2026-12-29 21:18 UTC and 2026-12-29 22:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-29T21-18-36-441627Z.csv)
+[Full CSV](data/new-cves-2026-12-29T22-18-51-972441Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-29 20:19:05 | [CVE-2026-107495](https://nvd.nist.gov/vuln/detail/CVE-2026-107495) |  |  | Issue summary: When associated data (AAD) for a CCM cipher is supplied in more than one EVP_EncryptUpdate() or EVP_Decr… |
-| 2026-12-29 20:19:08 | [CVE-2026-126501](https://nvd.nist.gov/vuln/detail/CVE-2026-126501) | Medium | 6.9 | The Omada Controller contains a hardcoded cryptographic key vulnerability in its internal gRPC service when operating i… |
-| 2026-12-29 20:19:08 | [CVE-2026-126502](https://nvd.nist.gov/vuln/detail/CVE-2026-126502) | Critical | 9.3 | The Omada Controller contains an arbitrary code execution vulnerability in its internal cluster-coordination service du… |
-| 2026-12-29 20:19:08 | [CVE-2026-126503](https://nvd.nist.gov/vuln/detail/CVE-2026-126503) | Medium | 5.9 | The Omada Controller contains an unsalted password hashing vulnerability that makes stored administrator credentials su… |
-| 2026-12-29 20:19:09 | [CVE-2026-126504](https://nvd.nist.gov/vuln/detail/CVE-2026-126504) | High | 8.8 | The Omada Controller contains a missing authentication vulnerability in its internal cluster gRPC service. The affected… |
-| 2026-12-29 20:19:09 | [CVE-2026-126505](https://nvd.nist.gov/vuln/detail/CVE-2026-126505) | High | 8.3 | The Omada Controller contains a sensitive information exposure vulnerability that causes session-identifying data to be… |
-| 2026-12-29 20:19:09 | [CVE-2026-126506](https://nvd.nist.gov/vuln/detail/CVE-2026-126506) | High | 8.3 | The Omada Controller contains a cryptographic vulnerability in its internal cluster communication channel due to missin… |
-| 2026-12-29 20:19:10 | [CVE-2026-133887](https://nvd.nist.gov/vuln/detail/CVE-2026-133887) | Medium | 5.9 | Issue summary: Verifying an RSA signature with X9.31 padding may dereference a NULL pointer when the RSA operation prod… |
-| 2026-12-29 20:19:11 | [CVE-2026-136763](https://nvd.nist.gov/vuln/detail/CVE-2026-136763) |  |  | Issue summary: A server that uses GOST key exchange cipher suites and requests a client certificate may complete a rene… |
-| 2026-12-29 20:19:18 | [CVE-2026-160797](https://nvd.nist.gov/vuln/detail/CVE-2026-160797) | High | 8.7 | Simple Client Dashboard (WordPress plugin webmaster-user-role) through 2.1.7.30 contains a privilege escalation vulnera… |
-| 2026-12-29 20:19:18 | [CVE-2026-161295](https://nvd.nist.gov/vuln/detail/CVE-2026-161295) | Critical | 9.2 | Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) store a hard-coded secret servic… |
-| 2026-12-29 20:19:18 | [CVE-2026-161296](https://nvd.nist.gov/vuln/detail/CVE-2026-161296) | Medium | 6.9 | Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) disables authentication by defau… |
-| 2026-12-29 20:19:19 | [CVE-2026-161504](https://nvd.nist.gov/vuln/detail/CVE-2026-161504) | Medium | 4.8 | A vulnerability was identified in IDRIX VeraCrypt up to 1.26.31. This impacts the function TCOpenVolume of the file src… |
-| 2026-12-29 20:19:19 | [CVE-2026-161506](https://nvd.nist.gov/vuln/detail/CVE-2026-161506) | Medium | 5.5 | A security flaw has been discovered in CodeIgniter up to 4.7.6. Affected is the function URI::filterPath/Router::handle… |
-| 2026-12-29 20:19:19 | [CVE-2026-161523](https://nvd.nist.gov/vuln/detail/CVE-2026-161523) | Low | 2.1 | A weakness has been identified in smithyhq sqladmin up to 0.34.0. Affected by this vulnerability is the function Admin.… |
-| 2026-12-29 20:19:19 | [CVE-2026-161525](https://nvd.nist.gov/vuln/detail/CVE-2026-161525) | Low | 2.1 | A security vulnerability has been detected in doramart DoraCMS up to 1.1.1. Affected by this issue is the function sent… |
-| 2026-12-29 20:19:20 | [CVE-2026-162110](https://nvd.nist.gov/vuln/detail/CVE-2026-162110) | High | 7.5 | HTML Minifier is a highly effective, configurable, and well-tested web page minifier. Prior to 5.6.1, HTML Minifier use… |
-| 2026-12-29 20:19:20 | [CVE-2026-162111](https://nvd.nist.gov/vuln/detail/CVE-2026-162111) | Medium | 6.1 | HTML Minifier is an HTML minifier written in JavaScript. From 1.5.0 until 5.6.0, the minifiers can decode escaped closi… |
-| 2026-12-29 20:19:21 | [CVE-2026-162112](https://nvd.nist.gov/vuln/detail/CVE-2026-162112) | Medium | 4.7 | HTML Minifier is an HTML minifier written in JavaScript. From 0.6.7 until 5.6.0, the minifyURLs option compares and sho… |
-| 2026-12-29 20:19:21 | [CVE-2026-162114](https://nvd.nist.gov/vuln/detail/CVE-2026-162114) | Medium | 5.3 | janeczku Calibre-Web before 0.6.28 contains a missing authorization vulnerability that allows authenticated users witho… |
-| 2026-12-29 20:19:21 | [CVE-2026-162115](https://nvd.nist.gov/vuln/detail/CVE-2026-162115) | Medium | 4.7 | HTML Minifier is an HTML minifier written in JavaScript. From 5.0.0 until 5.5.1, minifyCSS can decode CSS escapes in st… |
-| 2026-12-29 20:19:21 | [CVE-2026-162116](https://nvd.nist.gov/vuln/detail/CVE-2026-162116) | Medium | 4.8 | Mongoose is a MongoDB object modeling tool designed to work in an asynchronous environment. From 6.0.0-0 until 6.13.15,… |
-| 2026-12-29 20:19:21 | [CVE-2026-162117](https://nvd.nist.gov/vuln/detail/CVE-2026-162117) | Medium | 5.3 | UAParser.js is a JavaScript library to detect browsers, operating systems, CPUs, and devices from user-agent data. From… |
-| 2026-12-29 20:19:22 | [CVE-2026-54392](https://nvd.nist.gov/vuln/detail/CVE-2026-54392) | High | 8.7 | FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the SMS notification module (lib/Notify/s… |
-| 2026-12-29 20:19:22 | [CVE-2026-56108](https://nvd.nist.gov/vuln/detail/CVE-2026-56108) | High | 8.7 | FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the fping_loop() function of the nmisd da… |
-| 2026-12-29 20:19:22 | [CVE-2026-56110](https://nvd.nist.gov/vuln/detail/CVE-2026-56110) | High | 8.7 | FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in the netsend escalation method of process_… |
-| 2026-12-29 20:19:22 | [CVE-2026-58117](https://nvd.nist.gov/vuln/detail/CVE-2026-58117) | High | 8.7 | FirstWave NMIS before 9.7.0 contains an OS command injection vulnerability in port-based service monitoring in lib/NMIS… |
-| 2026-12-29 20:19:22 | [CVE-2026-72896](https://nvd.nist.gov/vuln/detail/CVE-2026-72896) |  |  | Issue summary: An application that installs a CCM key before setting the IV length, tag length or L value may have its… |
-| 2026-12-29 20:19:23 | [CVE-2026-82505](https://nvd.nist.gov/vuln/detail/CVE-2026-82505) | Medium | 6.0 | MediaCMS 7.7.0 through 9.10.3 contains an incorrect authorization vulnerability in the course_cleanup action of the bul… |
+| 2026-12-29 21:18:38 | [CVE-2026-127210](https://nvd.nist.gov/vuln/detail/CVE-2026-127210) | High | 7.1 | OpenIPMI before 2.0.38 contains a NULL pointer dereference vulnerability in decrypt_message() in the lanserv library th… |
+| 2026-12-29 21:18:43 | [CVE-2026-161297](https://nvd.nist.gov/vuln/detail/CVE-2026-161297) | Medium | 6.9 | Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) disables authentication by defau… |
+| 2026-12-29 21:18:44 | [CVE-2026-161299](https://nvd.nist.gov/vuln/detail/CVE-2026-161299) | High | 7.2 | Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow directory traversal via ce… |
+| 2026-12-29 21:18:44 | [CVE-2026-161300](https://nvd.nist.gov/vuln/detail/CVE-2026-161300) | High | 7.2 | Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow directory traversal via 'd… |
+| 2026-12-29 21:18:44 | [CVE-2026-161301](https://nvd.nist.gov/vuln/detail/CVE-2026-161301) | Medium | 6.3 | Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) use a static, shared express-ses… |
+| 2026-12-29 21:18:44 | [CVE-2026-161302](https://nvd.nist.gov/vuln/detail/CVE-2026-161302) | High | 8.8 | Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allows an unauthenticated user t… |
+| 2026-12-29 21:18:44 | [CVE-2026-161303](https://nvd.nist.gov/vuln/detail/CVE-2026-161303) | Medium | 6.9 | Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) uses a hard-coded JWT signing ke… |
+| 2026-12-29 21:18:44 | [CVE-2026-161526](https://nvd.nist.gov/vuln/detail/CVE-2026-161526) | Low | 2.1 | A vulnerability was detected in doramart DoraCMS up to 1.1.1. This affects the function modify of the file routes/admin… |
+| 2026-12-29 21:18:45 | [CVE-2026-162118](https://nvd.nist.gov/vuln/detail/CVE-2026-162118) | High | 7.0 | Vite+ is a unified toolchain and entry point for web development. From 0.1.0 until 1.12.0, npm could forward an untrust… |
+| 2026-12-29 21:18:45 | [CVE-2026-162119](https://nvd.nist.gov/vuln/detail/CVE-2026-162119) | High | 7.8 | Vite+ is a unified toolchain and entry point for web development. From 0.2.2 until 1.11.1, detectPackageMetadata() in p… |
+| 2026-12-29 21:18:45 | [CVE-2026-162142](https://nvd.nist.gov/vuln/detail/CVE-2026-162142) | High | 7.8 | Vite+ is a unified toolchain and entry point for web development. From 0.1.0 until 1.11.1, Vite+ stored package-manager… |
+| 2026-12-29 21:18:45 | [CVE-2026-162143](https://nvd.nist.gov/vuln/detail/CVE-2026-162143) | Medium | 5.3 | The Points and Rewards for WooCommerce WordPress plugin before 2.10.5 contains an improper enforcement of a single uniq… |
+| 2026-12-29 21:18:45 | [CVE-2026-162169](https://nvd.nist.gov/vuln/detail/CVE-2026-162169) | High | 7.8 | Vite+ is a unified toolchain and entry point for web development. From 0.1.15 until 1.11.1, dynamic completion for vp r… |
+| 2026-12-29 21:18:46 | [CVE-2026-162180](https://nvd.nist.gov/vuln/detail/CVE-2026-162180) | High | 7.8 | Vite+ is a unified toolchain and entry point for web development. From 1.2.0 until 1.11.1, the global vp CLI used a pro… |
+| 2026-12-29 21:18:46 | [CVE-2026-162186](https://nvd.nist.gov/vuln/detail/CVE-2026-162186) | Medium | 6.9 | OpenTelemetry-Go is the Go implementation of OpenTelemetry. Prior to 1.48.0, the shared OTLP retry loop generated from… |
+| 2026-12-29 21:18:46 | [CVE-2026-162188](https://nvd.nist.gov/vuln/detail/CVE-2026-162188) | Medium | 6.9 | OpenTelemetry-Go is the Go implementation of OpenTelemetry. Prior to stable exporter version 1.48.0 and log exporter ve… |
+| 2026-12-29 21:18:46 | [CVE-2026-162193](https://nvd.nist.gov/vuln/detail/CVE-2026-162193) | Medium | 5.1 | Export All Posts, Products, Orders & Users (WP Ultimate Exporter) plugin for WordPress, before version 3.1.1, contains… |
+| 2026-12-29 21:18:46 | [CVE-2026-162195](https://nvd.nist.gov/vuln/detail/CVE-2026-162195) | Medium | 5.7 | OpenTelemetry-Go is the Go implementation of OpenTelemetry. From 0.34.0 until 1.48.0, malformed OTEL_EXPORTER_OTLP_HEAD… |
+| 2026-12-29 21:18:46 | [CVE-2026-162207](https://nvd.nist.gov/vuln/detail/CVE-2026-162207) | Medium | 5.9 | minimatch is a minimal matching utility for converting glob expressions into JavaScript RegExp objects. From 11.0.0 unt… |
+| 2026-12-29 21:18:47 | [CVE-2026-26343](https://nvd.nist.gov/vuln/detail/CVE-2026-26343) |  |  | Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. |
+| 2026-12-29 21:18:47 | [CVE-2026-26344](https://nvd.nist.gov/vuln/detail/CVE-2026-26344) |  |  | Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. |
+| 2026-12-29 21:18:47 | [CVE-2026-34418](https://nvd.nist.gov/vuln/detail/CVE-2026-34418) | High | 8.7 | MikoPBX Core from 2026.1.223 before 2026.6.34 contains a missing authorization vulnerability in the public cdr:playback… |
+| 2026-12-29 21:18:47 | [CVE-2026-34419](https://nvd.nist.gov/vuln/detail/CVE-2026-34419) | Medium | 6.9 | Ava CMS before 26.8.0 contains an authorization bypass vulnerability in the archive and taxonomy listing routes that al… |
+| 2026-12-29 21:18:47 | [CVE-2026-39930](https://nvd.nist.gov/vuln/detail/CVE-2026-39930) |  |  | Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. |
+| 2026-12-29 21:18:49 | [CVE-2026-61522](https://nvd.nist.gov/vuln/detail/CVE-2026-61522) | Critical | 9.3 | cohere-terrarium through 1.0.1 contains a sandbox escape vulnerability in its Pyodide-based Python sandbox that allows… |
+| 2026-12-29 21:18:49 | [CVE-2026-65691](https://nvd.nist.gov/vuln/detail/CVE-2026-65691) | Critical | 9.3 | Microweber CMS before 2.0.21 contains an unsafe reflection vulnerability in the /api/{all} route handled by ApiControll… |
+| 2026-12-29 21:18:49 | [CVE-2026-65692](https://nvd.nist.gov/vuln/detail/CVE-2026-65692) |  |  | Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. |
+| 2026-12-29 21:18:49 | [CVE-2026-66726](https://nvd.nist.gov/vuln/detail/CVE-2026-66726) | High | 8.7 | Shuffle through 2.3.0 contains a missing authorization vulnerability in the user registration and password change endpo… |
+| 2026-12-29 21:18:50 | [CVE-2026-77921](https://nvd.nist.gov/vuln/detail/CVE-2026-77921) | Medium | 5.1 | Eventyay before commit df104a1 contains a stored cross-site scripting vulnerability in the video landing page that allo… |
+| 2026-12-29 21:18:50 | [CVE-2026-77922](https://nvd.nist.gov/vuln/detail/CVE-2026-77922) |  |  | Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority. |
+| 2026-12-29 21:18:50 | [CVE-2026-89014](https://nvd.nist.gov/vuln/detail/CVE-2026-89014) | Critical | 9.3 | DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an unauthenticated OS command injectio… |
+| 2026-12-29 21:18:50 | [CVE-2026-89015](https://nvd.nist.gov/vuln/detail/CVE-2026-89015) | Critical | 9.3 | DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an authentication bypass vulnerability… |
+| 2026-12-29 21:18:50 | [CVE-2026-89016](https://nvd.nist.gov/vuln/detail/CVE-2026-89016) | High | 8.6 | DrayTek VigorAP 805, 905, and 962C running DrayOS5 firmware before 5.1.2 contain an OS command injection vulnerability… |
+| 2026-12-29 21:18:51 | [CVE-2026-93350](https://nvd.nist.gov/vuln/detail/CVE-2026-93350) | Medium | 6.1 | Onyx before 5.0.0 contains a server-side request forgery vulnerability in the Web Connector that allows users with conn… |
 
 ## Data source
 
