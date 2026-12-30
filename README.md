@@ -9,22 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 03:19 UTC
+## Latest list — 2026-12-30 04:19 UTC
 
-New CVEs published between 2026-12-30 02:19 UTC and 2026-12-30 03:19 UTC.
+New CVEs published between 2026-12-30 03:19 UTC and 2026-12-30 04:19 UTC.
 
-[Full CSV](data/new-cves-2026-12-30T03-19-19-829568Z.csv)
+[Full CSV](data/new-cves-2026-12-30T04-19-38-153562Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-30 02:20:53 | [CVE-2026-149301](https://nvd.nist.gov/vuln/detail/CVE-2026-149301) | Medium | 6.5 | Foxit PDF Editor for iOS does not adequately obtain user consent for data submissions initiated by PDF JavaScript. A sp… |
-| 2026-12-30 02:20:53 | [CVE-2026-149302](https://nvd.nist.gov/vuln/detail/CVE-2026-149302) | Low | 3.7 | A cross-site request forgery (CSRF) vulnerability in Foxit PDF Editor for iOS Wi-Fi Transfer allows a remote attacker t… |
-| 2026-12-30 02:20:53 | [CVE-2026-152110](https://nvd.nist.gov/vuln/detail/CVE-2026-152110) | Medium | 6.8 | Foxit PDF Editor for Android contains a path traversal vulnerability in document handling that can allow a malicious ap… |
-| 2026-12-30 02:20:54 | [CVE-2026-161587](https://nvd.nist.gov/vuln/detail/CVE-2026-161587) | Medium | 5.3 | A vulnerability has been found in devopspolis secrets-replicator up to 0.6.0. Affected by this vulnerability is an unkn… |
-| 2026-12-30 02:20:54 | [CVE-2026-161588](https://nvd.nist.gov/vuln/detail/CVE-2026-161588) | Medium | 5.5 | A vulnerability was found in Dataease SQLBot up to 1.10.1/1.10.2/1.10.3/1.10.4. Affected by this issue is the function… |
-| 2026-12-30 02:20:54 | [CVE-2026-161589](https://nvd.nist.gov/vuln/detail/CVE-2026-161589) | Medium | 5.5 | A vulnerability was determined in Dataease SQLBot 1.10.4. This affects the function getApp of the file backend/apps/sys… |
-| 2026-12-30 02:20:55 | [CVE-2026-161590](https://nvd.nist.gov/vuln/detail/CVE-2026-161590) | Low | 2.1 | A vulnerability was identified in Dataease SQLBot up to 1.10.4. This vulnerability affects the function option_user of… |
-| 2026-12-30 02:20:55 | [CVE-2026-162317](https://nvd.nist.gov/vuln/detail/CVE-2026-162317) | High | 8.2 | The OneAPI has an Inadequate Encryption Strength vulnerability. Unauthenticated remote attackers can capture the networ… |
+| 2026-12-30 03:23:44 | [CVE-2026-161591](https://nvd.nist.gov/vuln/detail/CVE-2026-161591) | Low | 2.1 | A security flaw has been discovered in Dataease SQLBot up to 1.10.4. This issue affects the function async_wrapper/sync… |
+| 2026-12-30 03:23:44 | [CVE-2026-161845](https://nvd.nist.gov/vuln/detail/CVE-2026-161845) | Low | 2.1 | A vulnerability was found in Xinhu RockOA up to 2.7.7. This affects the function gethighwhere of the file webmain/model… |
+| 2026-12-30 03:23:44 | [CVE-2026-161846](https://nvd.nist.gov/vuln/detail/CVE-2026-161846) | Medium | 5.3 | A vulnerability was determined in Xinhu RockOA up to 2.7.7. This vulnerability affects the function savemoresetAjax/get… |
+| 2026-12-30 03:23:45 | [CVE-2026-161847](https://nvd.nist.gov/vuln/detail/CVE-2026-161847) | Low | 2.1 | A vulnerability was identified in Xinhu RockOA up to 2.7.7. This issue affects the function Login of the file webmain/m… |
+| 2026-12-30 04:18:13 | [CVE-2026-161848](https://nvd.nist.gov/vuln/detail/CVE-2026-161848) | Medium | 5.5 | A security flaw has been discovered in Xinhu Rainrock RockOA 2.7.6. Impacted is the function bcstateAction of the file… |
+| 2026-12-30 04:18:13 | [CVE-2026-161849](https://nvd.nist.gov/vuln/detail/CVE-2026-161849) | Low | 2.1 | A security vulnerability has been detected in Xinhu RockOA up to 2.7.7. The impacted element is the function initsetAct… |
+| 2026-12-30 04:18:13 | [CVE-2026-161850](https://nvd.nist.gov/vuln/detail/CVE-2026-161850) | Medium | 4.8 | A vulnerability was detected in QiAnXin QAX Security 6.12.85.2025. This affects an unknown function in the library QKSe… |
+| 2026-12-30 04:18:14 | [CVE-2026-161851](https://nvd.nist.gov/vuln/detail/CVE-2026-161851) | Medium | 5.3 | A flaw has been found in wpdebuglog File Upload Plugin up to 1.1.4 on WordPress. This impacts the function get_dismiss_… |
 
 ## Data source
 
