@@ -9,20 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 05:20 UTC
+## Latest list — 2026-12-31 06:18 UTC
 
-New CVEs published between 2026-12-31 04:20 UTC and 2026-12-31 05:20 UTC.
+New CVEs published between 2026-12-31 05:20 UTC and 2026-12-31 06:18 UTC.
 
-[Full CSV](data/new-cves-2026-12-31T05-20-09-124034Z.csv)
+[Full CSV](data/new-cves-2026-12-31T06-18-33-9257Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-31 05:19:37 | [CVE-2026-162626](https://nvd.nist.gov/vuln/detail/CVE-2026-162626) | Low | 2.1 | A vulnerability has been found in vgmstream r2117/r2168. Affected by this vulnerability is the function get_ea_stream_m… |
-| 2026-12-31 05:19:37 | [CVE-2026-162627](https://nvd.nist.gov/vuln/detail/CVE-2026-162627) | Low | 2.1 | A vulnerability was found in vgmstream up to r2168. Affected by this issue is the function block_update_mul of the file… |
-| 2026-12-31 05:19:37 | [CVE-2026-162632](https://nvd.nist.gov/vuln/detail/CVE-2026-162632) | Low | 2.9 | A vulnerability was determined in Flix KuaiChuan up to 2.4.5. This affects an unknown part of the component LAN Device… |
-| 2026-12-31 05:19:38 | [CVE-2026-162918](https://nvd.nist.gov/vuln/detail/CVE-2026-162918) | Critical | 9.2 | OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query… |
-| 2026-12-31 05:19:38 | [CVE-2026-162919](https://nvd.nist.gov/vuln/detail/CVE-2026-162919) | Low | 3.7 | rustypaste before 0.18.2 allows directory traversal. A flaw in util::safe_path_join (src/util.rs) and a sibling path tr… |
-| 2026-12-31 05:19:38 | [CVE-2026-162920](https://nvd.nist.gov/vuln/detail/CVE-2026-162920) | Critical | 9.8 | Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ rendering… |
+| 2026-12-31 06:18:15 | [CVE-2026-154266](https://nvd.nist.gov/vuln/detail/CVE-2026-154266) | High | 7.5 | A flaw was found in the rsyslog imdtls input module. When a DTLS peer closed its session, imdtls could keep the session… |
+| 2026-12-31 06:18:16 | [CVE-2026-162343](https://nvd.nist.gov/vuln/detail/CVE-2026-162343) | Medium | 4.3 | A flaw was found in the rsyslog imdtls input module. When client certificate authentication is enabled (tls.authMode na… |
+| 2026-12-31 06:18:17 | [CVE-2026-162633](https://nvd.nist.gov/vuln/detail/CVE-2026-162633) | Medium | 5.5 | A vulnerability was identified in WKJay DLT645 0.1. This vulnerability affects the function dlt645_2007_parsing_data of… |
+| 2026-12-31 06:18:17 | [CVE-2026-162634](https://nvd.nist.gov/vuln/detail/CVE-2026-162634) | Medium | 6.9 | A security flaw has been discovered in vbenjs vue-vben-admin up to 5.7.0. This issue affects the function defineApplica… |
+| 2026-12-31 06:18:18 | [CVE-2026-162635](https://nvd.nist.gov/vuln/detail/CVE-2026-162635) | Critical | 9.3 | A weakness has been identified in Libre Space Foundation upsat-ecss-services up to 616003e52e2ab282054b89c1dfac0b4bd0f9… |
+| 2026-12-31 06:18:18 | [CVE-2026-162637](https://nvd.nist.gov/vuln/detail/CVE-2026-162637) | Low | 2.1 | A vulnerability has been found in mem0 mem0ai 2.2.1. This impacts the function get_memory/update_memory/delete_memory o… |
 
 ## Data source
 
