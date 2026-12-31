@@ -9,26 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 04:20 UTC
+## Latest list — 2026-12-31 05:20 UTC
 
-New CVEs published between 2026-12-31 03:20 UTC and 2026-12-31 04:20 UTC.
+New CVEs published between 2026-12-31 04:20 UTC and 2026-12-31 05:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-31T04-20-17-453084Z.csv)
+[Full CSV](data/new-cves-2026-12-31T05-20-09-124034Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-31 04:18:03 | [CVE-2026-162624](https://nvd.nist.gov/vuln/detail/CVE-2026-162624) | Low | 2.1 | A vulnerability was detected in vgmstream r2117/r2168. This impacts the function init_vgmstream_dic1 of the file src/me… |
-| 2026-12-31 04:18:03 | [CVE-2026-162625](https://nvd.nist.gov/vuln/detail/CVE-2026-162625) | Low | 2.1 | A flaw has been found in vgmstream r2117/r2168. Affected is the function setup_adx_keytest of the file src/meta/adx.c o… |
-| 2026-12-31 04:18:03 | [CVE-2026-162910](https://nvd.nist.gov/vuln/detail/CVE-2026-162910) | Critical | 9.4 | MikoPBX 2026.1.223 before 2026.12.32 contains a stored cross-site scripting vulnerability that allows attackers with SI… |
-| 2026-12-31 04:18:03 | [CVE-2026-162623](https://nvd.nist.gov/vuln/detail/CVE-2026-162623) | Low | 2.1 | A security vulnerability has been detected in vgmstream r2117. This affects the function init_vgmstream_ghs of the file… |
-| 2026-12-31 04:18:04 | [CVE-2026-162911](https://nvd.nist.gov/vuln/detail/CVE-2026-162911) | Critical | 9.3 | MikoPBX 2021.1.54 before 2026.12.32 contains a dialplan injection vulnerability that allows unauthenticated attackers t… |
-| 2026-12-31 04:18:04 | [CVE-2026-162913](https://nvd.nist.gov/vuln/detail/CVE-2026-162913) | High | 7.4 | PoDoFo before 1.1.3 has an integer overflow in PdfImage::getBufferSize() in src/podofo/main/PdfImage.cpp. The function… |
-| 2026-12-31 04:18:04 | [CVE-2026-162914](https://nvd.nist.gov/vuln/detail/CVE-2026-162914) | Medium | 5.6 | The json gem before 2.19.7 for Ruby allows the input string passed to JSON.parse to be mutated while the native parser… |
-| 2026-12-31 04:18:04 | [CVE-2026-162915](https://nvd.nist.gov/vuln/detail/CVE-2026-162915) | Medium | 5.6 | The json gem before 2.19.7 for Ruby misses Ruby garbage collector write barriers when duplicating JSON::State objects.… |
-| 2026-12-31 04:18:04 | [CVE-2026-52351](https://nvd.nist.gov/vuln/detail/CVE-2026-52351) | Critical | 9.3 | ILIAS before 9.20, 10 before 10.8 and 11 before 11.1 allows SQL injection in the MyStaff lists. ilTable2GUI::determineO… |
-| 2026-12-31 04:18:04 | [CVE-2026-52352](https://nvd.nist.gov/vuln/detail/CVE-2026-52352) | High | 8.7 | Casdoor before 3.128.0 serves files uploaded through POST /api/upload-resource from the public /files static path witho… |
-| 2026-12-31 04:18:05 | [CVE-2027-21409](https://nvd.nist.gov/vuln/detail/CVE-2027-21409) | High | 8.7 | CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitDomainCreation() that allows authentica… |
-| 2026-12-31 04:18:05 | [CVE-2027-21410](https://nvd.nist.gov/vuln/detail/CVE-2027-21410) | High | 8.7 | CyberPanel before 3.0.9 contains an OS command injection vulnerability in submitWebsiteCreation() that allows authentic… |
+| 2026-12-31 05:19:37 | [CVE-2026-162626](https://nvd.nist.gov/vuln/detail/CVE-2026-162626) | Low | 2.1 | A vulnerability has been found in vgmstream r2117/r2168. Affected by this vulnerability is the function get_ea_stream_m… |
+| 2026-12-31 05:19:37 | [CVE-2026-162627](https://nvd.nist.gov/vuln/detail/CVE-2026-162627) | Low | 2.1 | A vulnerability was found in vgmstream up to r2168. Affected by this issue is the function block_update_mul of the file… |
+| 2026-12-31 05:19:37 | [CVE-2026-162632](https://nvd.nist.gov/vuln/detail/CVE-2026-162632) | Low | 2.9 | A vulnerability was determined in Flix KuaiChuan up to 2.4.5. This affects an unknown part of the component LAN Device… |
+| 2026-12-31 05:19:38 | [CVE-2026-162918](https://nvd.nist.gov/vuln/detail/CVE-2026-162918) | Critical | 9.2 | OpenSID before 2607.0.1 exposes the PlaywrightController test-support endpoints (/playwright/artisan, /playwright/query… |
+| 2026-12-31 05:19:38 | [CVE-2026-162919](https://nvd.nist.gov/vuln/detail/CVE-2026-162919) | Low | 3.7 | rustypaste before 0.18.2 allows directory traversal. A flaw in util::safe_path_join (src/util.rs) and a sibling path tr… |
+| 2026-12-31 05:19:38 | [CVE-2026-162920](https://nvd.nist.gov/vuln/detail/CVE-2026-162920) | Critical | 9.8 | Kroki Server before 0.37.1 has an unauthenticated remote command execution vulnerability in the default TikZ rendering… |
 
 ## Data source
 
