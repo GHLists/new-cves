@@ -9,23 +9,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 09:18 UTC
+## Latest list — 2026-12-31 10:22 UTC
 
-New CVEs published between 2026-12-31 08:21 UTC and 2026-12-31 09:18 UTC.
+New CVEs published between 2026-12-31 09:18 UTC and 2026-12-31 10:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-31T09-18-32-233881Z.csv)
+[Full CSV](data/new-cves-2026-12-31T10-22-08-762778Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-31 09:18:02 | [CVE-2026-159940](https://nvd.nist.gov/vuln/detail/CVE-2026-159940) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ExpressTech Quiz… |
-| 2026-12-31 09:18:02 | [CVE-2026-159946](https://nvd.nist.gov/vuln/detail/CVE-2026-159946) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Wp Directory Kit… |
-| 2026-12-31 09:18:02 | [CVE-2026-159961](https://nvd.nist.gov/vuln/detail/CVE-2026-159961) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in MainWP MainWP mai… |
-| 2026-12-31 09:18:02 | [CVE-2026-162742](https://nvd.nist.gov/vuln/detail/CVE-2026-162742) | Low | 2.1 | A security flaw has been discovered in sveltejs svelte up to 5.64.0. This vulnerability affects the function is_event_a… |
-| 2026-12-31 09:18:02 | [CVE-2026-162743](https://nvd.nist.gov/vuln/detail/CVE-2026-162743) | Medium | 5.3 | A weakness has been identified in activepieces 0.94.0/0.95.0. This issue affects the function ap_run_action of the comp… |
-| 2026-12-31 09:18:03 | [CVE-2026-162744](https://nvd.nist.gov/vuln/detail/CVE-2026-162744) | Medium | 5.3 | A security vulnerability has been detected in Documenso 2.13.0/2.21.1/2.22.0/2.23.1. Impacted is the function getAllWeb… |
-| 2026-12-31 09:18:03 | [CVE-2026-162745](https://nvd.nist.gov/vuln/detail/CVE-2026-162745) | Low | 2.1 | A flaw has been found in Froala WYSIWYG Editor up to 5.6.0. The impacted element is the function html.set of the file j… |
-| 2026-12-31 09:18:03 | [CVE-2026-162851](https://nvd.nist.gov/vuln/detail/CVE-2026-162851) | Medium | 5.3 | Missing Authorization vulnerability in WPExperts APIExperts Square for WooCommerce woosquare allows Exploiting Incorrec… |
-| 2026-12-31 09:18:03 | [CVE-2026-162853](https://nvd.nist.gov/vuln/detail/CVE-2026-162853) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in bPlugins Countdow… |
+| 2026-12-31 10:18:03 | [CVE-2026-159092](https://nvd.nist.gov/vuln/detail/CVE-2026-159092) | High | 8.8 | Deserialization of Untrusted Data vulnerability in Fullworks Plugins Quick Paypal Payments quick-paypal-payments allows… |
+| 2026-12-31 10:18:04 | [CVE-2026-159773](https://nvd.nist.gov/vuln/detail/CVE-2026-159773) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Travel Engine… |
+| 2026-12-31 10:18:05 | [CVE-2026-159797](https://nvd.nist.gov/vuln/detail/CVE-2026-159797) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in https://themerex.… |
+| 2026-12-31 10:18:05 | [CVE-2026-159808](https://nvd.nist.gov/vuln/detail/CVE-2026-159808) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StylemixThemes Mo… |
+| 2026-12-31 10:18:05 | [CVE-2026-159809](https://nvd.nist.gov/vuln/detail/CVE-2026-159809) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StylemixThemes Mo… |
+| 2026-12-31 10:18:05 | [CVE-2026-159811](https://nvd.nist.gov/vuln/detail/CVE-2026-159811) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StylemixThemes Co… |
+| 2026-12-31 10:18:05 | [CVE-2026-159817](https://nvd.nist.gov/vuln/detail/CVE-2026-159817) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StylemixThemes Ma… |
+| 2026-12-31 10:18:05 | [CVE-2026-159819](https://nvd.nist.gov/vuln/detail/CVE-2026-159819) | High | 8.8 | Deserialization of Untrusted Data vulnerability in StylemixThemes Cost Calculator Builder cost-calculator-builder allow… |
+| 2026-12-31 10:18:06 | [CVE-2026-159821](https://nvd.nist.gov/vuln/detail/CVE-2026-159821) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StylemixThemes Co… |
+| 2026-12-31 10:18:06 | [CVE-2026-159823](https://nvd.nist.gov/vuln/detail/CVE-2026-159823) | High | 8.8 | Deserialization of Untrusted Data vulnerability in StylemixThemes MasterStudy LMS masterstudy-lms-learning-management-s… |
+| 2026-12-31 10:18:06 | [CVE-2026-159831](https://nvd.nist.gov/vuln/detail/CVE-2026-159831) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StylemixThemes Mo… |
+| 2026-12-31 10:18:06 | [CVE-2026-159852](https://nvd.nist.gov/vuln/detail/CVE-2026-159852) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in 2day.sk SuperFakt… |
+| 2026-12-31 10:18:07 | [CVE-2026-162746](https://nvd.nist.gov/vuln/detail/CVE-2026-162746) | Low | 2.1 | A vulnerability has been found in Froala WYSIWYG Editor up to 5.6.1. This affects the function html.set. The manipulati… |
+| 2026-12-31 10:18:07 | [CVE-2026-162747](https://nvd.nist.gov/vuln/detail/CVE-2026-162747) | Low | 1.9 | A vulnerability was found in Aula Star Technology AULA F87 up to 20261209. This impacts an unknown function of the comp… |
+| 2026-12-31 10:18:07 | [CVE-2026-162748](https://nvd.nist.gov/vuln/detail/CVE-2026-162748) | Low | 1.9 | A vulnerability was determined in Aula Star Technology AULA F87 up to 20261209. Affected is an unknown function of the… |
+| 2026-12-31 10:18:07 | [CVE-2026-162749](https://nvd.nist.gov/vuln/detail/CVE-2026-162749) | Low | 1.9 | A vulnerability was identified in Aula Star Technology AULA F87. Affected by this vulnerability is an unknown functiona… |
 
 ## Data source
 
