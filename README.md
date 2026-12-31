@@ -9,23 +9,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 14:23 UTC
+## Latest list — 2026-12-31 15:22 UTC
 
-New CVEs published between 2026-12-31 13:20 UTC and 2026-12-31 14:23 UTC.
+New CVEs published between 2026-12-31 14:23 UTC and 2026-12-31 15:22 UTC.
 
-[Full CSV](data/new-cves-2026-12-31T14-23-23-423179Z.csv)
+[Full CSV](data/new-cves-2026-12-31T15-22-59-120453Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-31 14:19:16 | [CVE-2026-130643](https://nvd.nist.gov/vuln/detail/CVE-2026-130643) | High | 7.7 | Missing Authorization vulnerability in Logo Yazılım Sanayi ve Ticaret A.Ş. Logo Pera allows Accessing Functionality Not… |
-| 2026-12-31 14:19:16 | [CVE-2026-132120](https://nvd.nist.gov/vuln/detail/CVE-2026-132120) | High | 7.7 | Missing Authorization vulnerability in Logo Yazılım Sanayi ve Ticaret A.Ş. Logo Pera allows Accessing Functionality Not… |
-| 2026-12-31 14:19:17 | [CVE-2026-160970](https://nvd.nist.gov/vuln/detail/CVE-2026-160970) | Medium | 5.3 | OATH Toolkit libpskc: values in a signed PSKC file can be changed without breaking the signature in 2.0.1-2.6.15 |
-| 2026-12-31 14:19:17 | [CVE-2026-162426](https://nvd.nist.gov/vuln/detail/CVE-2026-162426) |  |  | Data::Dig versions before 1.001 for Perl allow a step that names a package to call any loaded function or CORE builtin… |
-| 2026-12-31 14:19:17 | [CVE-2026-162488](https://nvd.nist.gov/vuln/detail/CVE-2026-162488) |  |  | Time::Local versions before 1.37 for Perl return a wrong epoch for a valid date after a call with an out-of-range or fr… |
-| 2026-12-31 14:19:17 | [CVE-2026-162762](https://nvd.nist.gov/vuln/detail/CVE-2026-162762) | Medium | 5.5 | A vulnerability has been found in astro node-oembed up to 0.1.2. This issue affects the function fetch/discover/httpGet… |
-| 2026-12-31 14:19:17 | [CVE-2026-162763](https://nvd.nist.gov/vuln/detail/CVE-2026-162763) | Medium | 5.5 | A vulnerability was found in gabceb node-metainspector up to 2.0.0. Impacted is the function fetch of the file index.js… |
-| 2026-12-31 14:19:18 | [CVE-2026-162764](https://nvd.nist.gov/vuln/detail/CVE-2026-162764) | Medium | 5.5 | A vulnerability was determined in Dataelement Bisheng 2.6.0/2.6.0-fix/2.6.0-fix2/2.6.0-fix3. The affected element is an… |
-| 2026-12-31 14:19:18 | [CVE-2026-162765](https://nvd.nist.gov/vuln/detail/CVE-2026-162765) | Low | 2.1 | A vulnerability was identified in Dataelement BiSheng 2.6.0-fix2/2.6.0-fix3/3.0.0/3.0.1/3.0.2. The impacted element is… |
+| 2026-12-31 15:18:03 | [CVE-2021-46745](https://nvd.nist.gov/vuln/detail/CVE-2021-46745) | Low | 1.8 | Insufficient input validation in the AMD Secure Processor (ASP) may allow an attacker to send malformed structures caus… |
+| 2026-12-31 15:18:05 | [CVE-2026-140091](https://nvd.nist.gov/vuln/detail/CVE-2026-140091) |  |  | Net::FTP versions before 3.18 for Perl accept an active mode data connection from any peer. In active mode the client l… |
+| 2026-12-31 15:18:05 | [CVE-2026-160808](https://nvd.nist.gov/vuln/detail/CVE-2026-160808) |  |  | Net::FTP versions from 1.28 before 3.19 for Perl accept plaintext replies sent before the TLS handshake as TLS replies… |
+| 2026-12-31 15:18:05 | [CVE-2026-160809](https://nvd.nist.gov/vuln/detail/CVE-2026-160809) |  |  | Net::NNTP versions from 3.03 before 3.19 for Perl continue in plaintext after a failed TLS handshake in new. With the S… |
+| 2026-12-31 15:18:05 | [CVE-2026-160810](https://nvd.nist.gov/vuln/detail/CVE-2026-160810) |  |  | Net::SMTP versions before 3.19 for Perl allow ESMTP parameter injection via an envelope address containing >. Methods s… |
+| 2026-12-31 15:18:06 | [CVE-2026-161207](https://nvd.nist.gov/vuln/detail/CVE-2026-161207) |  |  | Net::Config versions from 1.0607 before 3.19 for Perl run the user's .libnetrc file as Perl code in a set-gid process.… |
+| 2026-12-31 15:18:06 | [CVE-2026-162766](https://nvd.nist.gov/vuln/detail/CVE-2026-162766) | Medium | 5.5 | A security flaw has been discovered in Dataelement BiSheng 2.6.0-fix2. This affects the function UserDao.get_user of th… |
+| 2026-12-31 15:18:07 | [CVE-2026-162772](https://nvd.nist.gov/vuln/detail/CVE-2026-162772) | Medium | 6.3 | A weakness has been identified in Tencent WeKnora up to 0.9.3. This impacts an unknown function of the file docker-comp… |
+| 2026-12-31 15:18:08 | [CVE-2026-162773](https://nvd.nist.gov/vuln/detail/CVE-2026-162773) | Medium | 6.3 | A security vulnerability has been detected in Tencent WeKnora up to 0.9.3. Affected is an unknown function of the file… |
+| 2026-12-31 15:18:09 | [CVE-2026-162774](https://nvd.nist.gov/vuln/detail/CVE-2026-162774) | Medium | 6.3 | A vulnerability was detected in Tencent WeKnora up to 0.9.3. Affected by this vulnerability is an unknown functionality… |
+| 2026-12-31 15:18:09 | [CVE-2026-163563](https://nvd.nist.gov/vuln/detail/CVE-2026-163563) | High | 7.1 | Cube-studio before 2026.11.01 contains a missing authorization vulnerability in the K8s_View API that allows authentica… |
+| 2026-12-31 15:18:10 | [CVE-2026-163565](https://nvd.nist.gov/vuln/detail/CVE-2026-163565) | Medium | 6.9 | The unoserver_launcher.py component in pandora-analysis/pandora (version 1.14.1 per supplied context) fails to recover… |
+| 2026-12-31 15:18:10 | [CVE-2026-163566](https://nvd.nist.gov/vuln/detail/CVE-2026-163566) | Medium | 5.3 | Jpom before 2.11.17 contains a cross-workspace information disclosure vulnerability in the whiteList() handler of White… |
+| 2026-12-31 15:18:11 | [CVE-2026-163567](https://nvd.nist.gov/vuln/detail/CVE-2026-163567) | Medium | 5.3 | Jpom before 2.11.17 contains an authorization bypass vulnerability in NodeWelcomeController that allows any authenticat… |
+| 2026-12-31 15:18:11 | [CVE-2026-163578](https://nvd.nist.gov/vuln/detail/CVE-2026-163578) | High | 7.1 | Jpom before 2.11.17 contains a cross-workspace authorization bypass vulnerability in ScriptController that allows authe… |
+| 2026-12-31 15:18:13 | [CVE-2026-93469](https://nvd.nist.gov/vuln/detail/CVE-2026-93469) |  |  | Net::Cmd versions before 3.16 for Perl buffer server responses of any size in memory. getline collects data until a lin… |
 
 ## Data source
 
