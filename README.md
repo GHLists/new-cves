@@ -9,59 +9,47 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 19:20 UTC
+## Latest list — 2026-12-31 20:20 UTC
 
-New CVEs published between 2026-12-31 18:18 UTC and 2026-12-31 19:20 UTC.
+New CVEs published between 2026-12-31 19:20 UTC and 2026-12-31 20:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-31T19-20-42-611876Z.csv)
+[Full CSV](data/new-cves-2026-12-31T20-20-08-951697Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-31 18:19:39 | [CVE-2026-162938](https://nvd.nist.gov/vuln/detail/CVE-2026-162938) | High | 7.7 | A security flaw has been discovered in Tenda AC15 15.03.05.19. This vulnerability affects the function formGetPortStatu… |
-| 2026-12-31 18:19:39 | [CVE-2026-162939](https://nvd.nist.gov/vuln/detail/CVE-2026-162939) | High | 7.7 | A weakness has been identified in TOTOLINK EX200 5.2.3c.7200_B20190524. This issue affects the function web_getData of… |
-| 2026-12-31 18:19:39 | [CVE-2026-162940](https://nvd.nist.gov/vuln/detail/CVE-2026-162940) | Low | 2.1 | A security vulnerability has been detected in WPManageNinja FluentAuth Plugin up to 3.2.0. Impacted is the function isU… |
-| 2026-12-31 18:19:40 | [CVE-2026-162941](https://nvd.nist.gov/vuln/detail/CVE-2026-162941) | Medium | 5.5 | A vulnerability was detected in macrozheng mall up to dcaa93b3150352e5044708d7211b5bed0af4509f. The affected element is… |
-| 2026-12-31 18:19:43 | [CVE-2026-163604](https://nvd.nist.gov/vuln/detail/CVE-2026-163604) | Critical | 9.3 | In Craft CMS 5.12.8 and 6.0.0-beta.6, RelationArgumentHandler::getIds() passes the criteria of the relatedToEntries, re… |
-| 2026-12-31 19:18:32 | [CVE-2026-162942](https://nvd.nist.gov/vuln/detail/CVE-2026-162942) | Low | 2.1 | A flaw has been found in macrozheng mall up to 1.0.3. The impacted element is the function Add of the file OmsCartItemC… |
-| 2026-12-31 19:18:32 | [CVE-2026-162943](https://nvd.nist.gov/vuln/detail/CVE-2026-162943) | Medium | 5.5 | A vulnerability has been found in macrozheng mall up to 1.0.3. This affects an unknown function of the file EsProductCo… |
-| 2026-12-31 19:18:33 | [CVE-2026-162944](https://nvd.nist.gov/vuln/detail/CVE-2026-162944) | Low | 1.8 | A vulnerability was found in macrozheng mall up to 1.0.3. This impacts the function doAround of the file mall-common/sr… |
-| 2026-12-31 19:18:36 | [CVE-2026-163623](https://nvd.nist.gov/vuln/detail/CVE-2026-163623) | Medium | 4.8 | Dolibarr ERP CRM 18.0.5 through 24.0.4 contains a formula injection vulnerability in the 'Contacts and their companies'… |
-| 2026-12-31 19:18:37 | [CVE-2026-163624](https://nvd.nist.gov/vuln/detail/CVE-2026-163624) | Low | 2.3 | OpenHarness 0.1.7 through 0.1.9 contains a server-side request forgery protection bypass caused by a time-of-check time… |
-| 2026-12-31 19:18:37 | [CVE-2026-163625](https://nvd.nist.gov/vuln/detail/CVE-2026-163625) | Medium | 6.9 | JimuBI 2.5.0 before 2.5.6 contains an improper signature verification vulnerability in DragSignatureAspect.generatedSig… |
-| 2026-12-31 19:18:37 | [CVE-2026-163626](https://nvd.nist.gov/vuln/detail/CVE-2026-163626) | High | 8.7 | JimuBI 2.5.0 before 2.5.6 contains a missing authorization vulnerability that allows unauthenticated attackers to read… |
-| 2026-12-31 19:18:37 | [CVE-2026-163627](https://nvd.nist.gov/vuln/detail/CVE-2026-163627) | Medium | 6.9 | JimuBI 2.5.0 before 2.5.6 contains a missing authorization vulnerability in the /drag/onlDragDatasetHead/queryAllById e… |
-| 2026-12-31 19:18:37 | [CVE-2026-163628](https://nvd.nist.gov/vuln/detail/CVE-2026-163628) | Medium | 5.3 | Opik before 2.4.6 contains an open redirect vulnerability in the /v1/session/redirect endpoints that allows attackers t… |
-| 2026-12-31 19:18:38 | [CVE-2026-163629](https://nvd.nist.gov/vuln/detail/CVE-2026-163629) | High | 7.5 | Gameyfin 2.7.0 before 2.8.3 contains an improper authentication vulnerability in SSO account linking that allows authen… |
-| 2026-12-31 19:18:38 | [CVE-2026-163630](https://nvd.nist.gov/vuln/detail/CVE-2026-163630) | Critical | 9.3 | imagemagick-webui before 1.1.10 contains an authentication bypass vulnerability that allows unauthenticated attackers t… |
-| 2026-12-31 19:18:38 | [CVE-2026-163631](https://nvd.nist.gov/vuln/detail/CVE-2026-163631) | High | 8.7 | imagemagick-webui before 1.1.10 contains an incomplete blocklist in ImageMagickService._validate_raw_token() that allow… |
-| 2026-12-31 19:18:38 | [CVE-2026-163632](https://nvd.nist.gov/vuln/detail/CVE-2026-163632) | High | 8.3 | nginx-stream-upsync-module 1.0.0 before 1.4.0 contains an out-of-bounds write vulnerability in src/ngx_stream_upsync_mo… |
-| 2026-12-31 19:18:38 | [CVE-2026-163633](https://nvd.nist.gov/vuln/detail/CVE-2026-163633) | High | 7.1 | FileRise before 3.49.0 contains an incorrect authorization vulnerability in FileController::extractZip() that checks on… |
-| 2026-12-31 19:18:39 | [CVE-2026-163634](https://nvd.nist.gov/vuln/detail/CVE-2026-163634) | Medium | 5.3 | Warracker before 1.1.0 contains an insufficient verification vulnerability in the OIDC callback in backend/oidc_handler… |
-| 2026-12-31 19:18:39 | [CVE-2026-163635](https://nvd.nist.gov/vuln/detail/CVE-2026-163635) | Medium | 5.3 | Warracker before 1.1.0 contains a missing authorization vulnerability in get_claims() in backend/warranties_routes.py t… |
-| 2026-12-31 19:18:39 | [CVE-2026-163636](https://nvd.nist.gov/vuln/detail/CVE-2026-163636) | Medium | 5.3 | Warracker before 1.1.0 contains a missing authorization vulnerability in create_warranty_note_entry() that allows authe… |
-| 2026-12-31 19:18:39 | [CVE-2026-163637](https://nvd.nist.gov/vuln/detail/CVE-2026-163637) | High | 7.1 | Warracker before 1.1.0 contains a missing authorization vulnerability in user_can_link_paperless_document() that allows… |
-| 2026-12-31 19:18:39 | [CVE-2026-163638](https://nvd.nist.gov/vuln/detail/CVE-2026-163638) | High | 7.0 | pigallery2 before 4.0.0 contains a mass assignment vulnerability in UserManager.createUser() that allows authenticated… |
-| 2026-12-31 19:18:40 | [CVE-2026-163639](https://nvd.nist.gov/vuln/detail/CVE-2026-163639) | Medium | 6.9 | pigallery2 before 4.0.0 contains an observable timing discrepancy in UserManager.findOne() that skips bcrypt password c… |
-| 2026-12-31 19:18:40 | [CVE-2026-163640](https://nvd.nist.gov/vuln/detail/CVE-2026-163640) | Low | 2.3 | pigallery2 3.8.0 before 4.0.0 contains an insufficient session expiration vulnerability because UserManager.setOidcSubj… |
-| 2026-12-31 19:18:40 | [CVE-2026-163641](https://nvd.nist.gov/vuln/detail/CVE-2026-163641) | High | 8.7 | bark-server 2.1.9 before 2.4.2 contains an uncaught exception vulnerability in Push() that allows unauthenticated attac… |
-| 2026-12-31 19:18:40 | [CVE-2026-163642](https://nvd.nist.gov/vuln/detail/CVE-2026-163642) | High | 8.7 | AnQiCMS before 3.9.2 contains a missing authorization vulnerability in LoginSubWebsite() that allows authenticated admi… |
-| 2026-12-31 19:18:41 | [CVE-2026-163643](https://nvd.nist.gov/vuln/detail/CVE-2026-163643) | High | 7.2 | AnQiCMS before 3.9.2 contains a path traversal vulnerability in UploadDesignZip() that allows authenticated administrat… |
-| 2026-12-31 19:18:41 | [CVE-2026-163644](https://nvd.nist.gov/vuln/detail/CVE-2026-163644) | High | 8.7 | AnQiCMS before 3.9.2 contains an authorization bypass vulnerability in ApiGetRetailerInfo() that allows unauthenticated… |
-| 2026-12-31 19:18:41 | [CVE-2026-163645](https://nvd.nist.gov/vuln/detail/CVE-2026-163645) | High | 8.7 | Opik TypeScript SDK 2.2.123 before 2.5.13 contains a template injection vulnerability in renderJinja2Template() that al… |
-| 2026-12-31 19:18:41 | [CVE-2026-163646](https://nvd.nist.gov/vuln/detail/CVE-2026-163646) | Medium | 5.3 | pH7Builder before 18.5.0 contains a DOM-based cross-site scripting vulnerability that allows unauthenticated attackers… |
-| 2026-12-31 19:18:41 | [CVE-2026-163647](https://nvd.nist.gov/vuln/detail/CVE-2026-163647) | High | 8.5 | Cloud Commander before 20.0.5 contains a stored cross-site scripting vulnerability in getMediaElement() that renders au… |
-| 2026-12-31 19:18:42 | [CVE-2026-163648](https://nvd.nist.gov/vuln/detail/CVE-2026-163648) | High | 8.5 | Cloud Commander before 20.0.5 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML… |
-| 2026-12-31 19:18:42 | [CVE-2026-163649](https://nvd.nist.gov/vuln/detail/CVE-2026-163649) | High | 7.1 | extract-base-iterator before 3.5.2 contains a link following vulnerability in safeJoinPath() that allows remote attacke… |
-| 2026-12-31 19:18:42 | [CVE-2026-163650](https://nvd.nist.gov/vuln/detail/CVE-2026-163650) | Medium | 6.3 | Tolgee before 3.270.5 uses a cryptographically weak pseudo-random number generator for e-mail verification codes, conte… |
-| 2026-12-31 19:18:42 | [CVE-2026-163651](https://nvd.nist.gov/vuln/detail/CVE-2026-163651) | Medium | 5.3 | Tolgee before 3.270.5 contains a missing authentication vulnerability in the /screenshots/** and /uploaded-images/** en… |
-| 2026-12-31 19:18:42 | [CVE-2026-163652](https://nvd.nist.gov/vuln/detail/CVE-2026-163652) | High | 7.7 | jiuwenswarm through 0.2.11 contains an improper certificate validation vulnerability in jiuwenbox/docker/Dockerfile tha… |
-| 2026-12-31 19:18:43 | [CVE-2026-163653](https://nvd.nist.gov/vuln/detail/CVE-2026-163653) | Medium | 6.0 | Kitty 0.43.1 through 0.51.1 contains an insufficiently protected credentials vulnerability in the ssh kitten askpass ha… |
-| 2026-12-31 19:18:43 | [CVE-2026-163654](https://nvd.nist.gov/vuln/detail/CVE-2026-163654) | Medium | 6.9 | PanSou from commit 81f9338 before commit 3839094 contains a server-side request forgery vulnerability in CheckHandler()… |
-| 2026-12-31 19:18:43 | [CVE-2026-163655](https://nvd.nist.gov/vuln/detail/CVE-2026-163655) | High | 8.5 | jiuwenswarm before 0.2.11 contains an incorrect default permissions vulnerability that allows local users to access the… |
-| 2026-12-31 19:18:43 | [CVE-2026-163656](https://nvd.nist.gov/vuln/detail/CVE-2026-163656) | High | 8.4 | SiYuan through 3.9.1 contains a stored cross-site scripting vulnerability that allows attackers to inject script by emb… |
-| 2026-12-31 19:18:43 | [CVE-2026-163657](https://nvd.nist.gov/vuln/detail/CVE-2026-163657) | High | 8.4 | SiYuan through 3.9.1 contains a stored cross-site scripting vulnerability in importSY0() that preserves data-type, data… |
-| 2026-12-31 19:18:44 | [CVE-2026-163658](https://nvd.nist.gov/vuln/detail/CVE-2026-163658) | High | 8.7 | aiortc aioquic before 1.11.0 contains an allocation of resources without limits vulnerability in QuicStreamReceiver.han… |
-| 2026-12-31 19:18:44 | [CVE-2026-163659](https://nvd.nist.gov/vuln/detail/CVE-2026-163659) | Medium | 5.3 | Virto Commerce Contentful module 3.201.0 before 3.1002.0 contains a missing authorization vulnerability in the WebhookH… |
+| 2026-12-31 20:19:11 | [CVE-2026-109880](https://nvd.nist.gov/vuln/detail/CVE-2026-109880) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Elementor Elementor Website Builder elementor allows Cross Site Requ… |
+| 2026-12-31 20:19:12 | [CVE-2026-130881](https://nvd.nist.gov/vuln/detail/CVE-2026-130881) |  |  | Cpanel::JSON::XS versions from 3.0103 before 4.82 for Perl read outside the incremental buffer when the saved parse pos… |
+| 2026-12-31 20:19:12 | [CVE-2026-130882](https://nvd.nist.gov/vuln/detail/CVE-2026-130882) |  |  | Cpanel::JSON::XS versions from 4.13 before 4.82 for Perl write past the output buffer when encoding an integer as JSON_… |
+| 2026-12-31 20:19:12 | [CVE-2026-130883](https://nvd.nist.gov/vuln/detail/CVE-2026-130883) |  |  | Cpanel::JSON::XS versions from 4.42 before 4.82 for Perl crash when encoding a reference to a scalar other than 0 or 1… |
+| 2026-12-31 20:19:12 | [CVE-2026-131931](https://nvd.nist.gov/vuln/detail/CVE-2026-131931) |  |  | Cpanel::JSON::XS versions before 4.82 for Perl negate the most negative integer when decoding it in decode_num. A negat… |
+| 2026-12-31 20:19:12 | [CVE-2026-131932](https://nvd.nist.gov/vuln/detail/CVE-2026-131932) |  |  | Cpanel::JSON::XS versions before 4.82 for Perl leak the arrays and hashes enclosing an object when a filter callback di… |
+| 2026-12-31 20:19:12 | [CVE-2026-131933](https://nvd.nist.gov/vuln/detail/CVE-2026-131933) |  |  | Cpanel::JSON::XS versions from 4.20 before 4.81 for Perl leak the copied keys of a tied hash when a value croaks during… |
+| 2026-12-31 20:19:12 | [CVE-2026-131934](https://nvd.nist.gov/vuln/detail/CVE-2026-131934) |  |  | Cpanel::JSON::XS versions before 4.82 for Perl leak the partial string when a string longer than 16384 bytes fails to d… |
+| 2026-12-31 20:19:12 | [CVE-2026-131936](https://nvd.nist.gov/vuln/detail/CVE-2026-131936) |  |  | Cpanel::JSON::XS versions before 4.84 for Perl allow memory exhaustion by encoding exponent notation as full decimal di… |
+| 2026-12-31 20:19:12 | [CVE-2026-131937](https://nvd.nist.gov/vuln/detail/CVE-2026-131937) |  |  | Cpanel::JSON::XS versions before 4.82 for Perl stop returning values and buffer all further input after a NUL byte in i… |
+| 2026-12-31 20:19:13 | [CVE-2026-134876](https://nvd.nist.gov/vuln/detail/CVE-2026-134876) |  |  | Cpanel::JSON::XS versions from 3.0222 before 4.83 for Perl leak a scalar on every decode of input that starts with a UT… |
+| 2026-12-31 20:19:13 | [CVE-2026-134877](https://nvd.nist.gov/vuln/detail/CVE-2026-134877) |  |  | Cpanel::JSON::XS versions from 3.0103 before 4.83 for Perl leak the arrays and hashes enclosing a tagged value when its… |
+| 2026-12-31 20:19:13 | [CVE-2026-134878](https://nvd.nist.gov/vuln/detail/CVE-2026-134878) |  |  | Cpanel::JSON::XS versions before 4.83 for Perl leak the key of every enclosing object member when a filter callback or… |
+| 2026-12-31 20:19:13 | [CVE-2026-134879](https://nvd.nist.gov/vuln/detail/CVE-2026-134879) |  |  | Cpanel::JSON::XS versions from 4.80 before 4.83 for Perl leak a string copy or an overloaded object when a stringified… |
+| 2026-12-31 20:19:13 | [CVE-2026-162945](https://nvd.nist.gov/vuln/detail/CVE-2026-162945) | Medium | 5.5 | A vulnerability was determined in D-Link DIR-868L 2.05WWB02. Affected is an unknown function of the component HNAP1 SOA… |
+| 2026-12-31 20:19:13 | [CVE-2026-162946](https://nvd.nist.gov/vuln/detail/CVE-2026-162946) | Medium | 5.5 | A vulnerability was identified in radzevich ffmpeg_mcp up to 461f97a1bca52f5c0805e3ca5df7ddb0e3d5dc2a. Affected by this… |
+| 2026-12-31 20:19:14 | [CVE-2026-162947](https://nvd.nist.gov/vuln/detail/CVE-2026-162947) | Medium | 5.5 | A security flaw has been discovered in SourceCodester Patients Waiting Area Queue Management System 1.0. Affected by th… |
+| 2026-12-31 20:19:14 | [CVE-2026-163595](https://nvd.nist.gov/vuln/detail/CVE-2026-163595) |  |  | Cpanel::JSON::XS versions from 4.43 before 4.44 for Perl hang and read out of bounds when sorting non-ASCII Latin-1 key… |
+| 2026-12-31 20:19:14 | [CVE-2026-163596](https://nvd.nist.gov/vuln/detail/CVE-2026-163596) |  |  | Cpanel::JSON::XS versions from 4.80 before 4.84 for Perl accept a hash or array for a field declared Str in decode_and_… |
+| 2026-12-31 20:19:14 | [CVE-2026-163597](https://nvd.nist.gov/vuln/detail/CVE-2026-163597) |  |  | Cpanel::JSON::XS versions before 4.84 for Perl return two values in list context when decoding input with a UTF-16 or U… |
+| 2026-12-31 20:19:14 | [CVE-2026-163598](https://nvd.nist.gov/vuln/detail/CVE-2026-163598) |  |  | Cpanel::JSON::XS versions before 4.84 for Perl release attacker-chosen pointers from a forged object in DESTROY. A Cpan… |
+| 2026-12-31 20:19:14 | [CVE-2026-163599](https://nvd.nist.gov/vuln/detail/CVE-2026-163599) |  |  | Cpanel::JSON::XS versions before 4.84 for Perl allow memory exhaustion by copying keys on every sort comparison during… |
+| 2026-12-31 20:19:14 | [CVE-2026-163600](https://nvd.nist.gov/vuln/detail/CVE-2026-163600) |  |  | Cpanel::JSON::XS versions before 4.84 for Perl leak the tag of a tagged value when decoding its value dies in decode_ta… |
+| 2026-12-31 20:19:15 | [CVE-2026-163601](https://nvd.nist.gov/vuln/detail/CVE-2026-163601) |  |  | Cpanel::JSON::XS versions before 4.84 for Perl leave a decoder in utf8 mode after a document with a byte order mark fai… |
+| 2026-12-31 20:19:15 | [CVE-2026-163602](https://nvd.nist.gov/vuln/detail/CVE-2026-163602) |  |  | Cpanel::JSON::XS versions before 4.84 for Perl free a buffer twice when appending to incremental text shared with a cop… |
+| 2026-12-31 20:19:15 | [CVE-2026-163621](https://nvd.nist.gov/vuln/detail/CVE-2026-163621) |  |  | Cpanel::JSON::XS versions from 3.0206 before 3.0223 for Perl execute text from a JSON document as Perl code under allow… |
+| 2026-12-31 20:19:15 | [CVE-2026-163622](https://nvd.nist.gov/vuln/detail/CVE-2026-163622) |  |  | Cpanel::JSON::XS versions before 4.84 for Perl produce malformed UTF-8 from a string mixing byte escapes with non-ASCII… |
+| 2026-12-31 20:19:15 | [CVE-2026-163661](https://nvd.nist.gov/vuln/detail/CVE-2026-163661) | High | 8.5 | HDF4 through 4.4.0 contains a stack-based buffer overflow in nssdc_read_cdf() in mfhdf/src/nssdc.c, which reads each CD… |
+| 2026-12-31 20:19:15 | [CVE-2026-163662](https://nvd.nist.gov/vuln/detail/CVE-2026-163662) | High | 8.5 | HDF4 through 4.4.0 contains a heap-based buffer overflow in nssdc_read_cdf() in mfhdf/src/nssdc.c, which uses the entry… |
+| 2026-12-31 20:19:15 | [CVE-2026-163663](https://nvd.nist.gov/vuln/detail/CVE-2026-163663) | High | 8.5 | HDF4 through 4.4.0 contains a stack-based buffer overflow in GRIget_image_list() in hdf/src/mfgr.c, which reads image d… |
+| 2026-12-31 20:19:15 | [CVE-2026-163664](https://nvd.nist.gov/vuln/detail/CVE-2026-163664) | High | 8.5 | HDF4 through 4.4.0 contains an integer overflow in the hdfimport tool in mfhdf/hdfimport/hdfimport.c, which multiplies… |
+| 2026-12-31 20:19:15 | [CVE-2026-163665](https://nvd.nist.gov/vuln/detail/CVE-2026-163665) | High | 8.5 | HDF4 through 4.4.0 contains a heap-based buffer overflow in gscale() in mfhdf/hdfimport/hdfimport.c, which reads dimens… |
+| 2026-12-31 20:19:16 | [CVE-2026-163672](https://nvd.nist.gov/vuln/detail/CVE-2026-163672) | Critical | 9.8 | Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in eanygo SadernT. T… |
 
 ## Data source
 
