@@ -9,48 +9,86 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 23:22 UTC
+## Latest list — 2027-01-01 01:20 UTC
 
-New CVEs published between 2026-12-31 22:18 UTC and 2026-12-31 23:22 UTC.
+New CVEs published between 2027-01-01 00:18 UTC and 2027-01-01 01:20 UTC.
 
-[Full CSV](data/new-cves-2026-12-31T23-22-35-071033Z.csv)
+[Full CSV](data/new-cves-2027-01-01T01-20-36-349727Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2026-12-31 22:19:16 | [CVE-2026-162953](https://nvd.nist.gov/vuln/detail/CVE-2026-162953) | Medium | 5.5 | A flaw has been found in code-projects Concert Management System 1.0. This vulnerability affects unknown code of the fi… |
-| 2026-12-31 22:19:16 | [CVE-2026-162954](https://nvd.nist.gov/vuln/detail/CVE-2026-162954) | Medium | 5.5 | A vulnerability has been found in code-projects Concert Management System 1.0. This issue affects some unknown processi… |
-| 2026-12-31 22:19:16 | [CVE-2026-162955](https://nvd.nist.gov/vuln/detail/CVE-2026-162955) | Medium | 5.5 | A vulnerability was found in code-projects Concert Management System 1.0. Impacted is an unknown function of the file v… |
-| 2026-12-31 22:19:16 | [CVE-2026-162956](https://nvd.nist.gov/vuln/detail/CVE-2026-162956) | Low | 2.1 | A vulnerability was determined in code-projects Concert Management System 1.0. The affected element is an unknown funct… |
-| 2026-12-31 22:19:17 | [CVE-2026-163667](https://nvd.nist.gov/vuln/detail/CVE-2026-163667) | Medium | 6.1 | Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in Radware AppWall.… |
-| 2026-12-31 22:19:17 | [CVE-2026-163668](https://nvd.nist.gov/vuln/detail/CVE-2026-163668) | Medium | 6.1 | Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in 7Twenty 7Twenty B… |
-| 2026-12-31 22:19:17 | [CVE-2026-163680](https://nvd.nist.gov/vuln/detail/CVE-2026-163680) | High | 8.7 | Blood before 0.0.27 contains an incorrect authorization vulnerability in @deriver capability ceiling enforcement that i… |
-| 2026-12-31 22:19:17 | [CVE-2026-163681](https://nvd.nist.gov/vuln/detail/CVE-2026-163681) | High | 8.7 | Blood before 0.0.27 contains an inefficient algorithmic complexity vulnerability in bproto-generated protobuf decoders… |
-| 2026-12-31 22:19:17 | [CVE-2026-163682](https://nvd.nist.gov/vuln/detail/CVE-2026-163682) | Medium | 6.1 | MCP Registry 0.0.1 before 1.8.44 contains an incorrect authorization vulnerability that allows attackers to take over n… |
-| 2026-12-31 22:19:17 | [CVE-2026-163683](https://nvd.nist.gov/vuln/detail/CVE-2026-163683) | Medium | 6.3 | aioquic before 1.11.0 contains an insufficient verification of data authenticity vulnerability in QuicConnection._handl… |
-| 2026-12-31 22:19:18 | [CVE-2026-163684](https://nvd.nist.gov/vuln/detail/CVE-2026-163684) | Critical | 9.3 | AgentBox before 0.39.0 contains an argument injection vulnerability in the relay's handleGitRpc() function that allows… |
-| 2026-12-31 22:19:18 | [CVE-2026-163685](https://nvd.nist.gov/vuln/detail/CVE-2026-163685) | High | 8.7 | bincode-next through 3.2.1 contains a memory allocation with excessive size value vulnerability in the HashMap and Hash… |
-| 2026-12-31 22:19:18 | [CVE-2026-163686](https://nvd.nist.gov/vuln/detail/CVE-2026-163686) | High | 8.3 | sandboxd 0.1.0 before 0.3.1 contains an improper link resolution vulnerability in v1ListFiles(), v1FileContent() and v1… |
-| 2026-12-31 22:19:18 | [CVE-2026-163694](https://nvd.nist.gov/vuln/detail/CVE-2026-163694) | High | 8.7 | Kilo CLI before 7.4.1 contains a hard-coded credentials vulnerability that allows attackers to authenticate to the back… |
-| 2026-12-31 22:19:18 | [CVE-2026-163695](https://nvd.nist.gov/vuln/detail/CVE-2026-163695) | High | 8.7 | LabyMod Server API (labymod4-server-api) before 1.0.14 contains a denial of service vulnerability that allows connected… |
-| 2026-12-31 22:19:19 | [CVE-2026-163696](https://nvd.nist.gov/vuln/detail/CVE-2026-163696) | Medium | 4.6 | OpenPanel before 3.35.5 contains a sensitive information exposure vulnerability because log redaction checks only objec… |
-| 2026-12-31 22:19:19 | [CVE-2026-163697](https://nvd.nist.gov/vuln/detail/CVE-2026-163697) | High | 7.1 | QuantumNous New API 0.10.8-alpha.1 before 1.0.0-rc.53 contains a quota bypass vulnerability in PostConsumeUserSubscript… |
-| 2026-12-31 22:19:19 | [CVE-2026-163698](https://nvd.nist.gov/vuln/detail/CVE-2026-163698) | Medium | 5.1 | Krayin CRM before 2.2.9 contains a stored cross-site scripting vulnerability that allows authenticated users with activ… |
-| 2026-12-31 22:19:19 | [CVE-2026-163699](https://nvd.nist.gov/vuln/detail/CVE-2026-163699) | High | 8.5 | Krayin CRM before 2.2.9 contains a privilege escalation vulnerability that allows non-administrator users to create acc… |
-| 2026-12-31 23:18:14 | [CVE-2026-162957](https://nvd.nist.gov/vuln/detail/CVE-2026-162957) | Medium | 6.9 | A vulnerability was identified in Qualitor up to 8.24.4.120. The impacted element is an unknown function of the file ht… |
-| 2026-12-31 23:18:15 | [CVE-2026-162958](https://nvd.nist.gov/vuln/detail/CVE-2026-162958) | Medium | 5.5 | A security flaw has been discovered in SourceCodester Employee Payslip Generator 1.2.0. This affects the function updat… |
-| 2026-12-31 23:18:16 | [CVE-2026-162959](https://nvd.nist.gov/vuln/detail/CVE-2026-162959) | Medium | 5.5 | A weakness has been identified in SourceCodester School Management System 1.0. This impacts an unknown function of the… |
-| 2026-12-31 23:18:16 | [CVE-2026-162960](https://nvd.nist.gov/vuln/detail/CVE-2026-162960) | Critical | 9.3 | A security vulnerability has been detected in Linksys RE6700 1.2.07.001. Affected is the function systemCommand/pingsta… |
-| 2026-12-31 23:18:16 | [CVE-2026-163700](https://nvd.nist.gov/vuln/detail/CVE-2026-163700) | High | 8.6 | LabyMod 4 4.0.0 before 4.4.12 on Windows contains a remote code execution vulnerability that allows malicious Minecraft… |
-| 2026-12-31 23:18:16 | [CVE-2026-163707](https://nvd.nist.gov/vuln/detail/CVE-2026-163707) | Low | 3.7 | The ammonia crate 4.2.0 before 4.2.9 for Rust allows a panic via deeply nested Cascading Style Sheets (CSS) style rules… |
-| 2026-12-31 23:18:16 | [CVE-2026-163708](https://nvd.nist.gov/vuln/detail/CVE-2026-163708) | High | 7.1 | @green-tea/core before 26.11.0-rc.2 accepts WebSocket upgrades from any Origin, which allows cross-site WebSocket hijac… |
-| 2026-12-31 23:18:17 | [CVE-2026-163709](https://nvd.nist.gov/vuln/detail/CVE-2026-163709) | Medium | 5.3 | @green-tea/core before 26.11.0-rc.2 writes internal error messages into SSE and NDJSON error frames sent to clients, ex… |
-| 2026-12-31 23:18:17 | [CVE-2026-163710](https://nvd.nist.gov/vuln/detail/CVE-2026-163710) | Medium | 5.3 | @green-tea/core before 26.11.0-rc.2, when trustProxy is enabled, uses the left-most X-Forwarded-For entry as ctx.ip. Th… |
-| 2026-12-31 23:18:17 | [CVE-2026-163711](https://nvd.nist.gov/vuln/detail/CVE-2026-163711) | Medium | 5.3 | @green-tea/core before 26.11.0-rc.2, when CORS is configured with origins '*' and credentials enabled, reflects any req… |
-| 2026-12-31 23:18:17 | [CVE-2026-163712](https://nvd.nist.gov/vuln/detail/CVE-2026-163712) | Medium | 5.9 | @green-tea/core before 26.11.0-rc.2 on Node.js does not bound slow request headers, allowing unauthenticated remote att… |
-| 2026-12-31 23:18:17 | [CVE-2026-163713](https://nvd.nist.gov/vuln/detail/CVE-2026-163713) | Medium | 5.9 | @green-tea/core before 26.11.0-rc.2 on Node.js does not bound half-open WebSocket connections, allowing unauthenticated… |
-| 2026-12-31 23:18:17 | [CVE-2026-163714](https://nvd.nist.gov/vuln/detail/CVE-2026-163714) | Medium | 5.9 | @green-tea/core before 26.11.0-rc.2 serves dotfiles (for example /.env) from the static file root, allowing remote atta… |
-| 2026-12-31 23:18:18 | [CVE-2026-163715](https://nvd.nist.gov/vuln/detail/CVE-2026-163715) | Low | 3.7 | In agno before 2.6.21, when LocalFileSystemTools is included, write_file in libs/agno/agno/tools/local_file_system.py d… |
-| 2026-12-31 23:18:18 | [CVE-2026-163716](https://nvd.nist.gov/vuln/detail/CVE-2026-163716) | Medium | 6.5 | DroneBridge for ESP32 versions 2.2.0RC1, 2.2.0, 2.2.1, and 2.3.0 before 2.4.0 contain a stack-based buffer overflow in… |
+| 2027-01-01 00:19:39 | [CVE-2026-128366](https://nvd.nist.gov/vuln/detail/CVE-2026-128366) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:39 | [CVE-2026-128368](https://nvd.nist.gov/vuln/detail/CVE-2026-128368) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:39 | [CVE-2026-128374](https://nvd.nist.gov/vuln/detail/CVE-2026-128374) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:39 | [CVE-2026-128375](https://nvd.nist.gov/vuln/detail/CVE-2026-128375) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:39 | [CVE-2026-128376](https://nvd.nist.gov/vuln/detail/CVE-2026-128376) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:39 | [CVE-2026-128378](https://nvd.nist.gov/vuln/detail/CVE-2026-128378) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:39 | [CVE-2026-128377](https://nvd.nist.gov/vuln/detail/CVE-2026-128377) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:39 | [CVE-2026-128379](https://nvd.nist.gov/vuln/detail/CVE-2026-128379) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:39 | [CVE-2026-128380](https://nvd.nist.gov/vuln/detail/CVE-2026-128380) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:39 | [CVE-2026-128381](https://nvd.nist.gov/vuln/detail/CVE-2026-128381) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128382](https://nvd.nist.gov/vuln/detail/CVE-2026-128382) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128383](https://nvd.nist.gov/vuln/detail/CVE-2026-128383) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128384](https://nvd.nist.gov/vuln/detail/CVE-2026-128384) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128385](https://nvd.nist.gov/vuln/detail/CVE-2026-128385) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128386](https://nvd.nist.gov/vuln/detail/CVE-2026-128386) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128387](https://nvd.nist.gov/vuln/detail/CVE-2026-128387) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128388](https://nvd.nist.gov/vuln/detail/CVE-2026-128388) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128389](https://nvd.nist.gov/vuln/detail/CVE-2026-128389) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128390](https://nvd.nist.gov/vuln/detail/CVE-2026-128390) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128391](https://nvd.nist.gov/vuln/detail/CVE-2026-128391) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128393](https://nvd.nist.gov/vuln/detail/CVE-2026-128393) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128392](https://nvd.nist.gov/vuln/detail/CVE-2026-128392) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128394](https://nvd.nist.gov/vuln/detail/CVE-2026-128394) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128395](https://nvd.nist.gov/vuln/detail/CVE-2026-128395) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:40 | [CVE-2026-128396](https://nvd.nist.gov/vuln/detail/CVE-2026-128396) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:41 | [CVE-2026-128397](https://nvd.nist.gov/vuln/detail/CVE-2026-128397) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:41 | [CVE-2026-128398](https://nvd.nist.gov/vuln/detail/CVE-2026-128398) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:41 | [CVE-2026-128399](https://nvd.nist.gov/vuln/detail/CVE-2026-128399) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:41 | [CVE-2026-128401](https://nvd.nist.gov/vuln/detail/CVE-2026-128401) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:41 | [CVE-2026-128400](https://nvd.nist.gov/vuln/detail/CVE-2026-128400) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:41 | [CVE-2026-128402](https://nvd.nist.gov/vuln/detail/CVE-2026-128402) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:41 | [CVE-2026-163717](https://nvd.nist.gov/vuln/detail/CVE-2026-163717) | Medium | 6.5 | parseCommandAuth() in ftpCommandElaborate.c in uFTP before 4.2.0 sometimes transmits cleartext data. It clears only log… |
+| 2027-01-01 00:19:41 | [CVE-2026-163718](https://nvd.nist.gov/vuln/detail/CVE-2026-163718) | High | 7.5 | evaluateControlChannel() in controlChannel/controlChannel.c (lines 102-131) in uFTP before 4.2.0 has a long loop becaus… |
+| 2027-01-01 00:19:41 | [CVE-2026-163719](https://nvd.nist.gov/vuln/detail/CVE-2026-163719) | High | 7.5 | evaluateControlChannel() in controlChannel/controlChannel.c in uFTP before 4.2.0 allows slot exhaustion. It calls check… |
+| 2027-01-01 00:19:42 | [CVE-2026-163720](https://nvd.nist.gov/vuln/detail/CVE-2026-163720) | High | 7.5 | handleThreadReuse() in library/serverHelpers.c in uFTP before 4.2.0 has a race condition. It joins a prior data-channel… |
+| 2027-01-01 00:19:42 | [CVE-2026-163721](https://nvd.nist.gov/vuln/detail/CVE-2026-163721) | High | 8.1 | parseCommandSite() and setPermissions() in ftpCommandElaborate.c in uFTP through 4.2.0 allow traversal because they con… |
+| 2027-01-01 00:19:42 | [CVE-2026-163722](https://nvd.nist.gov/vuln/detail/CVE-2026-163722) | Medium | 5.3 | Dolibarr ERP CRM 24.0.4 and prior contain an exposure of private personal information vulnerability in the users REST A… |
+| 2027-01-01 00:19:42 | [CVE-2026-163723](https://nvd.nist.gov/vuln/detail/CVE-2026-163723) | High | 8.1 | my_realpath(), is_prefix(), and getSafePath() in ftpData.c in uFTP before 4.2.0 fail to confine FTP file operations to… |
+| 2027-01-01 00:19:42 | [CVE-2026-163724](https://nvd.nist.gov/vuln/detail/CVE-2026-163724) | Medium | 6.5 | socketPrintf() and socketWorkerPrintf() in library/connection.c in uFTP before 4.2.0 format '%s' string arguments into… |
+| 2027-01-01 00:19:43 | [CVE-2026-163725](https://nvd.nist.gov/vuln/detail/CVE-2026-163725) | High | 8.8 | FILE_GetDirectoryInodeList() in library/fileManagement.c (invoked via writeListDataInfoToSocket() in ftpData.c) in uFTP… |
+| 2027-01-01 00:19:43 | [CVE-2026-163726](https://nvd.nist.gov/vuln/detail/CVE-2026-163726) | Medium | 5.9 | parseCommandCcc() in ftpCommandElaborate.c in uFTP before 4.2.0 allows a downgrade. It shuts down control-channel TLS v… |
+| 2027-01-01 00:19:43 | [CVE-2026-163727](https://nvd.nist.gov/vuln/detail/CVE-2026-163727) | Medium | 5.3 | loginFailsDataType in ftpData.h, parseCommandPass() in ftpCommandElaborate.c, and searchInLoginFailsVector() in ftpData… |
+| 2027-01-01 00:19:43 | [CVE-2026-163728](https://nvd.nist.gov/vuln/detail/CVE-2026-163728) | Medium | 6.5 | processListNlst() in dataChannel/dataChannel.c, writeListDataInfoToSocket() in ftpData.c, and workerCleanup() / resetWo… |
+| 2027-01-01 00:19:43 | [CVE-2026-163729](https://nvd.nist.gov/vuln/detail/CVE-2026-163729) | Medium | 6.4 | parseCommandPort() and parseCommandEprt() in ftpCommandElaborate.c, together with active data-connection setup in dataC… |
+| 2027-01-01 00:19:43 | [CVE-2026-163730](https://nvd.nist.gov/vuln/detail/CVE-2026-163730) | High | 7.1 | In uFTP before 4.2.0, resetWorkerData() in ftpData.c initializes workerData.socketConnection and passiveListeningSocket… |
+| 2027-01-01 00:19:44 | [CVE-2026-163731](https://nvd.nist.gov/vuln/detail/CVE-2026-163731) | High | 7.5 | parseCommandList() in ftpCommandElaborate.c in uFTP before 4.2.0 frees and reallocates the per-client dynamic string li… |
+| 2027-01-01 00:19:44 | [CVE-2026-163732](https://nvd.nist.gov/vuln/detail/CVE-2026-163732) | Low | 3.1 | In uFTP before 4.3.0, parseCommandRest() and parseCommandRetr() in ftpCommandElaborate.c, together with processCommand(… |
+| 2027-01-01 00:19:44 | [CVE-2026-163733](https://nvd.nist.gov/vuln/detail/CVE-2026-163733) | High | 8.8 | The burn-ndarray crate before 0.22.0-pre.3 for Rust (of the Burn deep learning framework) constructs tensors from seria… |
+| 2027-01-01 00:19:45 | [CVE-2026-163734](https://nvd.nist.gov/vuln/detail/CVE-2026-163734) | High | 8.1 | The webbrowser crate before 1.22 for Rust (i.e., on Unix platforms handled by src/unix.rs) substitutes the caller-suppl… |
+| 2027-01-01 00:19:45 | [CVE-2026-21572](https://nvd.nist.gov/vuln/detail/CVE-2026-21572) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:45 | [CVE-2026-21573](https://nvd.nist.gov/vuln/detail/CVE-2026-21573) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:45 | [CVE-2026-21574](https://nvd.nist.gov/vuln/detail/CVE-2026-21574) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:45 | [CVE-2026-21578](https://nvd.nist.gov/vuln/detail/CVE-2026-21578) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:45 | [CVE-2026-21576](https://nvd.nist.gov/vuln/detail/CVE-2026-21576) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:45 | [CVE-2026-21581](https://nvd.nist.gov/vuln/detail/CVE-2026-21581) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:45 | [CVE-2026-21583](https://nvd.nist.gov/vuln/detail/CVE-2026-21583) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:45 | [CVE-2026-21585](https://nvd.nist.gov/vuln/detail/CVE-2026-21585) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 00:19:45 | [CVE-2026-21597](https://nvd.nist.gov/vuln/detail/CVE-2026-21597) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128370](https://nvd.nist.gov/vuln/detail/CVE-2026-128370) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128403](https://nvd.nist.gov/vuln/detail/CVE-2026-128403) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128405](https://nvd.nist.gov/vuln/detail/CVE-2026-128405) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128404](https://nvd.nist.gov/vuln/detail/CVE-2026-128404) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128406](https://nvd.nist.gov/vuln/detail/CVE-2026-128406) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128407](https://nvd.nist.gov/vuln/detail/CVE-2026-128407) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128408](https://nvd.nist.gov/vuln/detail/CVE-2026-128408) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128409](https://nvd.nist.gov/vuln/detail/CVE-2026-128409) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128410](https://nvd.nist.gov/vuln/detail/CVE-2026-128410) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128411](https://nvd.nist.gov/vuln/detail/CVE-2026-128411) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128412](https://nvd.nist.gov/vuln/detail/CVE-2026-128412) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:23 | [CVE-2026-128413](https://nvd.nist.gov/vuln/detail/CVE-2026-128413) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:24 | [CVE-2026-128414](https://nvd.nist.gov/vuln/detail/CVE-2026-128414) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
+| 2027-01-01 01:17:24 | [CVE-2026-128415](https://nvd.nist.gov/vuln/detail/CVE-2026-128415) |  |  | Rejected reason: To maintain compliance with CNA rules, we have rejected this CVE record because it has not been used. |
 
 ## Data source
 
