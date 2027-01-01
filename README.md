@@ -9,16 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 13:18 UTC
+## Latest list — 2027-01-01 14:19 UTC
 
-New CVEs published between 2027-01-01 12:18 UTC and 2027-01-01 13:18 UTC.
+New CVEs published between 2027-01-01 13:18 UTC and 2027-01-01 14:19 UTC.
 
-[Full CSV](data/new-cves-2027-01-01T13-18-38-394262Z.csv)
+[Full CSV](data/new-cves-2027-01-01T14-19-20-334386Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2027-01-01 12:19:17 | [CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358) | Critical | 9.3 | CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 2… |
-| 2027-01-01 13:17:23 | [CVE-2027-26722](https://nvd.nist.gov/vuln/detail/CVE-2027-26722) | High | 8.5 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WebberZone Top 10… |
+| 2027-01-01 14:18:34 | [CVE-2026-148694](https://nvd.nist.gov/vuln/detail/CVE-2026-148694) | Medium | 5.3 | This vulnerability exists in the eMudhra emBridge due to improper validation of the Origin and Host headers. An unauthe… |
+| 2027-01-01 14:18:35 | [CVE-2026-148695](https://nvd.nist.gov/vuln/detail/CVE-2026-148695) | Medium | 5.3 | This vulnerability exists in the eMudhra emBridge due to improper validation of the certificate Subject Common Name (CN… |
+| 2027-01-01 14:18:35 | [CVE-2026-148696](https://nvd.nist.gov/vuln/detail/CVE-2026-148696) | High | 7.6 | This vulnerability exists in the eMudhra emBridge due to the presence of a hard-coded credentials, TLS server certifica… |
+| 2027-01-01 14:18:42 | [CVE-2026-160013](https://nvd.nist.gov/vuln/detail/CVE-2026-160013) | Critical | 9.9 | Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gal… |
+| 2027-01-01 14:18:48 | [CVE-2026-163877](https://nvd.nist.gov/vuln/detail/CVE-2026-163877) | High | 7.0 | Lunalytics through 0.10.23 contains an incorrect authorization vulnerability in server/middleware/user/permission/updat… |
+| 2027-01-01 14:18:49 | [CVE-2026-163878](https://nvd.nist.gov/vuln/detail/CVE-2026-163878) | Medium | 5.3 | GNOME Evolution from 3.35.1 through 3.62.2 contains a NULL pointer dereference vulnerability in mail_part_vcard_save_cl… |
 
 ## Data source
 
