@@ -9,30 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 11:18 UTC
+## Latest list — 2027-01-01 13:18 UTC
 
-New CVEs published between 2027-01-01 10:19 UTC and 2027-01-01 11:18 UTC.
+New CVEs published between 2027-01-01 12:18 UTC and 2027-01-01 13:18 UTC.
 
-[Full CSV](data/new-cves-2027-01-01T11-18-50-933555Z.csv)
+[Full CSV](data/new-cves-2027-01-01T13-18-38-394262Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2027-01-01 11:17:38 | [CVE-2026-143988](https://nvd.nist.gov/vuln/detail/CVE-2026-143988) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in DAEXT Autolinks M… |
-| 2027-01-01 11:17:39 | [CVE-2026-144109](https://nvd.nist.gov/vuln/detail/CVE-2026-144109) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in tacticais Payment… |
-| 2027-01-01 11:17:40 | [CVE-2026-159093](https://nvd.nist.gov/vuln/detail/CVE-2026-159093) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in YayCommerce YayEx… |
-| 2027-01-01 11:17:40 | [CVE-2026-159832](https://nvd.nist.gov/vuln/detail/CVE-2026-159832) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Smart Widgets… |
-| 2027-01-01 11:17:40 | [CVE-2026-159883](https://nvd.nist.gov/vuln/detail/CVE-2026-159883) | High | 7.5 | Allocation of Resources Without Limits or Throttling vulnerability in Magepeople inc. Booking and Rental Manager bookin… |
-| 2027-01-01 11:17:41 | [CVE-2026-159885](https://nvd.nist.gov/vuln/detail/CVE-2026-159885) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Magepeople inc. W… |
-| 2027-01-01 11:17:41 | [CVE-2026-159922](https://nvd.nist.gov/vuln/detail/CVE-2026-159922) | High | 7.5 | Allocation of Resources Without Limits or Throttling vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addon… |
-| 2027-01-01 11:17:42 | [CVE-2026-159974](https://nvd.nist.gov/vuln/detail/CVE-2026-159974) | High | 7.7 | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WPFunnels Team WPFunnel… |
-| 2027-01-01 11:17:42 | [CVE-2026-159977](https://nvd.nist.gov/vuln/detail/CVE-2026-159977) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Techsupport ECPay… |
-| 2027-01-01 11:17:43 | [CVE-2026-159978](https://nvd.nist.gov/vuln/detail/CVE-2026-159978) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Kodezen LLC Acade… |
-| 2027-01-01 11:17:43 | [CVE-2026-159979](https://nvd.nist.gov/vuln/detail/CVE-2026-159979) | High | 7.1 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in miniOrange WordPr… |
-| 2027-01-01 11:17:43 | [CVE-2026-159985](https://nvd.nist.gov/vuln/detail/CVE-2026-159985) | High | 8.0 | Improper Control of Generation of Code ('Code Injection') vulnerability in POSIMYTH Innovations WDesignkit wdesignkit a… |
-| 2027-01-01 11:17:43 | [CVE-2026-159995](https://nvd.nist.gov/vuln/detail/CVE-2026-159995) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Sublium Subscriptions for WooCommerce by Sublium sublium-subscriptio… |
-| 2027-01-01 11:17:44 | [CVE-2026-159999](https://nvd.nist.gov/vuln/detail/CVE-2026-159999) | High | 8.8 | Cross-Site Request Forgery (CSRF) vulnerability in Iqonic Design KiviCare kivicare-clinic-management-system allows Cros… |
-| 2027-01-01 11:17:44 | [CVE-2027-26709](https://nvd.nist.gov/vuln/detail/CVE-2027-26709) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Sastra Addons & Themes S… |
-| 2027-01-01 11:17:45 | [CVE-2027-26714](https://nvd.nist.gov/vuln/detail/CVE-2027-26714) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Justin Nealey DesignSetG… |
+| 2027-01-01 12:19:17 | [CVE-2026-149358](https://nvd.nist.gov/vuln/detail/CVE-2026-149358) | Critical | 9.3 | CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 2… |
+| 2027-01-01 13:17:23 | [CVE-2027-26722](https://nvd.nist.gov/vuln/detail/CVE-2027-26722) | High | 8.5 | Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WebberZone Top 10… |
 
 ## Data source
 
