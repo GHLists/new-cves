@@ -9,21 +9,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 08:19 UTC
+## Latest list — 2027-01-01 10:19 UTC
 
-New CVEs published between 2027-01-01 07:18 UTC and 2027-01-01 08:19 UTC.
+New CVEs published between 2027-01-01 09:18 UTC and 2027-01-01 10:19 UTC.
 
-[Full CSV](data/new-cves-2027-01-01T08-19-23-6442Z.csv)
+[Full CSV](data/new-cves-2027-01-01T10-19-38-599647Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2027-01-01 08:18:01 | [CVE-2026-160018](https://nvd.nist.gov/vuln/detail/CVE-2026-160018) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Andrea Tarantini BP Prof… |
-| 2027-01-01 08:18:01 | [CVE-2027-26665](https://nvd.nist.gov/vuln/detail/CVE-2027-26665) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in bPlugins Stepped… |
-| 2027-01-01 08:18:01 | [CVE-2027-26666](https://nvd.nist.gov/vuln/detail/CVE-2027-26666) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Sastra Addons & Themes S… |
-| 2027-01-01 08:18:02 | [CVE-2027-26667](https://nvd.nist.gov/vuln/detail/CVE-2027-26667) | Medium | 4.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in wpWax Directorist direct… |
-| 2027-01-01 08:18:02 | [CVE-2027-26668](https://nvd.nist.gov/vuln/detail/CVE-2027-26668) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Justin Nealey DesignSetG… |
-| 2027-01-01 08:18:02 | [CVE-2027-26669](https://nvd.nist.gov/vuln/detail/CVE-2027-26669) | Medium | 4.3 | Missing Authorization vulnerability in Creator LMS Creator LMS creatorlms allows Exploiting Incorrectly Configured Acce… |
-| 2027-01-01 08:18:02 | [CVE-2027-26671](https://nvd.nist.gov/vuln/detail/CVE-2027-26671) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Sastra Addons & T… |
+| 2027-01-01 10:17:23 | [CVE-2027-1972](https://nvd.nist.gov/vuln/detail/CVE-2027-1972) | Medium | 5.4 | Postiz offers an MCP server that accepts the same API key as the public API and exposes the Postiz tools and the AI age… |
+| 2027-01-01 10:17:24 | [CVE-2027-1973](https://nvd.nist.gov/vuln/detail/CVE-2027-1973) | Medium | 6.5 | Postiz offers an AI chat assistant. The library behind it validates the request body with a schema and keeps an error f… |
+| 2027-01-01 10:17:25 | [CVE-2027-1974](https://nvd.nist.gov/vuln/detail/CVE-2027-1974) | Medium | 4.3 | Postiz limits the number of webhooks an organization can have by its subscription plan. The backend checked that limit… |
+| 2027-01-01 10:17:25 | [CVE-2027-1975](https://nvd.nist.gov/vuln/detail/CVE-2027-1975) | Medium | 5.4 | Postiz can split a long post into a thread with the help of a language model. The request carries the post and the maxi… |
+| 2027-01-01 10:17:25 | [CVE-2027-1976](https://nvd.nist.gov/vuln/detail/CVE-2027-1976) | Medium | 5.4 | Postiz includes an AI assistant in the post editor and an AI agent, both offered on paid plans only. The backend checke… |
+| 2027-01-01 10:17:25 | [CVE-2027-1977](https://nvd.nist.gov/vuln/detail/CVE-2027-1977) | Medium | 6.8 | The Postiz backend lists the origins whose pages may call it with the user's session cookie and read the responses. Bes… |
+| 2027-01-01 10:17:25 | [CVE-2027-1978](https://nvd.nist.gov/vuln/detail/CVE-2027-1978) | Medium | 4.6 | Postiz connects a social channel by sending the user to the platform to approve access and then completing the connecti… |
+| 2027-01-01 10:17:25 | [CVE-2027-1979](https://nvd.nist.gov/vuln/detail/CVE-2027-1979) | High | 8.1 | Postiz identifies a signed-in user by a session cookie. On installations served over HTTPS the cookie was marked to be… |
+| 2027-01-01 10:17:26 | [CVE-2027-1980](https://nvd.nist.gov/vuln/detail/CVE-2027-1980) | High | 8.1 | Postiz uploads large media files to Cloudflare R2 in parts. The browser asks the backend to start an upload, to sign ea… |
 
 ## Data source
 
