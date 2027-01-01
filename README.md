@@ -9,40 +9,51 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 17:20 UTC
+## Latest list — 2027-01-01 18:21 UTC
 
-New CVEs published between 2027-01-01 16:20 UTC and 2027-01-01 17:20 UTC.
+New CVEs published between 2027-01-01 17:20 UTC and 2027-01-01 18:21 UTC.
 
-[Full CSV](data/new-cves-2027-01-01T17-20-31-885632Z.csv)
+[Full CSV](data/new-cves-2027-01-01T18-21-09-210682Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2027-01-01 17:17:36 | [CVE-2026-161593](https://nvd.nist.gov/vuln/detail/CVE-2026-161593) | Medium | 6.9 | Joomla Extension - lyzerslab.com - Unauthenticated bypass of the Shield protection in MuRu Guard Security Scanner exten… |
-| 2027-01-01 17:17:37 | [CVE-2026-163791](https://nvd.nist.gov/vuln/detail/CVE-2026-163791) | Low | 2.1 | A vulnerability was detected in woonstadrotterdam mcp-sqlalchemy up to 0.2.4. This impacts the function _is_read_only_q… |
-| 2027-01-01 17:17:37 | [CVE-2026-163919](https://nvd.nist.gov/vuln/detail/CVE-2026-163919) | High | 8.8 | jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holdi… |
-| 2027-01-01 17:17:37 | [CVE-2026-163920](https://nvd.nist.gov/vuln/detail/CVE-2026-163920) | High | 8.3 | jmal-cloud-server before 2.16.11 contains a server-side request forgery vulnerability in MarkdownServiceImpl.uploadMark… |
-| 2027-01-01 17:17:38 | [CVE-2026-163921](https://nvd.nist.gov/vuln/detail/CVE-2026-163921) | Medium | 5.3 | jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in MarkDownController.uploadMarkdownLin… |
-| 2027-01-01 17:17:38 | [CVE-2026-163922](https://nvd.nist.gov/vuln/detail/CVE-2026-163922) | High | 8.7 | jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in UserServiceImpl.updatePass and reset… |
-| 2027-01-01 17:17:38 | [CVE-2026-163923](https://nvd.nist.gov/vuln/detail/CVE-2026-163923) | High | 8.7 | jmal-cloud-server before 2.16.11 contains a mass assignment vulnerability in UserServiceImpl.update that allows authent… |
-| 2027-01-01 17:17:38 | [CVE-2026-163924](https://nvd.nist.gov/vuln/detail/CVE-2026-163924) | High | 8.6 | jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in OssController presign endpoints that… |
-| 2027-01-01 17:17:38 | [CVE-2026-163925](https://nvd.nist.gov/vuln/detail/CVE-2026-163925) | High | 7.1 | Jamebal jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in VideoController that allows… |
-| 2027-01-01 17:17:38 | [CVE-2026-163926](https://nvd.nist.gov/vuln/detail/CVE-2026-163926) | Medium | 5.1 | jmal-cloud-server before 2.16.11 contains a stored cross-site scripting vulnerability in the /api/file/** resource hand… |
-| 2027-01-01 17:17:39 | [CVE-2026-163927](https://nvd.nist.gov/vuln/detail/CVE-2026-163927) | Medium | 5.3 | jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in SseController that allows authentica… |
-| 2027-01-01 17:17:39 | [CVE-2026-163928](https://nvd.nist.gov/vuln/detail/CVE-2026-163928) | Medium | 5.3 | jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in SearchFileService.searchFile that tr… |
-| 2027-01-01 17:17:39 | [CVE-2026-163929](https://nvd.nist.gov/vuln/detail/CVE-2026-163929) | Medium | 5.3 | jmal-cloud-server before 2.16.11 contains a server-side request forgery vulnerability in OcrController.performOcr that… |
-| 2027-01-01 17:17:39 | [CVE-2026-163930](https://nvd.nist.gov/vuln/detail/CVE-2026-163930) | High | 7.2 | Coderaiser restafary before 13.1.4 contains a path traversal vulnerability in remove() in server/fs/remove.js that fail… |
-| 2027-01-01 17:17:39 | [CVE-2026-163931](https://nvd.nist.gov/vuln/detail/CVE-2026-163931) | High | 8.7 | edward before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attack… |
-| 2027-01-01 17:17:40 | [CVE-2026-163932](https://nvd.nist.gov/vuln/detail/CVE-2026-163932) | High | 8.7 | dword before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attacke… |
-| 2027-01-01 17:17:40 | [CVE-2026-163933](https://nvd.nist.gov/vuln/detail/CVE-2026-163933) | High | 8.7 | Deepword before 11.0.4 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote atta… |
-| 2027-01-01 17:17:40 | [CVE-2026-163934](https://nvd.nist.gov/vuln/detail/CVE-2026-163934) | High | 8.7 | qword before 1.1.26 contains a path traversal vulnerability in staticFn() in server/index.js that fails to confine norm… |
-| 2027-01-01 17:17:40 | [CVE-2026-163935](https://nvd.nist.gov/vuln/detail/CVE-2026-163935) | High | 8.7 | @cloudcmd/fileop before 9.1.3 contains a path traversal vulnerability in socket.io copy, move, remove, pack and extract… |
-| 2027-01-01 17:17:40 | [CVE-2026-163936](https://nvd.nist.gov/vuln/detail/CVE-2026-163936) | High | 7.1 | Cloud Commander 19.20.2 before 19.25.2 contains a path traversal vulnerability in onPUT() that allows authenticated att… |
-| 2027-01-01 17:17:40 | [CVE-2026-163937](https://nvd.nist.gov/vuln/detail/CVE-2026-163937) | Critical | 9.2 | Cloud Commander before 19.25.2 contains an improper restriction of excessive authentication attempts vulnerability in s… |
-| 2027-01-01 17:17:41 | [CVE-2026-163938](https://nvd.nist.gov/vuln/detail/CVE-2026-163938) | High | 8.5 | Cloud Commander before 19.25.3 contains a stored cross-site scripting vulnerability in route() in server/route.js that… |
-| 2027-01-01 17:17:41 | [CVE-2026-163945](https://nvd.nist.gov/vuln/detail/CVE-2026-163945) | Medium | 6.0 | Archery 1.13.0 before 1.14.1 contains a missing authorization vulnerability in offline_file_download() in sql/offlinedo… |
-| 2027-01-01 17:17:41 | [CVE-2027-1983](https://nvd.nist.gov/vuln/detail/CVE-2027-1983) | High | 8.7 | Craft CMS let request params set an asset's stored filename when saving it through ElementsController::actionSave()(/ac… |
-| 2027-01-01 17:17:41 | [CVE-2027-26730](https://nvd.nist.gov/vuln/detail/CVE-2027-26730) | Critical | 9.3 | Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that… |
-| 2027-01-01 17:17:42 | [CVE-2027-26756](https://nvd.nist.gov/vuln/detail/CVE-2027-26756) | Critical | 9.3 | Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiControl… |
+| 2027-01-01 18:19:15 | [CVE-2026-163792](https://nvd.nist.gov/vuln/detail/CVE-2026-163792) | Medium | 5.5 | A flaw has been found in yorickchan mcp_youtube_dlp up to cd18f0fa996e7259af351473c1dacb2628830d9b. Affected is the fun… |
+| 2027-01-01 18:19:16 | [CVE-2026-163946](https://nvd.nist.gov/vuln/detail/CVE-2026-163946) | High | 8.2 | ArchiSteamFarm before 6.3.10.4 contains an uncaught exception vulnerability in Commands.HandleMessage() that allows unp… |
+| 2027-01-01 18:19:16 | [CVE-2026-163947](https://nvd.nist.gov/vuln/detail/CVE-2026-163947) | High | 7.6 | hostapd 2.7 through 2.12.2 contains an authentication bypass vulnerability in ieee802_1x_receive_auth() that treats any… |
+| 2027-01-01 18:19:16 | [CVE-2026-163948](https://nvd.nist.gov/vuln/detail/CVE-2026-163948) | High | 7.1 | hostapd 2.10 through 2.12.2 built with PASN and FILS support contains a use-after-free vulnerability in ieee802_1x_rece… |
+| 2027-01-01 18:19:17 | [CVE-2026-163949](https://nvd.nist.gov/vuln/detail/CVE-2026-163949) | Medium | 6.9 | hostapd 2.10 through 2.12.2 with PASN and FILS support contains a NULL pointer dereference in pasn_fils_auth_resp() tha… |
+| 2027-01-01 18:19:17 | [CVE-2026-163950](https://nvd.nist.gov/vuln/detail/CVE-2026-163950) | Medium | 5.3 | nodeterm 0.4.0 before 0.5.4 contains a missing authorization vulnerability in the git:clone-abort handler that allows p… |
+| 2027-01-01 18:19:17 | [CVE-2026-163951](https://nvd.nist.gov/vuln/detail/CVE-2026-163951) | High | 8.8 | HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows unauthenticated remote attack… |
+| 2027-01-01 18:19:17 | [CVE-2026-163952](https://nvd.nist.gov/vuln/detail/CVE-2026-163952) | High | 8.5 | Sozoro Bridge before 1.163.1 contains a command execution vulnerability that allows attackers to run shell commands via… |
+| 2027-01-01 18:19:17 | [CVE-2026-163953](https://nvd.nist.gov/vuln/detail/CVE-2026-163953) | High | 8.5 | Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in ManagedCodexAppServer that allow… |
+| 2027-01-01 18:19:17 | [CVE-2026-163954](https://nvd.nist.gov/vuln/detail/CVE-2026-163954) | High | 8.7 | Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows unauthenticated attackers to cras… |
+| 2027-01-01 18:19:18 | [CVE-2026-163955](https://nvd.nist.gov/vuln/detail/CVE-2026-163955) | High | 8.7 | Sozoro Bridge before 1.162.2 contains a missing authentication vulnerability in GET /api/gallery that allows network pe… |
+| 2027-01-01 18:19:18 | [CVE-2026-163956](https://nvd.nist.gov/vuln/detail/CVE-2026-163956) | Medium | 5.9 | Sozoro Bridge 1.31.0 before 1.162.2 contains an argument injection vulnerability in gitPush() that allows attackers to… |
+| 2027-01-01 18:19:18 | [CVE-2026-163957](https://nvd.nist.gov/vuln/detail/CVE-2026-163957) | High | 8.5 | rumdl 0.1.12 before 0.5.0 contains a local command execution vulnerability that allows untrusted repositories to run co… |
+| 2027-01-01 18:19:18 | [CVE-2026-163958](https://nvd.nist.gov/vuln/detail/CVE-2026-163958) | Medium | 5.3 | MonitoRSS 7.0.0 before 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.3 contains a missing authentication vulnerability in the us… |
+| 2027-01-01 18:19:18 | [CVE-2026-163959](https://nvd.nist.gov/vuln/detail/CVE-2026-163959) | Medium | 5.3 | MonitoRSS through 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.2 contains a server-side request forgery vulnerability in the pr… |
+| 2027-01-01 18:19:19 | [CVE-2026-163960](https://nvd.nist.gov/vuln/detail/CVE-2026-163960) | Medium | 6.3 | MonitoRSS through 7.5.3 and 8.0.0-rc.1 before 8.0.0-rc.2 contains a server-side request forgery vulnerability in findOr… |
+| 2027-01-01 18:19:19 | [CVE-2026-163961](https://nvd.nist.gov/vuln/detail/CVE-2026-163961) | Medium | 6.9 | TrailSnap before 0.23.1 contains a missing authentication vulnerability in the /tasks API router that allows unauthenti… |
+| 2027-01-01 18:19:19 | [CVE-2026-163962](https://nvd.nist.gov/vuln/detail/CVE-2026-163962) | Critical | 9.1 | TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts vulnerability in the pass… |
+| 2027-01-01 18:19:19 | [CVE-2026-163963](https://nvd.nist.gov/vuln/detail/CVE-2026-163963) | Medium | 5.3 | ClassicPress 2.6.0 before 2.8.0 contains an authorization bypass vulnerability in the wp-admin/revisions-list.php bulk-… |
+| 2027-01-01 18:19:19 | [CVE-2026-163964](https://nvd.nist.gov/vuln/detail/CVE-2026-163964) | Medium | 5.3 | EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains an authorization bypass vulnerability… |
+| 2027-01-01 18:19:20 | [CVE-2026-163965](https://nvd.nist.gov/vuln/detail/CVE-2026-163965) | Medium | 5.3 | EGroupware 23.1.20260710.3 through 23.1.20261021 and 26.7.20260710.3 before 26.10.20261012 contains a server-side reque… |
+| 2027-01-01 18:19:20 | [CVE-2026-163966](https://nvd.nist.gov/vuln/detail/CVE-2026-163966) | Medium | 5.3 | EGroupware before 23.1.20261021 and 26.0.20251208 before 26.10.20261012 contains an information disclosure vulnerabilit… |
+| 2027-01-01 18:19:20 | [CVE-2026-163967](https://nvd.nist.gov/vuln/detail/CVE-2026-163967) | Medium | 5.3 | EGroupware 26.0.20251208 before 26.10.20261012 contains an unrestricted file upload vulnerability in StreamWrapper::den… |
+| 2027-01-01 18:19:20 | [CVE-2026-163968](https://nvd.nist.gov/vuln/detail/CVE-2026-163968) | Medium | 6.9 | Formbricks before 5.3.0 contains an information disclosure vulnerability that allows unauthenticated users to read inte… |
+| 2027-01-01 18:19:20 | [CVE-2026-163969](https://nvd.nist.gov/vuln/detail/CVE-2026-163969) | Medium | 6.9 | Formbricks before 5.3.0 contains a user enumeration vulnerability that allows unauthenticated attackers to identify reg… |
+| 2027-01-01 18:19:21 | [CVE-2026-163970](https://nvd.nist.gov/vuln/detail/CVE-2026-163970) | Medium | 6.9 | Formbricks before 5.3.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to submit… |
+| 2027-01-01 18:19:21 | [CVE-2026-163971](https://nvd.nist.gov/vuln/detail/CVE-2026-163971) | Medium | 6.9 | Formbricks before 5.3.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to forge… |
+| 2027-01-01 18:19:21 | [CVE-2026-163972](https://nvd.nist.gov/vuln/detail/CVE-2026-163972) | Medium | 6.9 | Formbricks before 5.0.0 contains an authorization bypass vulnerability that allows unauthenticated attackers to bypass… |
+| 2027-01-01 18:19:21 | [CVE-2026-163973](https://nvd.nist.gov/vuln/detail/CVE-2026-163973) | Critical | 9.3 | Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network at… |
+| 2027-01-01 18:19:21 | [CVE-2026-163974](https://nvd.nist.gov/vuln/detail/CVE-2026-163974) | Medium | 6.9 | Data-Analysis-Agent before 1.7.2 contains a server-side request forgery vulnerability in proxy_image() in api/system.py… |
+| 2027-01-01 18:19:22 | [CVE-2026-163975](https://nvd.nist.gov/vuln/detail/CVE-2026-163975) | Critical | 9.3 | OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/aut… |
+| 2027-01-01 18:19:22 | [CVE-2026-163976](https://nvd.nist.gov/vuln/detail/CVE-2026-163976) | Medium | 6.9 | OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in verify_wallet_authentication() that accepts… |
+| 2027-01-01 18:19:22 | [CVE-2026-163977](https://nvd.nist.gov/vuln/detail/CVE-2026-163977) | Medium | 6.9 | OpenLearnX 2.0.1 before 3.0.1 contains an authentication bypass vulnerability in resolve_user_identity() that trusts cl… |
+| 2027-01-01 18:19:23 | [CVE-2027-1984](https://nvd.nist.gov/vuln/detail/CVE-2027-1984) | Medium | 6.9 | ElementsController::actionSave() (/actions/elements/save) lets a request set an asset's newLocation, and Asset::canSave… |
+| 2027-01-01 18:19:23 | [CVE-2027-26759](https://nvd.nist.gov/vuln/detail/CVE-2027-26759) | Critical | 9.2 | AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint… |
+| 2027-01-01 18:19:24 | [CVE-2027-26760](https://nvd.nist.gov/vuln/detail/CVE-2027-26760) | Critical | 9.3 | drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticate… |
+| 2027-01-01 18:19:24 | [CVE-2027-26761](https://nvd.nist.gov/vuln/detail/CVE-2027-26761) | High | 7.1 | The drag-drop-content-types-strapi5 plugin before 1.1.2 contains an authorization bypass vulnerability that allows auth… |
 
 ## Data source
 
