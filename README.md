@@ -9,18 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 07:21 UTC
+## Latest list — 2027-01-02 09:19 UTC
 
-New CVEs published between 2027-01-02 06:18 UTC and 2027-01-02 07:21 UTC.
+New CVEs published between 2027-01-02 08:19 UTC and 2027-01-02 09:19 UTC.
 
-[Full CSV](data/new-cves-2027-01-02T07-21-24-508298Z.csv)
+[Full CSV](data/new-cves-2027-01-02T09-19-24-280898Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2027-01-02 07:18:02 | [CVE-2026-163815](https://nvd.nist.gov/vuln/detail/CVE-2026-163815) | High | 8.6 | A security vulnerability has been detected in TRENDnet TEW-752DRU 1.03B01. This affects an unknown part of the componen… |
-| 2027-01-02 07:18:03 | [CVE-2026-163816](https://nvd.nist.gov/vuln/detail/CVE-2026-163816) | High | 7.7 | A vulnerability was detected in TRENDnet TEW-752DRU 1.03B01. This vulnerability affects unknown code of the file /htdoc… |
-| 2027-01-02 07:18:04 | [CVE-2026-164012](https://nvd.nist.gov/vuln/detail/CVE-2026-164012) | High | 7.5 | In Northstar Web Browser before 1.0.16, a page could set data-nd-file-path on a file input and consequently use input.f… |
-| 2027-01-02 07:18:04 | [CVE-2027-26742](https://nvd.nist.gov/vuln/detail/CVE-2027-26742) | Medium | 4.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in bobbingwide oik oik allo… |
+| 2027-01-02 09:18:32 | [CVE-2026-103608](https://nvd.nist.gov/vuln/detail/CVE-2026-103608) | High | 8.2 | In Bouncy Castle for Java before 1.87, PGPPublicKey.join, used by PGPPublicKeyRing.join and OpenPGPCertificate.join to… |
+| 2027-01-02 09:18:32 | [CVE-2026-103609](https://nvd.nist.gov/vuln/detail/CVE-2026-103609) | Medium | 5.3 | In Bouncy Castle for Java FIPS (BC-FJA) bc-fips 2.0.0 through 2.0.2 and 2.1.0 before 2.1.4, the PKCS12 and PKCS12-3DES-… |
+| 2027-01-02 09:18:32 | [CVE-2026-103616](https://nvd.nist.gov/vuln/detail/CVE-2026-103616) | Medium | 4.6 | In Bouncy Castle for Java from 1.84 before 1.87, NTRUPlusKEMExtractor discarded the failure code of NTRU+ decapsulation… |
+| 2027-01-02 09:18:32 | [CVE-2026-103617](https://nvd.nist.gov/vuln/detail/CVE-2026-103617) | Medium | 6.9 | In Bouncy Castle for Java before 1.87, both PKIXCertPathReviewer classes selected the CRLs for a certificate without re… |
+| 2027-01-02 09:18:32 | [CVE-2026-163818](https://nvd.nist.gov/vuln/detail/CVE-2026-163818) | Medium | 5.5 | A vulnerability has been found in TRENDnet TEW-751DR 1.03B03. Impacted is an unknown function of the file /htdocs/webin… |
+| 2027-01-02 09:18:33 | [CVE-2026-163819](https://nvd.nist.gov/vuln/detail/CVE-2026-163819) | Low | 2.1 | A vulnerability was detected in projectworlds Smart Gallery 1.0. Affected by this issue is the function Upload of the f… |
+| 2027-01-02 09:18:33 | [CVE-2026-163820](https://nvd.nist.gov/vuln/detail/CVE-2026-163820) | Low | 2.1 | A flaw has been found in koala-framework up to 5.4. This affects the function trlStaticExecute of the file Kwf/Trl.php.… |
 
 ## Data source
 
