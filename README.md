@@ -9,21 +9,33 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 09:19 UTC
+## Latest list — 2027-01-02 11:21 UTC
 
-New CVEs published between 2027-01-02 08:19 UTC and 2027-01-02 09:19 UTC.
+New CVEs published between 2027-01-02 10:18 UTC and 2027-01-02 11:21 UTC.
 
-[Full CSV](data/new-cves-2027-01-02T09-19-24-280898Z.csv)
+[Full CSV](data/new-cves-2027-01-02T11-21-03-001613Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2027-01-02 09:18:32 | [CVE-2026-103608](https://nvd.nist.gov/vuln/detail/CVE-2026-103608) | High | 8.2 | In Bouncy Castle for Java before 1.87, PGPPublicKey.join, used by PGPPublicKeyRing.join and OpenPGPCertificate.join to… |
-| 2027-01-02 09:18:32 | [CVE-2026-103609](https://nvd.nist.gov/vuln/detail/CVE-2026-103609) | Medium | 5.3 | In Bouncy Castle for Java FIPS (BC-FJA) bc-fips 2.0.0 through 2.0.2 and 2.1.0 before 2.1.4, the PKCS12 and PKCS12-3DES-… |
-| 2027-01-02 09:18:32 | [CVE-2026-103616](https://nvd.nist.gov/vuln/detail/CVE-2026-103616) | Medium | 4.6 | In Bouncy Castle for Java from 1.84 before 1.87, NTRUPlusKEMExtractor discarded the failure code of NTRU+ decapsulation… |
-| 2027-01-02 09:18:32 | [CVE-2026-103617](https://nvd.nist.gov/vuln/detail/CVE-2026-103617) | Medium | 6.9 | In Bouncy Castle for Java before 1.87, both PKIXCertPathReviewer classes selected the CRLs for a certificate without re… |
-| 2027-01-02 09:18:32 | [CVE-2026-163818](https://nvd.nist.gov/vuln/detail/CVE-2026-163818) | Medium | 5.5 | A vulnerability has been found in TRENDnet TEW-751DR 1.03B03. Impacted is an unknown function of the file /htdocs/webin… |
-| 2027-01-02 09:18:33 | [CVE-2026-163819](https://nvd.nist.gov/vuln/detail/CVE-2026-163819) | Low | 2.1 | A vulnerability was detected in projectworlds Smart Gallery 1.0. Affected by this issue is the function Upload of the f… |
-| 2027-01-02 09:18:33 | [CVE-2026-163820](https://nvd.nist.gov/vuln/detail/CVE-2026-163820) | Low | 2.1 | A flaw has been found in koala-framework up to 5.4. This affects the function trlStaticExecute of the file Kwf/Trl.php.… |
+| 2027-01-02 11:18:01 | [CVE-2026-136054](https://nvd.nist.gov/vuln/detail/CVE-2026-136054) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP Chill Strong Testimon… |
+| 2027-01-02 11:18:02 | [CVE-2026-157186](https://nvd.nist.gov/vuln/detail/CVE-2026-157186) | Medium | 5.3 | Insertion of Sensitive Information Into Sent Data vulnerability in TMS Amelia ameliabooking allows Retrieve Embedded Se… |
+| 2027-01-02 11:18:03 | [CVE-2026-158765](https://nvd.nist.gov/vuln/detail/CVE-2026-158765) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP Chill Strong Testimon… |
+| 2027-01-02 11:18:03 | [CVE-2026-159317](https://nvd.nist.gov/vuln/detail/CVE-2026-159317) | Medium | 4.3 | Missing Authorization vulnerability in ThimPress LearnPress learnpress allows Exploiting Incorrectly Configured Access… |
+| 2027-01-02 11:18:03 | [CVE-2026-159849](https://nvd.nist.gov/vuln/detail/CVE-2026-159849) | Medium | 4.3 | Missing Authorization vulnerability in TMS Amelia ameliabooking allows Exploiting Incorrectly Configured Access Control… |
+| 2027-01-02 11:18:03 | [CVE-2026-159850](https://nvd.nist.gov/vuln/detail/CVE-2026-159850) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in TMS Amelia amelia… |
+| 2027-01-02 11:18:03 | [CVE-2026-159887](https://nvd.nist.gov/vuln/detail/CVE-2026-159887) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in ThimPress LearnPress lea… |
+| 2027-01-02 11:18:04 | [CVE-2026-159888](https://nvd.nist.gov/vuln/detail/CVE-2026-159888) | Medium | 5.3 | Insertion of Sensitive Information Into Sent Data vulnerability in ThimPress LearnPress learnpress allows Retrieve Embe… |
+| 2027-01-02 11:18:04 | [CVE-2026-159927](https://nvd.nist.gov/vuln/detail/CVE-2026-159927) | High | 8.0 | Cross-Site Request Forgery (CSRF) vulnerability in Brainstorm Force SureCart surecart allows Cross Site Request Forgery… |
+| 2027-01-02 11:18:04 | [CVE-2026-163048](https://nvd.nist.gov/vuln/detail/CVE-2026-163048) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WebberZone Contex… |
+| 2027-01-02 11:18:04 | [CVE-2026-163050](https://nvd.nist.gov/vuln/detail/CVE-2026-163050) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Brainstorm Force… |
+| 2027-01-02 11:18:04 | [CVE-2026-163051](https://nvd.nist.gov/vuln/detail/CVE-2026-163051) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themefic Ultimate… |
+| 2027-01-02 11:18:04 | [CVE-2026-163052](https://nvd.nist.gov/vuln/detail/CVE-2026-163052) | Medium | 5.3 | Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Crocoblock JetFormBuilde… |
+| 2027-01-02 11:18:05 | [CVE-2026-163824](https://nvd.nist.gov/vuln/detail/CVE-2026-163824) | Low | 2.1 | A vulnerability was identified in openDCIM up to 26.01. The affected element is an unknown function of the file scripts… |
+| 2027-01-02 11:18:05 | [CVE-2026-163825](https://nvd.nist.gov/vuln/detail/CVE-2026-163825) | Low | 2.1 | A security flaw has been discovered in openDCIM up to 26.01. The impacted element is an unknown function of the file ap… |
+| 2027-01-02 11:18:05 | [CVE-2027-26676](https://nvd.nist.gov/vuln/detail/CVE-2027-26676) | Medium | 5.3 | Insertion of Sensitive Information Into Sent Data vulnerability in SpeedyCache SpeedyCache speedycache allows Retrieve… |
+| 2027-01-02 11:18:05 | [CVE-2027-26682](https://nvd.nist.gov/vuln/detail/CVE-2027-26682) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Chill Strong T… |
+| 2027-01-02 11:18:06 | [CVE-2027-26708](https://nvd.nist.gov/vuln/detail/CVE-2027-26708) | Medium | 5.3 | Missing Authorization vulnerability in RelyWP Simple Cloudflare Turnstile simple-cloudflare-turnstile allows Exploiting… |
+| 2027-01-02 11:18:06 | [CVE-2027-26711](https://nvd.nist.gov/vuln/detail/CVE-2027-26711) | Medium | 6.5 | Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Chill Modula I… |
 
 ## Data source
 
