@@ -9,26 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 02:20 UTC
+## Latest list — 2027-01-02 03:22 UTC
 
-New CVEs published between 2027-01-02 01:18 UTC and 2027-01-02 02:20 UTC.
+New CVEs published between 2027-01-02 02:20 UTC and 2027-01-02 03:22 UTC.
 
-[Full CSV](data/new-cves-2027-01-02T02-20-28-93365Z.csv)
+[Full CSV](data/new-cves-2027-01-02T03-22-32-98906Z.csv)
 
 | Published (UTC) | CVE | Severity | Score | Description |
 | :-------------- | :-- | :------- | ----: | :---------- |
-| 2027-01-02 02:19:16 | [CVE-2026-52059](https://nvd.nist.gov/vuln/detail/CVE-2026-52059) | Low | 3.7 | Cesanta Mongoose before 7.22 has incomplete RSA-PSS signature verification in the builtin TLS stack. The mg_tls_client_… |
-| 2027-01-02 02:19:16 | [CVE-2026-52060](https://nvd.nist.gov/vuln/detail/CVE-2026-52060) | Low | 3.7 | Cesanta Mongoose before 7.22 does not check the return value of mg_der_next() when parsing TLS certificate validity fie… |
-| 2027-01-02 02:19:16 | [CVE-2026-52061](https://nvd.nist.gov/vuln/detail/CVE-2026-52061) | Low | 3.1 | Cesanta Mongoose before 7.22 does not validate the certificate chain length field against the actual TLS record length… |
-| 2027-01-02 02:19:17 | [CVE-2026-52062](https://nvd.nist.gov/vuln/detail/CVE-2026-52062) | Medium | 6.4 | Cesanta Mongoose before 7.22 has an unsigned integer underflow in trim_len() in the builtin TCP/IP stack. The rx_ndp_ra… |
-| 2027-01-02 02:19:17 | [CVE-2026-52063](https://nvd.nist.gov/vuln/detail/CVE-2026-52063) | Medium | 5.6 | Cesanta Mongoose before 7.22 has a stack-based buffer overflow in cyw_wifi_connect() and cyw_wifi_ap_start() in the CYW… |
-| 2027-01-02 02:19:17 | [CVE-2026-52064](https://nvd.nist.gov/vuln/detail/CVE-2026-52064) | Medium | 5.3 | Cesanta Mongoose before 7.22 uses sequential DNS transaction IDs for concurrent DNS requests. When a DNS request is alr… |
-| 2027-01-02 02:19:17 | [CVE-2026-52065](https://nvd.nist.gov/vuln/detail/CVE-2026-52065) | Low | 3.1 | Cesanta Mongoose before 7.22 has an out-of-bounds read in the TLS key_share extension parser in mg_tls_client_recv_hell… |
-| 2027-01-02 02:19:17 | [CVE-2026-52066](https://nvd.nist.gov/vuln/detail/CVE-2026-52066) | Low | 2.6 | Cesanta Mongoose before 7.22 validates TLS certificate expiration against a hardcoded 250101000000Z string rather than… |
-| 2027-01-02 02:19:17 | [CVE-2026-52067](https://nvd.nist.gov/vuln/detail/CVE-2026-52067) | Medium | 6.1 | Cesanta Mongoose before 7.22 has an unsigned integer underflow in DHCP options parsing when the DHCP server is enabled.… |
-| 2027-01-02 02:19:18 | [CVE-2026-52068](https://nvd.nist.gov/vuln/detail/CVE-2026-52068) | Medium | 6.5 | Cesanta Mongoose before 7.22 has an out-of-bounds read in rx_ndp_na() when processing ICMPv6 Neighbor Advertisements. T… |
-| 2027-01-02 02:19:18 | [CVE-2026-52069](https://nvd.nist.gov/vuln/detail/CVE-2026-52069) | Medium | 4.8 | Cesanta Mongoose before 7.22 has an integer overflow in rx_dhcp_client() when converting DHCP lease durations to millis… |
-| 2027-01-02 02:19:18 | [CVE-2026-52070](https://nvd.nist.gov/vuln/detail/CVE-2026-52070) | Low | 3.1 | Cesanta Mongoose before 7.22 has an insufficient minimum length check in rx_ndp_ns() when processing ICMPv6 Neighbor So… |
+| 2027-01-02 03:18:31 | [CVE-2026-52071](https://nvd.nist.gov/vuln/detail/CVE-2026-52071) | Medium | 5.9 | Cesanta Mongoose before 7.22 has an out-of-bounds read in mg_tls_verify_cert_signature() when processing ECDSA signatur… |
+| 2027-01-02 03:18:31 | [CVE-2026-52072](https://nvd.nist.gov/vuln/detail/CVE-2026-52072) | Low | 3.1 | Cesanta Mongoose before 7.22 has insufficient length validation in mg_tls_client_recv_hello() in the builtin TLS client… |
+| 2027-01-02 03:18:32 | [CVE-2026-52073](https://nvd.nist.gov/vuln/detail/CVE-2026-52073) | Low | 3.1 | Cesanta Mongoose before 7.22 uses an attacker-controlled length field from IPCP packets without validation in ppp_handl… |
+| 2027-01-02 03:18:32 | [CVE-2026-52074](https://nvd.nist.gov/vuln/detail/CVE-2026-52074) | High | 7.7 | Cesanta Mongoose before 7.22 has an out-of-bounds write in cyw_sdio_poll() in the CYW Wi-Fi SDIO driver. The SDIO trans… |
+| 2027-01-02 03:18:32 | [CVE-2026-52075](https://nvd.nist.gov/vuln/detail/CVE-2026-52075) | Medium | 4.8 | Cesanta Mongoose before 7.22 silently degrades TLS entropy when the cryptographic RNG is unavailable. The mg_mbed_rng()… |
+| 2027-01-02 03:18:32 | [CVE-2026-52076](https://nvd.nist.gov/vuln/detail/CVE-2026-52076) | High | 7.0 | Cesanta Mongoose before 7.22 has an out-of-bounds write in cyw_spi_tx() in the CYW Wi-Fi SPI driver. The alignment padd… |
+| 2027-01-02 03:18:32 | [CVE-2026-52077](https://nvd.nist.gov/vuln/detail/CVE-2026-52077) | Low | 2.6 | Cesanta Mongoose before 7.22 has an out-of-bounds read in cyw_handle_scan_result() when parsing Wi-Fi Information Eleme… |
+| 2027-01-02 03:18:33 | [CVE-2026-52078](https://nvd.nist.gov/vuln/detail/CVE-2026-52078) | Low | 3.1 | Cesanta Mongoose before 7.22 has a stack-based buffer overflow in the Windows implementation of opendir() in fs_posix.c… |
+| 2027-01-02 03:18:33 | [CVE-2026-52079](https://nvd.nist.gov/vuln/detail/CVE-2026-52079) | Medium | 5.3 | Cesanta Mongoose before 7.22 has an RX descriptor handling flaw in the RW612 ENET driver. ENET_IRQHandler() does not re… |
+| 2027-01-02 03:18:33 | [CVE-2026-52346](https://nvd.nist.gov/vuln/detail/CVE-2026-52346) |  |  | An out-of-bounds read vulnerability exists in MikroTik RouterOS before 7.21.4 and 7.22.x before 7.22.2. It occurs in th… |
 
 ## Data source
 
